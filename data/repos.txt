@@ -112,3 +112,9 @@ wanshuiyin/Auto-claude-code-research-in-sleep
 firecrawl/firecrawl
 vendurehq/vendure
 n8n-io/n8n
+ai-job-search-dev/ai-job-search
+career-ops-hq/career-ops
+agent-data/job-search
+srbhr/Resume-Matcher
+LofiSu/OfferHunter
+stickerdaniel/linkedin-mcp-server

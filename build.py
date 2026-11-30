@@ -118,6 +118,12 @@ REPOS = {
     "firecrawl/firecrawl": (0, "AGPL-3.0", "main"),
     "vendurehq/vendure": (0, "GPL-3.0", "master"),
     "n8n-io/n8n": (0, "Sustainable Use", "master"),
+    "ai-job-search-dev/ai-job-search": (0, "MIT", "master"),
+    "career-ops-hq/career-ops": (0, "MIT", "main"),
+    "agent-data/job-search": (0, "MIT", "main"),
+    "srbhr/Resume-Matcher": (0, "Apache-2.0", "main"),
+    "LofiSu/OfferHunter": (0, "MIT", "main"),
+    "stickerdaniel/linkedin-mcp-server": (0, "Apache-2.0", "main"),
 }
 
 def L(repo, path):
@@ -494,6 +500,15 @@ SECTIONS = [
  ("ic-memo / initiating-coverage", "anthropics/financial-services", "plugins/vertical-plugins/private-equity/skills/ic-memo", "Investment memos and equity research notes"),
  ("prd", "snarktank/ralph", "skills/prd", "PRD for a new feature, ready to hand to the Ralph loop"),
 ]),
+("Job search and careers", "Agents that find jobs, score them against your CV and tailor every application. You still read it and press Submit.", [
+ ("job-application-assistant / scrape / upskill", "ai-job-search-dev/ai-job-search", ".claude/skills/job-application-assistant", "A laid-off developer's own system: rates a posting, tailors your CV, writes the cover letter, preps the interview (3 skills)"),
+ ("career-ops", "career-ops-hq/career-ops", ".agents/skills/career-ops", "Scans job boards, scores each job against your CV, builds the tailored CV PDF and tracks every application"),
+ ("job-search / evaluate-job-fit", "agent-data/job-search", "skills/job-search", "Scheduled job search: learns what you want, checks new postings and sends a digest of real matches (7 skills)"),
+ ("resume-matcher", "srbhr/Resume-Matcher", ".claude/skills/resume-matcher", "Tailors your master resume and cover letter to each job, no API key needed"),
+ ("resume-engineering", "LofiSu/OfferHunter", "skills/resume-engineering", "Writes, reviews and tailors resumes for AI roles with STAR"),
+ ("linkedin-mcp", "stickerdaniel/linkedin-mcp-server", "plugins/linkedin-mcp-server/skills/linkedin-mcp", "Your agent reads LinkedIn jobs, companies and profiles (needs the LinkedIn MCP server)"),
+ ("browser-use", "browser-use/browser-use", "skills/browser-use", "Clicks through company career pages for you"),
+]),
 ("Research and knowledge", "Second brain, notes, deep research.", [
  ("obsidian-cli / obsidian-bases / json-canvas", "kepano/obsidian-skills", "", "By Obsidian's CEO: vault, Bases, Canvas"),
  ("defuddle", "kepano/obsidian-skills", "", "Any web page to clean Markdown"),
@@ -661,6 +676,12 @@ INDEX = {
  "firecrawl/firecrawl": "firecrawl-build, firecrawl-build-interact, firecrawl-build-onboarding, firecrawl-build-scrape, firecrawl-build-search",
  "vendurehq/vendure": "radix-to-base-ui-migration, vendure-cli, vendure-dashboard-migration, vendure-troubleshooting",
  "n8n-io/n8n": "cold-email, humanizer, n8n-cli, research",
+ "ai-job-search-dev/ai-job-search": "job-application-assistant, scrape, upskill",
+ "career-ops-hq/career-ops": "career-ops",
+ "agent-data/job-search": "agent-data-reference, evaluate-job-fit, job-preference-interview, job-search, job-search-agent, job-search-run, job-search-runbook",
+ "srbhr/Resume-Matcher": "resume-matcher",
+ "LofiSu/OfferHunter": "resume-engineering",
+ "stickerdaniel/linkedin-mcp-server": "linkedin-mcp",
 }
 INDEX["alirezarezvani/claude-skills"] = open(__file__.replace("build.py", "data/alirezarezvani.txt")).read().strip()
 
@@ -668,8 +689,8 @@ def stars(r):
     s = REPOS.get(r, (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","🧠","🤖"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Research","AI agents"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖"]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents"]
 SHOW = 3
 
 def row(sk, repo, path, desc):
@@ -736,7 +757,7 @@ def main():
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
-    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi on X.\n")
+    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="{CLAUDE}">Get Claude</a></sub></p>'.replace('{CLAUDE}', CLAUDE))
     open(__file__.replace("build.py", "README.md"), "w").write("\n".join(out))
     print("skills in index:", total)

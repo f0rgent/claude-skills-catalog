@@ -112,3 +112,9 @@ wanshuiyin/Auto-claude-code-research-in-sleep ca70fe2c2f87e8c8e70729acad4f472ef1
 firecrawl/firecrawl a38c6812f22ec1c97c97fcad431d8bcc728e3e89
 vendurehq/vendure 26e20467b9e0bf5f6e3cf99362195af831c051b5
 n8n-io/n8n bac26db0ff582aa01916e4d1467cf4632b2440e4
+ai-job-search-dev/ai-job-search 44635cf1bfa67d2631fd3502288bb39be0c6e82a
+career-ops-hq/career-ops e399fad33ae6bed317f827dabad896e9ebecabbf
+agent-data/job-search dba0c0992e9d7fc6533dd1be3003df7a311168f0
+srbhr/Resume-Matcher 959e4587dab33d7ff849d822b8182e11e7669dfc
+LofiSu/OfferHunter 3b00c870d1f95f6e16119315a771fd070e687593
+stickerdaniel/linkedin-mcp-server 1da513a77832113927a88ea940e446262f5524e2

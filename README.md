@@ -1,15 +1,15 @@
 <p align="center"><img src="assets/cover-v3.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-3494-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-114-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-14-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/skills-3508-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-120-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-15-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Research</a> · <a href="#s14">AI agents</a></p>
+<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
 
@@ -65,8 +65,9 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>25 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#s13"><h1>🧠</h1><b>Research</b></a><br><sub>20 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🤖</h1><b>AI agents</b></a><br><sub>27 picks</sub></td>
+<td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>20 picks</sub></td>
+<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>27 picks</sub></td>
 </tr>
 </table>
 
@@ -625,6 +626,32 @@ PRDs, strategy, C-level thinking.
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="s13"></a>
+## 💼 Job search and careers
+
+Agents that find jobs, score them against your CV and tailor every application. You still read it and press Submit.
+
+<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**job-application-assistant / scrape / upskill**](https://github.com/ai-job-search-dev/ai-job-search/tree/master/.claude/skills/job-application-assistant) | A laid-off developer's own system: rates a posting, tailors your CV, writes the cover letter, preps the interview (3 skills) | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
+| [**career-ops**](https://github.com/career-ops-hq/career-ops/tree/main/.agents/skills/career-ops) | Scans job boards, scores each job against your CV, builds the tailored CV PDF and tracks every application | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
+| [**job-search / evaluate-job-fit**](https://github.com/agent-data/job-search/tree/main/skills/job-search) | Scheduled job search: learns what you want, checks new postings and sends a digest of real matches (7 skills) | [agent-data/job-search](https://github.com/agent-data/job-search) |
+
+<details><summary><b>Show all 7 jobs skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**resume-matcher**](https://github.com/srbhr/Resume-Matcher/tree/main/.claude/skills/resume-matcher) | Tailors your master resume and cover letter to each job, no API key needed | [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) |
+| [**resume-engineering**](https://github.com/LofiSu/OfferHunter/tree/main/skills/resume-engineering) | Writes, reviews and tailors resumes for AI roles with STAR | [LofiSu/OfferHunter](https://github.com/LofiSu/OfferHunter) |
+| [**linkedin-mcp**](https://github.com/stickerdaniel/linkedin-mcp-server/tree/main/plugins/linkedin-mcp-server/skills/linkedin-mcp) | Your agent reads LinkedIn jobs, companies and profiles (needs the LinkedIn MCP server) | [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) |
+| [**browser-use**](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) | Clicks through company career pages for you | [browser-use/browser-use](https://github.com/browser-use/browser-use) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="s14"></a>
 ## 🧠 Research and knowledge
 
 Second brain, notes, deep research.
@@ -663,7 +690,7 @@ Second brain, notes, deep research.
 
 <p align="right"><a href="#s0">↑ top</a></p>
 
-<a id="s14"></a>
+<a id="s15"></a>
 ## 🤖 AI agents, context and evals
 
 For people building agents.
@@ -716,7 +743,7 @@ For people building agents.
 
 ## 📚 Full index
 
-<details><summary><b>All 3494 skills, grouped by repo</b></summary>
+<details><summary><b>All 3508 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -832,6 +859,12 @@ For people building agents.
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (5) |  | AGPL-3.0 | firecrawl-build, firecrawl-build-interact, firecrawl-build-onboarding, firecrawl-build-scrape, firecrawl-build-search |
 | [vendurehq/vendure](https://github.com/vendurehq/vendure) (4) |  | GPL-3.0 | radix-to-base-ui-migration, vendure-cli, vendure-dashboard-migration, vendure-troubleshooting |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) (4) |  | Sustainable Use | cold-email, humanizer, n8n-cli, research |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) (3) |  | MIT | job-application-assistant, scrape, upskill |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (1) |  | MIT | career-ops |
+| [agent-data/job-search](https://github.com/agent-data/job-search) (7) |  | MIT | agent-data-reference, evaluate-job-fit, job-preference-interview, job-search, job-search-agent, job-search-run, job-search-runbook |
+| [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) (1) |  | Apache-2.0 | resume-matcher |
+| [LofiSu/OfferHunter](https://github.com/LofiSu/OfferHunter) (1) |  | MIT | resume-engineering |
+| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) (1) |  | Apache-2.0 | linkedin-mcp |
 
 </details>
 
@@ -839,6 +872,6 @@ For people building agents.
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
-- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi on X.
+- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave on X.
 
 <p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="https://claude.ai/referral/IL0FPScZCw">Get Claude</a></sub></p>
