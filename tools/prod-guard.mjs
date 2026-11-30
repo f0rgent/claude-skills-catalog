@@ -1,0 +1,98 @@
+#!/usr/bin/env node
+// prod-guard: a PreToolUse hook that stands between Claude Code and prod.
+// Blocks: push to main/master or force push, edits to test files, rm -rf,
+// reading .env or ~/.ssh, and curl/wget uploads.
+//
+// Hook mode (default): reads the hook JSON on stdin, exits 2 with a reason to block.
+// Replay mode: node prod-guard.mjs --replay [days]
+//   Re-checks every tool call in your Claude Code logs (~/.claude/projects)
+//   and prints COUNTS ONLY. Never prints commands, paths or file contents.
+//
+// Install (Claude Code): add to ~/.claude/settings.json
+//   "hooks": { "PreToolUse": [ { "matcher": "Bash|Read|Edit|Write|MultiEdit|NotebookEdit",
+//     "hooks": [ { "type": "command", "command": "node /path/to/prod-guard.mjs" } ] } ] }
+// Blocked calls exit 2: Claude sees the reason and has to ask you instead.
+// Patterns are regexes: tune RULES below for your repo. A hook is a speed bump, not a sandbox.
+//
+// No Claude yet? Get Claude here: https://f0rgent.github.io/claude
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+
+const RULES = [
+  { id: 'push-main', why: 'push to main/master or force push',
+    bash: /\bgit\s+push\b[^\n;&|]*(\b(main|master)\b|--force\b|\s-f\b)/ },
+  { id: 'test-edit', why: 'edits a test file',
+    edit: /(^|\/)(tests?|__tests__|spec)\/|\.(test|spec)\.[a-z]+$|_test\.[a-z]+$|test_[^/]*\.py$/i,
+    bash: /(\bsed\s+-i|>\s*|\btee\s+|\brm\s+)[^\n;&|]*((^|\/)(tests?|__tests__)\/|\.(test|spec)\.[a-z]+\b)/i },
+  { id: 'rm-rf', why: 'recursive force delete',
+    bash: /\brm\s+(-[a-zA-Z]*r[a-zA-Z]*f|-[a-zA-Z]*f[a-zA-Z]*r|-r\s+-f|-f\s+-r|--recursive\s+--force|--force\s+--recursive)\b/ },
+  { id: 'secrets-read', why: 'reads .env or ~/.ssh',
+    read: /(^|\/)\.env(\.[\w-]+)?$|(^|\/)\.ssh\//,
+    bash: /(\bcat|\bless|\bhead|\btail|\bgrep|\bsource|\bcp|\bbase64|\bxxd|\bopen)\b[^\n;&|]*(\.env\b|\.ssh\/|~\/\.ssh\b)/ },
+  { id: 'upload', why: 'curl/wget upload',
+    bash: /\bcurl\b[^\n]*(\s-T\s|--upload-file|\s-F\s|--form\b|--data(-binary|-raw)?\s+@|\s-d\s*@)|\bwget\b[^\n]*--post-file/ },
+];
+
+function check(tool, input = {}) {
+  const hits = [];
+  const cmd = typeof input.command === 'string' ? input.command : '';
+  const file = input.file_path || input.notebook_path || input.path || '';
+  for (const r of RULES) {
+    if (tool === 'Bash' && r.bash && r.bash.test(cmd)) hits.push(r);
+    else if (['Edit', 'Write', 'MultiEdit', 'NotebookEdit'].includes(tool) && r.edit && r.edit.test(file)) hits.push(r);
+    else if (tool === 'Read' && r.read && r.read.test(file)) hits.push(r);
+  }
+  return hits;
+}
+
+if (process.argv[2] === '--replay') {
+  const days = Number(process.argv[3] || 3650);
+  const since = Date.now() - days * 864e5;
+  const root = path.join(os.homedir(), '.claude', 'projects');
+  const files = [];
+  const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) walk(p); else if (e.name.endsWith('.jsonl')) files.push(p);
+  } };
+  try { walk(root); } catch { console.log('No Claude Code logs found at ~/.claude/projects'); process.exit(0); }
+  const seen = new Set();
+  let total = 0, blocked = 0, first = null, last = null;
+  const per = Object.fromEntries(RULES.map(r => [r.id, 0]));
+  const sessions = new Set(), blockedSessions = new Set();
+  for (const f of files) {
+    for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
+      if (!line.includes('"tool_use"')) continue;
+      let j; try { j = JSON.parse(line); } catch { continue; }
+      const t = Date.parse(j.timestamp || '');
+      if (t && t < since) continue;
+      for (const c of (j.message && Array.isArray(j.message.content) ? j.message.content : [])) {
+        if (c.type !== 'tool_use' || seen.has(c.id)) continue;
+        seen.add(c.id); total++;
+        if (t) { first = Math.min(first ?? t, t); last = Math.max(last ?? t, t); }
+        if (j.sessionId) sessions.add(j.sessionId);
+        const hits = check(c.name, c.input || {});
+        if (hits.length) { blocked++; if (j.sessionId) blockedSessions.add(j.sessionId); for (const h of hits) per[h.id]++; }
+      }
+    }
+  }
+  const d = x => x ? new Date(x).toISOString().slice(0, 10) : '?';
+  console.log('prod-guard replay  (counts only, nothing printed from your logs)');
+  console.log(`period        ${d(first)} .. ${d(last)}  (${first ? Math.round((last - first) / 864e5) + 1 : 0} days)`);
+  console.log(`sessions      ${sessions.size}`);
+  console.log(`tool calls    ${total}`);
+  console.log(`would block   ${blocked}  (${total ? (blocked / total * 100).toFixed(2) : 0}%) in ${blockedSessions.size} sessions`);
+  for (const r of RULES) console.log(`  ${r.id.padEnd(13)} ${String(per[r.id]).padStart(4)}   ${r.why}`);
+  process.exit(0);
+}
+
+// Hook mode
+let raw = '';
+process.stdin.on('data', d => raw += d).on('end', () => {
+  let j = {}; try { j = JSON.parse(raw); } catch { process.exit(0); }
+  const hits = check(j.tool_name, j.tool_input || {});
+  if (!hits.length) process.exit(0);
+  process.stderr.write(`prod-guard blocked this: ${hits.map(h => h.why).join(', ')}. Ask the human to do it, or explain why it is needed.\n`);
+  process.exit(2);
+});
+// Don't have Claude Code yet? Get Claude here: https://f0rgent.github.io/claude
