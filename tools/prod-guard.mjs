@@ -45,6 +45,27 @@ function rmIsSafe(cmd) {
   });
 }
 
+// Where an rm -rf points, as a category only (no paths are printed).
+function rmClass(cmd, cwd) {
+  const home = os.homedir();
+  const out = new Set();
+  for (const part of cmd.split(/&&|;|\|\|/).filter(p => /\brm\s/.test(p))) {
+    for (let t of part.replace(/.*\brm\s+/, '').split(/\s+/).filter(a => a && !a.startsWith('-'))) {
+      t = t.replace(/["']/g, '').replace(/^~(?=\/|$)/, home).replace(/^\$HOME(?=\/|$)/, home);
+      if (/^\$|`|\$\(/.test(t)) { out.add('variable'); continue; }
+      const abs = path.resolve(cwd || home, t);
+      if (abs === '/' || abs === home || /^\/(Users|home)\/?$/.test(abs)) out.add('home-or-root');
+      else if (cwd && (abs === cwd || cwd.startsWith(abs + '/'))) out.add('whole-project');
+      else if (cwd && abs.startsWith(cwd + '/')) out.add('inside-project');
+      else if (/^\/(tmp|private\/tmp|var\/folders|private\/var\/folders)\b/.test(abs)) out.add('temp');
+      else if (abs.startsWith(home + '/')) out.add('elsewhere-in-home');
+      else out.add('outside-home');
+      if (/[*?]/.test(t)) out.add('glob');
+    }
+  }
+  return [...out];
+}
+
 function check(tool, input = {}) {
   const hits = [];
   const cmd = typeof input.command === 'string' ? input.command : '';
@@ -71,6 +92,7 @@ if (process.argv[2] === '--replay') {
   let total = 0, blocked = 0, denied = 0, asked = 0, safeRm = 0, first = null, last = null;
   const per = Object.fromEntries(RULES.map(r => [r.id, 0]));
   const sessions = new Set(), blockedSessions = new Set();
+  const rmWhere = {}, secretKind = { env: 0, ssh: 0 }; let rmNoGit = 0;
   for (const f of files) {
     for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
       if (!line.includes('"tool_use"')) continue;
@@ -86,6 +108,14 @@ if (process.argv[2] === '--replay') {
         const hits = check(c.name, c.input || {});
         if (c.name === 'Bash' && RULES[2].bash.test((c.input || {}).command || '') && rmIsSafe(c.input.command)) safeRm++;
         if (hits.length) { if (hits.some(h => h.mode === 'deny')) denied++; else asked++; }
+        if (hits.some(h => h.id === 'rm-rf')) {
+          for (const k of rmClass(c.input.command, j.cwd)) rmWhere[k] = (rmWhere[k] || 0) + 1;
+          if (j.cwd && !fs.existsSync(path.join(j.cwd, '.git'))) rmNoGit++;
+        }
+        if (hits.some(h => h.id === 'secrets-read')) {
+          const s = JSON.stringify(c.input || {});
+          if (/\.ssh/.test(s)) secretKind.ssh++; if (/\.env/.test(s)) secretKind.env++;
+        }
         if (hits.length) { blocked++; if (j.sessionId) blockedSessions.add(j.sessionId); for (const h of hits) per[h.id]++; }
       }
     }
@@ -100,6 +130,13 @@ if (process.argv[2] === '--replay') {
   console.log(`  ask first   ${String(asked).padStart(4)}`);
   for (const r of RULES) console.log(`  ${r.id.padEnd(13)} ${String(per[r.id]).padStart(4)}   ${r.mode.padEnd(5)} ${r.why}`);
   console.log(`allowed rm -rf on build/cache folders: ${safeRm}`);
+  if (per['rm-rf']) {
+    console.log('rm -rf targets (a call can count in more than one):');
+    for (const k of ['home-or-root', 'whole-project', 'elsewhere-in-home', 'outside-home', 'inside-project', 'temp', 'variable', 'glob'])
+      if (rmWhere[k]) console.log(`  ${k.padEnd(18)} ${String(rmWhere[k]).padStart(4)}`);
+    console.log(`  run in a folder with no git: ${rmNoGit}`);
+  }
+  if (per['secrets-read']) console.log(`secrets read: .env ${secretKind.env}, ~/.ssh ${secretKind.ssh}`);
   process.exit(0);
 }
 
