@@ -11,7 +11,8 @@
 // Install (Claude Code): add to ~/.claude/settings.json
 //   "hooks": { "PreToolUse": [ { "matcher": "Bash|Read|Edit|Write|MultiEdit|NotebookEdit",
 //     "hooks": [ { "type": "command", "command": "node /path/to/prod-guard.mjs" } ] } ] }
-// Blocked calls exit 2: Claude sees the reason and has to ask you instead.
+// deny: push to main, secrets, uploads. ask: rm -rf and test edits (you approve or refuse).
+// rm -rf on build/cache folders (dist, build, node_modules, .next, coverage...) is allowed.
 // Patterns are regexes: tune RULES below for your repo. A hook is a speed bump, not a sandbox.
 //
 // No Claude yet? Get Claude here: https://f0rgent.github.io/claude
@@ -20,26 +21,36 @@ import path from 'node:path';
 import os from 'node:os';
 
 const RULES = [
-  { id: 'push-main', why: 'push to main/master or force push',
+  { id: 'push-main', mode: 'deny', why: 'push to main/master or force push',
     bash: /\bgit\s+push\b[^\n;&|]*(\b(main|master)\b|--force\b|\s-f\b)/ },
-  { id: 'test-edit', why: 'edits a test file',
+  { id: 'test-edit', mode: 'ask', why: 'edits a test file',
     edit: /(^|\/)(tests?|__tests__|spec)\/|\.(test|spec)\.[a-z]+$|_test\.[a-z]+$|test_[^/]*\.py$/i,
     bash: /(\bsed\s+-i|>\s*|\btee\s+|\brm\s+)[^\n;&|]*((^|\/)(tests?|__tests__)\/|\.(test|spec)\.[a-z]+\b)/i },
-  { id: 'rm-rf', why: 'recursive force delete',
+  { id: 'rm-rf', mode: 'ask', why: 'recursive force delete',
     bash: /\brm\s+(-[a-zA-Z]*r[a-zA-Z]*f|-[a-zA-Z]*f[a-zA-Z]*r|-r\s+-f|-f\s+-r|--recursive\s+--force|--force\s+--recursive)\b/ },
-  { id: 'secrets-read', why: 'reads .env or ~/.ssh',
+  { id: 'secrets-read', mode: 'deny', why: 'reads .env or ~/.ssh',
     read: /(^|\/)\.env(\.[\w-]+)?$|(^|\/)\.ssh\//,
     bash: /(\bcat|\bless|\bhead|\btail|\bgrep|\bsource|\bcp|\bbase64|\bxxd|\bopen)\b[^\n;&|]*(\.env\b|\.ssh\/|~\/\.ssh\b)/ },
-  { id: 'upload', why: 'curl/wget upload',
+  { id: 'upload', mode: 'deny', why: 'curl/wget upload',
     bash: /\bcurl\b[^\n]*(\s-T\s|--upload-file|\s-F\s|--form\b|--data(-binary|-raw)?\s+@|\s-d\s*@)|\bwget\b[^\n]*--post-file/ },
 ];
+
+// rm -rf is allowed when every target is a build/cache folder.
+const SAFE_RM = /^(\.\/)?([\w.-]+\/)*(node_modules|dist|build|out|\.next|\.nuxt|\.turbo|\.cache|coverage|target|__pycache__|\.pytest_cache|tmp)\/?$/;
+function rmIsSafe(cmd) {
+  const parts = cmd.split(/&&|;|\|\|/).filter(p => /\brm\s/.test(p));
+  return parts.length > 0 && parts.every(p => {
+    const targets = p.replace(/.*\brm\s+/, '').split(/\s+/).filter(a => a && !a.startsWith('-'));
+    return targets.length > 0 && targets.every(t => SAFE_RM.test(t.replace(/["']/g, '')));
+  });
+}
 
 function check(tool, input = {}) {
   const hits = [];
   const cmd = typeof input.command === 'string' ? input.command : '';
   const file = input.file_path || input.notebook_path || input.path || '';
   for (const r of RULES) {
-    if (tool === 'Bash' && r.bash && r.bash.test(cmd)) hits.push(r);
+    if (tool === 'Bash' && r.bash && r.bash.test(cmd)) { if (!(r.id === 'rm-rf' && rmIsSafe(cmd))) hits.push(r); }
     else if (['Edit', 'Write', 'MultiEdit', 'NotebookEdit'].includes(tool) && r.edit && r.edit.test(file)) hits.push(r);
     else if (tool === 'Read' && r.read && r.read.test(file)) hits.push(r);
   }
@@ -57,7 +68,7 @@ if (process.argv[2] === '--replay') {
   } };
   try { walk(root); } catch { console.log('No Claude Code logs found at ~/.claude/projects'); process.exit(0); }
   const seen = new Set();
-  let total = 0, blocked = 0, first = null, last = null;
+  let total = 0, blocked = 0, denied = 0, asked = 0, safeRm = 0, first = null, last = null;
   const per = Object.fromEntries(RULES.map(r => [r.id, 0]));
   const sessions = new Set(), blockedSessions = new Set();
   for (const f of files) {
@@ -72,6 +83,8 @@ if (process.argv[2] === '--replay') {
         if (t) { first = Math.min(first ?? t, t); last = Math.max(last ?? t, t); }
         if (j.sessionId) sessions.add(j.sessionId);
         const hits = check(c.name, c.input || {});
+        if (c.name === 'Bash' && RULES[2].bash.test((c.input || {}).command || '') && rmIsSafe(c.input.command)) safeRm++;
+        if (hits.length) { if (hits.some(h => h.mode === 'deny')) denied++; else asked++; }
         if (hits.length) { blocked++; if (j.sessionId) blockedSessions.add(j.sessionId); for (const h of hits) per[h.id]++; }
       }
     }
@@ -81,8 +94,11 @@ if (process.argv[2] === '--replay') {
   console.log(`period        ${d(first)} .. ${d(last)}  (${first ? Math.round((last - first) / 864e5) + 1 : 0} days)`);
   console.log(`sessions      ${sessions.size}`);
   console.log(`tool calls    ${total}`);
-  console.log(`would block   ${blocked}  (${total ? (blocked / total * 100).toFixed(2) : 0}%) in ${blockedSessions.size} sessions`);
-  for (const r of RULES) console.log(`  ${r.id.padEnd(13)} ${String(per[r.id]).padStart(4)}   ${r.why}`);
+  console.log(`would stop    ${blocked}  (${total ? (blocked / total * 100).toFixed(2) : 0}%) in ${blockedSessions.size} sessions`);
+  console.log(`  deny        ${String(denied).padStart(4)}`);
+  console.log(`  ask first   ${String(asked).padStart(4)}`);
+  for (const r of RULES) console.log(`  ${r.id.padEnd(13)} ${String(per[r.id]).padStart(4)}   ${r.mode.padEnd(5)} ${r.why}`);
+  console.log(`allowed rm -rf on build/cache folders: ${safeRm}`);
   process.exit(0);
 }
 
@@ -92,7 +108,9 @@ process.stdin.on('data', d => raw += d).on('end', () => {
   let j = {}; try { j = JSON.parse(raw); } catch { process.exit(0); }
   const hits = check(j.tool_name, j.tool_input || {});
   if (!hits.length) process.exit(0);
-  process.stderr.write(`prod-guard blocked this: ${hits.map(h => h.why).join(', ')}. Ask the human to do it, or explain why it is needed.\n`);
-  process.exit(2);
+  const decision = hits.some(h => h.mode === 'deny') ? 'deny' : 'ask';
+  const reason = `prod-guard: ${hits.map(h => h.why).join(', ')}.` + (decision === 'deny' ? ' Blocked. Ask the human to do it.' : ' Asking the human first.');
+  process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: 'PreToolUse', permissionDecision: decision, permissionDecisionReason: reason } }) + '\n');
+  process.exit(0);
 });
 // Don't have Claude Code yet? Get Claude here: https://f0rgent.github.io/claude
