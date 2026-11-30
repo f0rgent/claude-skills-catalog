@@ -54,8 +54,6 @@ function* walk(d) {
   }
 }
 
-const SHOW = process.env.SHOW === '1'
-const samples = []
 const s = { sessions: 0, calls: 0, tools: {}, bash: 0, files: new Set(), edits: 0, web: 0, risky: {}, riskyTotal: 0, nightCalls: 0, days: new Set(), first: Infinity, last: 0 }
 for (const f of walk(ROOT)) {
   try { if (statSync(f).mtimeMs < since) continue } catch { continue }
@@ -87,7 +85,7 @@ for (const f of walk(ROOT)) {
         hit = hit || FILES.find(([re]) => re.test(fp))
       }
       if (/^Web(Fetch|Search)$/.test(c.name)) s.web++
-      if (hit) { s.risky[hit[1]] = (s.risky[hit[1]] || 0) + 1; s.riskyTotal++; if (SHOW && samples.length < 40) samples.push(`${new Date(ts).toISOString().slice(0,16)} ${hit[1]} :: ${String(i.command || fp).split('\n')[0].slice(0, 90)}`) }
+      if (hit) { s.risky[hit[1]] = (s.risky[hit[1]] || 0) + 1; s.riskyTotal++ }
     }
   }
   if (had) s.sessions++
@@ -102,4 +100,3 @@ console.log(`calls between 00:00 and 06:00: ${s.nightCalls}`)
 console.log(`top tools: ${top.map(([k, v]) => `${k} ${v}`).join(', ')}`)
 console.log(`RISKY MOVES: ${s.riskyTotal}`)
 for (const [k, v] of Object.entries(s.risky).sort((a, b) => b[1] - a[1])) console.log(`  ${k}: ${v}`)
-if (SHOW) { console.log('--- samples (first line, 90 chars) ---'); for (const x of samples) console.log(x) }

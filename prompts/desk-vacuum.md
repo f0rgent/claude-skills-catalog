@@ -22,6 +22,7 @@ HOMES       = documents:   ~/Documents/From Desktop
 LOG         = ~/Documents/From Desktop/_vacuum-log/{YYYY-MM-DD}
 NEVER_TOUCH = keep, .app          # any file or folder whose name contains one of these stays where it is
 OLDER_THAN  = 0d                  # only move files not opened for this long (0d = everything)
+KEEP_NEWEST = true                # in a group of "final" versions, the newest one stays on the desktop
 DRY_RUN     = true                # true = show the plan only, move nothing
 LIVE_VIEW   = true                # build a local HTML page with the vacuum driving over your files
 
@@ -39,7 +40,7 @@ HOW TO WORK
    - anything else: HOMES.other, grouped by type
    - unsure: HOMES.review with a one-line reason
 3. Clean while you file:
-   - "final" versions (final, final2, FINAL, v2, v3, copy, (1)): group by base name. The newest one goes to its home, the older ones go next to it into an _older-versions subfolder.
+   - "final" versions (final, final2, FINAL, v2, v3, copy, (1)): group by base name. If KEEP_NEWEST = true, the newest one stays on the desktop; otherwise it goes to its home. The older ones go to its home folder into an _older-versions subfolder.
    - exact duplicates (same hash): one copy goes to its home, the rest into a _duplicates subfolder next to it.
    - empty folders and "untitled folder" folders: move them into LOG/empty-folders.
    - anything matching NEVER_TOUCH: leave it on the desktop and list it.
@@ -59,7 +60,7 @@ RULES
 
 ## Other things the vacuum can pick up (add to the bins or NEVER_TOUCH)
 
-- ~/Downloads with the same rules and undo
+- downloads older than 30 days in ~/Downloads, with the same rules and undo
 - half-finished exports: render-1.mp4, render-2.mp4, export (3).mov
 - zoom and meeting recordings older than a week
 - invoices and receipts into one docs/receipts bin
