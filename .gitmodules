@@ -465,3 +465,27 @@
 	path = vendor/n8n-io_n8n
 	url = https://github.com/n8n-io/n8n.git
 	shallow = true
+[submodule "vendor/ai-job-search-dev_ai-job-search"]
+	path = vendor/ai-job-search-dev_ai-job-search
+	url = https://github.com/ai-job-search-dev/ai-job-search.git
+	shallow = true
+[submodule "vendor/career-ops-hq_career-ops"]
+	path = vendor/career-ops-hq_career-ops
+	url = https://github.com/career-ops-hq/career-ops.git
+	shallow = true
+[submodule "vendor/agent-data_job-search"]
+	path = vendor/agent-data_job-search
+	url = https://github.com/agent-data/job-search.git
+	shallow = true
+[submodule "vendor/srbhr_Resume-Matcher"]
+	path = vendor/srbhr_Resume-Matcher
+	url = https://github.com/srbhr/Resume-Matcher.git
+	shallow = true
+[submodule "vendor/LofiSu_OfferHunter"]
+	path = vendor/LofiSu_OfferHunter
+	url = https://github.com/LofiSu/OfferHunter.git
+	shallow = true
+[submodule "vendor/stickerdaniel_linkedin-mcp-server"]
+	path = vendor/stickerdaniel_linkedin-mcp-server
+	url = https://github.com/stickerdaniel/linkedin-mcp-server.git
+	shallow = true
