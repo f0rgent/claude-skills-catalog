@@ -489,3 +489,23 @@
 	path = vendor/stickerdaniel_linkedin-mcp-server
 	url = https://github.com/stickerdaniel/linkedin-mcp-server.git
 	shallow = true
+[submodule "vendor/huggingface_skills"]
+	path = vendor/huggingface_skills
+	url = https://github.com/huggingface/skills.git
+	shallow = true
+[submodule "vendor/openai_plugins"]
+	path = vendor/openai_plugins
+	url = https://github.com/openai/plugins.git
+	shallow = true
+[submodule "vendor/NVIDIA_skills"]
+	path = vendor/NVIDIA_skills
+	url = https://github.com/NVIDIA/skills.git
+	shallow = true
+[submodule "vendor/microsoft_skills"]
+	path = vendor/microsoft_skills
+	url = https://github.com/microsoft/skills.git
+	shallow = true
+[submodule "vendor/awslabs_cli-agent-orchestrator"]
+	path = vendor/awslabs_cli-agent-orchestrator
+	url = https://github.com/awslabs/cli-agent-orchestrator.git
+	shallow = true
