@@ -118,3 +118,8 @@ agent-data/job-search
 srbhr/Resume-Matcher
 LofiSu/OfferHunter
 stickerdaniel/linkedin-mcp-server
+huggingface/skills
+openai/plugins
+NVIDIA/skills
+microsoft/skills
+awslabs/cli-agent-orchestrator
