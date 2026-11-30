@@ -79,6 +79,7 @@ if (process.argv[2] === '--replay') {
       if (t && t < since) continue;
       for (const c of (j.message && Array.isArray(j.message.content) ? j.message.content : [])) {
         if (c.type !== 'tool_use' || seen.has(c.id)) continue;
+        if (JSON.stringify(c.input || {}).includes('prod-guard')) continue; // skip runs/tests of this tool
         seen.add(c.id); total++;
         if (t) { first = Math.min(first ?? t, t); last = Math.max(last ?? t, t); }
         if (j.sessionId) sessions.add(j.sessionId);
