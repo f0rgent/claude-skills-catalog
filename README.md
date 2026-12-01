@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v4.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-4713-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-125-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-4840-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-131-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-15-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -56,7 +56,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>40 picks</sub></td>
 <td align="center" width="25%"><a href="#s6"><h1>📈</h1><b>Marketing</b></a><br><sub>32 picks</sub></td>
 <td align="center" width="25%"><a href="#s7"><h1>✍️</h1><b>Copywriting</b></a><br><sub>21 picks</sub></td>
-<td align="center" width="25%"><a href="#s8"><h1>📱</h1><b>SMM</b></a><br><sub>22 picks</sub></td>
+<td align="center" width="25%"><a href="#s8"><h1>📱</h1><b>SMM</b></a><br><sub>28 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>14 picks</sub></td>
@@ -67,7 +67,7 @@ If you install nothing else, install these.
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
 <td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
-<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>29 picks</sub></td>
+<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
 </tr>
 </table>
 
@@ -434,7 +434,7 @@ Social content, scheduling, analytics.
 | [**influencer-marketing**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing) | Finds, vets and briefs creators | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | [**co-marketing**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing) | Partner campaigns | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 
-<details><summary><b>Show all 22 smm skills</b></summary>
+<details><summary><b>Show all 28 smm skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -457,6 +457,12 @@ Social content, scheduling, analytics.
 | [**ig-viral**](https://github.com/Jakeschincariol/instagram-agent-skill/tree/main/skills/ig-viral) | Finds reels working in your niche and ranks them by how far each beat its account | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) |
 | [**ig-profile**](https://github.com/Jakeschincariol/instagram-agent-skill/tree/main/skills/ig-profile) | Scores an Instagram profile out of 100 and rewrites what lost points | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) |
 | [**ig-human**](https://github.com/Jakeschincariol/instagram-agent-skill/tree/main/skills/ig-human) | Strips em dashes, slop words and watermark characters from any draft | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) |
+| [**outlier-post-finder**](https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/outlier-post-finder) | Finds posts that beat their own account's baseline on TikTok, Instagram, YouTube and X (needs a ScrapeCreators key) | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) |
+| [**comment-mining / trend-discovery**](https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/comment-mining) | Mines comments for customer language and objections, spots trends in a niche (13 research skills) | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) |
+| [**x-growth / viral-reverse-engineering**](https://github.com/pavelhov/social-media-skills/tree/main/skills/x-growth) | 107 social skills: X, Threads, TikTok, LinkedIn growth, hooks, replies, why a post went viral | [pavelhov/social-media-skills](https://github.com/pavelhov/social-media-skills) |
+| [**reel**](https://github.com/dawoodabdullah010/insta-reel-research) | Video link in, Markdown out: hook, transcript, shot-by-shot table, caption script | [dawoodabdullah010/insta-reel-research](https://github.com/dawoodabdullah010/insta-reel-research) |
+| [**create-viral-content**](https://github.com/aaaronmiller/create-viral-content) | Writes and sharpens posts, threads, hooks and scripts so they spread and read as human | [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) |
+| [**socai-cli**](https://github.com/socai-io/socai/tree/main/skills/socai-cli) | Real posts and comments from Xiaohongshu, Douyin, TikTok, Instagram, LinkedIn for your agent | [socai-io/socai](https://github.com/socai-io/socai) |
 
 </details>
 
@@ -708,14 +714,15 @@ For people building agents.
 
 | Skill | What it does | Repo |
 |---|---|---|
+| [**repomix-explorer**](https://github.com/yamadashy/repomix/tree/main/skills/repomix-explorer) | Packs a whole repo into one file so the agent can read and search it | [yamadashy/repomix](https://github.com/yamadashy/repomix) |
 | [**context-optimization**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Context budgeting so the agent doesn't degrade | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 | [**context-compression**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Compaction for long sessions | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
-| [**multi-agent-patterns**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Multi-agent design | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 
-<details><summary><b>Show all 29 ai agents skills</b></summary>
+<details><summary><b>Show all 30 ai agents skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
+| [**multi-agent-patterns**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Multi-agent design | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 | [**memory-systems**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Persistent agent memory | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 | [**harness-engineering**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Designing autonomous agent harnesses | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 | [**tool-design**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Tool interfaces agents use well | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
@@ -754,7 +761,7 @@ For people building agents.
 
 ## 📚 Full index
 
-<details><summary><b>All 4713 skills, grouped by repo</b></summary>
+<details><summary><b>All 4840 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -854,6 +861,12 @@ For people building agents.
 | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (77) |  | Apache-2.0 | ai-behavior-trees-utility-ai, audio-design, bevy-ecs, camera-systems, card-game, create-game-assets, defold-core, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-feel, game-jam, game-ui-ux, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, input-systems, itch-publish, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, router, rpg, save-systems, shader-programming, steam-publish, survival-crafting, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, visual-novel |
 | [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) (1) |  | Apache-2.0 | sprite-gen |
 | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) (13) |  | MIT | ig-audit, ig-caption, ig-carousel, ig-comment, ig-dm, ig-human, ig-plan, ig-profile, ig-reel, ig-reply, ig-repurpose, ig-story, ig-viral |
+| [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) (13) |  | MIT | ad-library-teardown, audience-research, comment-mining, competitor-social-research, content-repurposing, creator-profile-teardown, influencer-prospecting, outlier-post-finder, product-demand-research, scrapecreators-api, social-listening-brief, transcript-intelligence, trend-discovery |
+| [pavelhov/social-media-skills](https://github.com/pavelhov/social-media-skills) (107) |  | MIT | ai-image-editing, ai-music-and-sound, ai-search-optimization, ai-video, ai-voiceover, analytics-and-reporting, audience-research, batch-content-plan, before-after-and-transformation, behind-the-scenes-and-founder, brand-profile, campaign-and-launch-planning, canva, capcut, caption-writer, captions-and-clipping, carousel-writer, collabs-and-cross-promotion, community-management, competitor-analysis, content-audit, content-calendar, content-pillars, content-recycling, content-research-and-sourcing, contrarian-and-opinion, creator-monetization, crisis-and-moderation, cross-platform-repurposing, data-and-original-research, descript, design-and-templates, educational-content-and-how-to, email-and-newsletter, engagement-routine, experimentation-and-ab-testing, facebook-groups, facebook-strategy, flux, goals-and-kpis, grok-imagine, hashtag-strategy, heygen, hook-writer, idea-generation-and-ideation, ideogram, image-prompt, infographic-and-data-viz, instagram-growth, instagram-reels-publishing, instagram-seo, interactive-content, kling, lead-magnets-and-funnels, link-in-bio-and-traffic, linkedin-company-pages, linkedin-growth, linkedin-post-writer, listicle-and-roundup, livestream-and-realtime, luma, meme-and-culture, nano-banana, opus-clip, pinterest-growth, pinterest-pin-design, pinterest-seo, platform-specs-and-validation, podcast-and-audiograms, profile-optimization, quote-cards-and-text-graphics, reddit-marketing, reels-script, reply-and-comment-writer, runway, scheduling-and-queue, scripting-and-storyboarding, seasonal-and-moment-marketing, short-form-video-script, social-proof-and-testimonials, social-selling-and-dm, social-seo, social-strategy, story-writer, storytelling-and-narrative, suno, synthesia, talking-head-and-piece-to-camera, text-post-and-microblog, thread-writer, threads-growth, threads-post, thumbnail-design, tiktok-growth, tiktok-photo-mode, tiktok-script, tiktok-video-publishing, trend-jacking, ugc-and-influencer, veo-3, viral-reverse-engineering, voice-builder, writing-style-and-tone, x-growth, youtube-long-form, youtube-publishing-and-metadata, youtube-shorts |
+| [socai-io/socai](https://github.com/socai-io/socai) (4) |  | Apache-2.0 | rsi, socai-cli, socai-social-research, xiaohongshu-socai |
+| [dawoodabdullah010/insta-reel-research](https://github.com/dawoodabdullah010/insta-reel-research) (1) |  | MIT | reel |
+| [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) (1) |  | none stated | create-viral-content |
+| [yamadashy/repomix](https://github.com/yamadashy/repomix) (1) |  | MIT | repomix-explorer |
 | [every-app/open-seo](https://github.com/every-app/open-seo) (12) |  | MIT | ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report |
 | [AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc) (4) |  | MIT | cannibalization-check, content-opportunities, indexing-audit, seo-weekly-report |
 | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) (16) |  | MIT | geo, geo-audit, geo-brand-mentions, geo-citability, geo-compare, geo-content, geo-crawlers, geo-llmstxt, geo-platform-optimizer, geo-proposal, geo-prospect, geo-report, geo-report-pdf, geo-schema, geo-technical, geo-update |
