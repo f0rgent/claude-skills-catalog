@@ -123,3 +123,9 @@ openai/plugins
 NVIDIA/skills
 microsoft/skills
 awslabs/cli-agent-orchestrator
+ScrapeCreators/social-media-research-skills
+pavelhov/social-media-skills
+socai-io/socai
+dawoodabdullah010/insta-reel-research
+aaaronmiller/create-viral-content
+yamadashy/repomix

@@ -509,3 +509,27 @@
 	path = vendor/awslabs_cli-agent-orchestrator
 	url = https://github.com/awslabs/cli-agent-orchestrator.git
 	shallow = true
+[submodule "vendor/ScrapeCreators_social-media-research-skills"]
+	path = vendor/ScrapeCreators_social-media-research-skills
+	url = https://github.com/ScrapeCreators/social-media-research-skills.git
+	shallow = true
+[submodule "vendor/pavelhov_social-media-skills"]
+	path = vendor/pavelhov_social-media-skills
+	url = https://github.com/pavelhov/social-media-skills.git
+	shallow = true
+[submodule "vendor/socai-io_socai"]
+	path = vendor/socai-io_socai
+	url = https://github.com/socai-io/socai.git
+	shallow = true
+[submodule "vendor/dawoodabdullah010_insta-reel-research"]
+	path = vendor/dawoodabdullah010_insta-reel-research
+	url = https://github.com/dawoodabdullah010/insta-reel-research.git
+	shallow = true
+[submodule "vendor/aaaronmiller_create-viral-content"]
+	path = vendor/aaaronmiller_create-viral-content
+	url = https://github.com/aaaronmiller/create-viral-content.git
+	shallow = true
+[submodule "vendor/yamadashy_repomix"]
+	path = vendor/yamadashy_repomix
+	url = https://github.com/yamadashy/repomix.git
+	shallow = true
