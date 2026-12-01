@@ -3,14 +3,17 @@
 // Blocks: push to main/master or force push, edits to test files, rm -rf,
 // reading .env or ~/.ssh, and curl/wget uploads.
 //
-// Hook mode (default): reads the hook JSON on stdin, exits 2 with a reason to block.
+// Hook mode (default): reads the hook JSON on stdin, prints a deny or ask decision.
 // Replay mode: node prod-guard.mjs --replay [days]
 //   Re-checks every tool call in your Claude Code logs (~/.claude/projects)
 //   and prints COUNTS ONLY. Never prints commands, paths or file contents.
 //
 // Install (Claude Code): add to ~/.claude/settings.json
 //   "hooks": { "PreToolUse": [ { "matcher": "Bash|Read|Edit|Write|MultiEdit|NotebookEdit",
-//     "hooks": [ { "type": "command", "command": "node /path/to/prod-guard.mjs" } ] } ] }
+//     "hooks": [ { "type": "command", "command": "node /path/to/prod-guard.mjs",
+//                  "onFailure": "block" } ] } ] }
+// onFailure "block" (Claude Code v2.1.295+) makes the hook fail closed: if it crashes or
+// times out, the tool call is blocked instead of going through.
 // deny: push to main, secrets, uploads. ask: rm -rf and test edits (you approve or refuse).
 // rm -rf on build/cache folders (dist, build, node_modules, .next, coverage...) is allowed.
 // Patterns are regexes: tune RULES below for your repo. A hook is a speed bump, not a sandbox.
