@@ -119,6 +119,9 @@ for model, c in M.items():
 tot = sum(cost.values())
 if tot:
     print(f"API-equivalent cost   ${tot:,.0f}")
-    for k in ("reading old context", "loading new context", "writing"):
-        print(f"  {k:22s} ${cost[k]:>8,.0f}  {cost[k]*100/tot:>3.0f}%")
+    rd = cost["reading old context"] + cost["loading new context"]
+    print(f"  {'reading context':22s} ${rd:>8,.0f}  {rd*100/tot:>3.0f}%")
+    for k, label in (("reading old context", "  old history"), ("loading new context", "  new context")):
+        print(f"  {label:22s} ${cost[k]:>8,.0f}  {cost[k]*100/tot:>3.0f}%")
+    print(f"  {'writing':22s} ${cost['writing']:>8,.0f}  {cost['writing']*100/tot:>3.0f}%")
     if unknown: print("  (some models have no price in the table and are left out)")
