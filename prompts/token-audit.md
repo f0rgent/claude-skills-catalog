@@ -21,7 +21,7 @@ python3 token_audit.py --days 45
 python3 token_audit.py --days 7
 ```
 
-It reads `~/.claude/projects/**/*.jsonl` on your machine and prints counts only: sessions, tokens in/out, the read-to-write ratio, average context per call, repeated file reads, screenshots, and which tools put the most output into context. Nothing is printed from your logs and nothing leaves your machine.
+It reads `~/.claude/projects/**/*.jsonl` on your machine and prints counts only: sessions, tokens in/out, the read-to-write ratio, average context per call, repeated file reads, screenshots, which tools put the most output into context, and the API-equivalent cost split into re-reading, new context and writing. Nothing is printed from your logs and nothing leaves your machine.
 
 ## 2. Paste into CLAUDE.md
 

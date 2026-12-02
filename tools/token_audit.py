@@ -23,6 +23,7 @@ def ts(d):
     except Exception: return None
 
 U = collections.Counter()          # usage sums
+M = collections.defaultdict(collections.Counter)  # per-model usage
 tool_calls = collections.Counter() # calls per tool
 tool_chars = collections.Counter() # result size (chars) per tool
 reads = collections.Counter()      # (session, file) -> read count
@@ -50,6 +51,9 @@ for f in glob.glob(os.path.join(a.root, "**", "*.jsonl"), recursive=True):
                 seen_msg.add(mid)
                 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens"):
                     U[k] += u.get(k) or 0
+                    M[m.get("model", "?")][k] += u.get(k) or 0
+                cc = u.get("cache_creation") or {}
+                M[m.get("model", "?")]["w1h"] += cc.get("ephemeral_1h_input_tokens") or 0
                 ctx.append((u.get("input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0) + (u.get("cache_read_input_tokens") or 0))
                 sessions.add(sid); first = min(first or t, t); last = max(last or t, t)
             for c in m.get("content") or []:
@@ -98,3 +102,23 @@ print(f"screenshots   {images}")
 print("tool output that went into context (est. tokens, share):")
 for k, v in sorted(tool_tok.items(), key=lambda x: -x[1])[:8]:
     print(f"  {k:28s} {v:>12,}  {v*100//tt:>3}%  ({tool_calls[k]} calls)")
+
+# API-equivalent cost (USD per 1M tokens: input, output, cache read). Cache writes: 1.25x input (5 min), 2x input (1 h).
+PRICES = {"opus-5-5": (4, 20, 0.20), "fable-5-2": (8, 40, 0.20), "sonnet-5-5": (2, 10, 0.10), "haiku-5-5": (0.10, 0.50, 0.01),
+          "opus-5": (5, 25, 0.50), "fable-5-1": (10, 50, 0.25), "fable-5": (10, 50, 0.25), "sonnet-5": (2, 10, 0.20)}
+cost = collections.Counter(); unknown = 0
+for model, c in M.items():
+    pr = next((v for k, v in sorted(PRICES.items(), key=lambda x: -len(x[0])) if model.endswith(k)), None)
+    if not pr:
+        unknown += c["output_tokens"]; continue
+    pin, pout, pread = pr
+    w1 = c["w1h"]; w5 = c["cache_creation_input_tokens"] - w1
+    cost["reading old context"] += c["cache_read_input_tokens"] * pread / 1e6
+    cost["loading new context"] += (c["input_tokens"] * pin + w5 * pin * 1.25 + w1 * pin * 2) / 1e6
+    cost["writing"] += c["output_tokens"] * pout / 1e6
+tot = sum(cost.values())
+if tot:
+    print(f"API-equivalent cost   ${tot:,.0f}")
+    for k in ("reading old context", "loading new context", "writing"):
+        print(f"  {k:22s} ${cost[k]:>8,.0f}  {cost[k]*100/tot:>3.0f}%")
+    if unknown: print("  (some models have no price in the table and are left out)")
