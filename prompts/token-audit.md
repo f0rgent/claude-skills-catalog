@@ -1,11 +1,11 @@
 # Token audit: see where your Claude Code tokens go, then stop the re-reading
 
-I ran a script over 45 days of my own Claude Code logs (69 sessions, 5,413 model calls).
+I ran a script over 45 days of my own Claude Code logs (69 sessions, 5,457 model calls).
 
-- At API prices it would have cost **$586**. Claude actually writing anything: **$61**.
-- The other $525 was Claude reading context: $360 re-reading cached history, $164 writing new context into the cache.
-- 669 tokens read for every 1 written. My average step carried 336K tokens of old history.
-- Last 7 days alone: $304, more than half of the 45.
+- At API prices it would have cost **$588**. Claude actually writing anything: **$62**.
+- The other $526 was Claude reading context: $361 re-reading cached history, $165 writing new context into the cache.
+- 662 tokens read for every 1 written. My average step carried 335K tokens of old history.
+- Last 7 days alone: $306, more than half of the 45.
 - Biggest source of tool output: the browser. On X, one screenshot is about 1,600 tokens for 3 posts; the same page as text is about 900 tokens for 12 posts.
 
 Why: on every step, the agent re-reads the whole session from the top. The longer the session, the more every step costs. By step 200, step 1 has been read 200 times.
