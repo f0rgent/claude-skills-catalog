@@ -129,3 +129,6 @@ socai-io/socai
 dawoodabdullah010/insta-reel-research
 aaaronmiller/create-viral-content
 yamadashy/repomix
+machina-exm/dna-extractor
+machina-exm/anti-slop
+mvanhorn/last30days-skill

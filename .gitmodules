@@ -533,3 +533,15 @@
 	path = vendor/yamadashy_repomix
 	url = https://github.com/yamadashy/repomix.git
 	shallow = true
+[submodule "vendor/machina-exm_dna-extractor"]
+	path = vendor/machina-exm_dna-extractor
+	url = https://github.com/machina-exm/dna-extractor.git
+	shallow = true
+[submodule "vendor/machina-exm_anti-slop"]
+	path = vendor/machina-exm_anti-slop
+	url = https://github.com/machina-exm/anti-slop.git
+	shallow = true
+[submodule "vendor/mvanhorn_last30days-skill"]
+	path = vendor/mvanhorn_last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
+	shallow = true
