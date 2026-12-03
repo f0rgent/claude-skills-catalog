@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v5.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-4840-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-131-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-4843-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-134-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-15-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -56,7 +56,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>40 picks</sub></td>
 <td align="center" width="25%"><a href="#s6"><h1>📈</h1><b>Marketing</b></a><br><sub>32 picks</sub></td>
 <td align="center" width="25%"><a href="#s7"><h1>✍️</h1><b>Copywriting</b></a><br><sub>21 picks</sub></td>
-<td align="center" width="25%"><a href="#s8"><h1>📱</h1><b>SMM</b></a><br><sub>28 picks</sub></td>
+<td align="center" width="25%"><a href="#s8"><h1>📱</h1><b>SMM</b></a><br><sub>30 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>14 picks</sub></td>
@@ -66,7 +66,7 @@ If you install nothing else, install these.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>22 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
 </tr>
 </table>
@@ -434,7 +434,7 @@ Social content, scheduling, analytics.
 | [**influencer-marketing**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing) | Finds, vets and briefs creators | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | [**co-marketing**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing) | Partner campaigns | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 
-<details><summary><b>Show all 28 smm skills</b></summary>
+<details><summary><b>Show all 30 smm skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -462,6 +462,8 @@ Social content, scheduling, analytics.
 | [**x-growth / viral-reverse-engineering**](https://github.com/pavelhov/social-media-skills/tree/main/skills/x-growth) | 107 social skills: X, Threads, TikTok, LinkedIn growth, hooks, replies, why a post went viral | [pavelhov/social-media-skills](https://github.com/pavelhov/social-media-skills) |
 | [**reel**](https://github.com/dawoodabdullah010/insta-reel-research) | Video link in, Markdown out: hook, transcript, shot-by-shot table, caption script | [dawoodabdullah010/insta-reel-research](https://github.com/dawoodabdullah010/insta-reel-research) |
 | [**create-viral-content**](https://github.com/aaaronmiller/create-viral-content) | Writes and sharpens posts, threads, hooks and scripts so they spread and read as human | [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) |
+| [**dna-extractor**](https://github.com/machina-exm/dna-extractor) | Measures your old posts and builds your voice profile so drafts sound like you (by Machina) | [machina-exm/dna-extractor](https://github.com/machina-exm/dna-extractor) |
+| [**anti-slop**](https://github.com/machina-exm/anti-slop) | Lints a draft for AI writing tells and rewrites it in 4 fixed passes until zero hard hits (by Machina) | [machina-exm/anti-slop](https://github.com/machina-exm/anti-slop) |
 | [**socai-cli**](https://github.com/socai-io/socai/tree/main/skills/socai-cli) | Real posts and comments from Xiaohongshu, Douyin, TikTok, Instagram, LinkedIn for your agent | [socai-io/socai](https://github.com/socai-io/socai) |
 
 </details>
@@ -678,7 +680,7 @@ Second brain, notes, deep research.
 | [**defuddle**](https://github.com/kepano/obsidian-skills) | Any web page to clean Markdown | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) |
 | [**notebooklm**](https://github.com/pleaseprompto/notebooklm-skill) | Query your NotebookLM notebooks from Claude Code | [pleaseprompto/notebooklm-skill](https://github.com/pleaseprompto/notebooklm-skill) |
 
-<details><summary><b>Show all 21 research skills</b></summary>
+<details><summary><b>Show all 22 research skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -690,6 +692,7 @@ Second brain, notes, deep research.
 | [**firecrawl-deep-research**](https://github.com/firecrawl/firecrawl-claude-plugin/tree/main/skills/firecrawl-deep-research) | Multi-source research on live web data | [firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) |
 | [**read-docs / read-literature**](https://github.com/firecrawl/firecrawl-claude-plugin/tree/main/skills/read-docs) | Reads current official docs and papers instead of memory | [firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) |
 | [**last30days**](https://github.com/BrianRWagner/ai-marketing-skills/tree/main/last30days) | What Reddit, X and the web said on a topic in 30 days | [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) |
+| [**last30days (original)**](https://github.com/mvanhorn/last30days-skill/tree/main/skills/last30days) | One call scans Reddit, X, YouTube, TikTok, Instagram and the web for the last 30 days, with a dated brief | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
 | [**youtube-summarizer**](https://github.com/BrianRWagner/ai-marketing-skills/tree/main/youtube-summarizer) | YouTube transcript to structured summary | [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) |
 | [**claude-scientific-skills**](https://github.com/K-Dense-AI/claude-scientific-skills) | 177 science skills: biology, chemistry, data, lab tools | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) |
 | [**academy-guide**](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | Points you to the matching Claude Academy course when you ask how to use Claude | [anthropics/skills](https://github.com/anthropics/skills) |
@@ -761,7 +764,7 @@ For people building agents.
 
 ## 📚 Full index
 
-<details><summary><b>All 4840 skills, grouped by repo</b></summary>
+<details><summary><b>All 4843 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -867,6 +870,9 @@ For people building agents.
 | [dawoodabdullah010/insta-reel-research](https://github.com/dawoodabdullah010/insta-reel-research) (1) |  | MIT | reel |
 | [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) (1) |  | none stated | create-viral-content |
 | [yamadashy/repomix](https://github.com/yamadashy/repomix) (1) |  | MIT | repomix-explorer |
+| [machina-exm/dna-extractor](https://github.com/machina-exm/dna-extractor) (1) |  | MIT | dna-extractor |
+| [machina-exm/anti-slop](https://github.com/machina-exm/anti-slop) (1) |  | MIT | anti-slop |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) |  | MIT | last30days |
 | [every-app/open-seo](https://github.com/every-app/open-seo) (12) |  | MIT | ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report |
 | [AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc) (4) |  | MIT | cannibalization-check, content-opportunities, indexing-audit, seo-weekly-report |
 | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) (16) |  | MIT | geo, geo-audit, geo-brand-mentions, geo-citability, geo-compare, geo-content, geo-crawlers, geo-llmstxt, geo-platform-optimizer, geo-proposal, geo-prospect, geo-report, geo-report-pdf, geo-schema, geo-technical, geo-update |
