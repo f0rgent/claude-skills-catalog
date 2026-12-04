@@ -545,3 +545,7 @@
 	path = vendor/mvanhorn_last30days-skill
 	url = https://github.com/mvanhorn/last30days-skill.git
 	shallow = true
+[submodule "vendor/google_elephant-goldfish-model"]
+	path = vendor/google_elephant-goldfish-model
+	url = https://github.com/google/elephant-goldfish-model.git
+	shallow = true

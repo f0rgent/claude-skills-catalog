@@ -132,3 +132,4 @@ yamadashy/repomix
 machina-exm/dna-extractor
 machina-exm/anti-slop
 mvanhorn/last30days-skill
+google/elephant-goldfish-model
