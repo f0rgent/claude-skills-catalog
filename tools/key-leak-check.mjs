@@ -14,7 +14,7 @@
 // Exit code 1 when something is found, so it can gate a hook or CI step.
 //
 // No dependencies. Node 18+.
-// No Claude yet? Get Claude here: https://claude.ai/referral/IL0FPScZCw
+// No Claude yet? Get Claude here: https://f0rgent.github.io/claude
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';

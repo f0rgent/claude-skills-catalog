@@ -15,7 +15,7 @@
 
 ## ⚡ Install in 10 seconds
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw), then install any skill below.
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude), then install any skill below.
 
 ```bash
 # one skill
@@ -76,7 +76,7 @@ If you install nothing else, install these.
 
 How the agent plans, codes, reviews and ships.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -141,7 +141,7 @@ How the agent plans, codes, reviews and ships.
 
 Specialist skills per stack.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -202,7 +202,7 @@ Specialist skills per stack.
 
 From Trail of Bits, one of the best-known security firms (97 skills).
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -232,7 +232,7 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 
 UI, brand and visuals.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -277,7 +277,7 @@ UI, brand and visuals.
 
 Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -336,7 +336,7 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 
 53 skills in one repo; this is the best single marketing pack.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -387,7 +387,7 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 
 Writing that sells and reads like a person.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -427,7 +427,7 @@ Writing that sells and reads like a person.
 
 Social content, scheduling, analytics.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -476,7 +476,7 @@ Social content, scheduling, analytics.
 
 Ads that convert, scripts for UGC videos.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -509,7 +509,7 @@ Ads that convert, scripts for UGC videos.
 
 Videos and animation written as code.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -576,7 +576,7 @@ Videos and animation written as code.
 
 Office files from plain language.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -603,7 +603,7 @@ Office files from plain language.
 
 PRDs, strategy, C-level thinking.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -648,7 +648,7 @@ PRDs, strategy, C-level thinking.
 
 Agents that find jobs, score them against your CV and tailor every application. You still read it and press Submit.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -674,7 +674,7 @@ Agents that find jobs, score them against your CV and tailor every application. 
 
 Second brain, notes, deep research.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -715,7 +715,7 @@ Second brain, notes, deep research.
 
 For people building agents.
 
-<sub>No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).</sub>
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -913,4 +913,4 @@ For people building agents.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.
 
-<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="https://claude.ai/referral/IL0FPScZCw">Get Claude</a></sub></p>
+<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="https://f0rgent.github.io/claude">Get Claude</a></sub></p>

@@ -2,7 +2,7 @@
 
 A shirt print that a person detector stops seeing. Paste into Claude Code on a computer with a webcam. Runs fully local.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ```
 You have my webcam and a Python environment. Goal: design a shirt print that makes an off-the-shelf person detector stop seeing me.
@@ -31,4 +31,4 @@ Rules
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

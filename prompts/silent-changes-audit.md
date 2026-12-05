@@ -2,7 +2,7 @@
 
 Two read-only checks for what your coding agent did that nobody announced. Paste each into Claude Code. Neither one changes a file.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ## 1. Repo: commits that do more than their message says
 
@@ -38,4 +38,4 @@ A hit is a match on a path or command, not proof that a secret was read. If a nu
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

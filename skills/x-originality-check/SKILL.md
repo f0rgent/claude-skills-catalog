@@ -12,7 +12,7 @@ The tool and the method are not ours. They come from **CoolerRadar** by Cooler (
 
 This skill is the agent side: it runs the same checks for you with a browser agent, reads the results and writes a short report.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ## Two ways to run it
 
@@ -60,4 +60,4 @@ Needs a browser tool (Claude in Chrome or similar) logged into your own X accoun
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

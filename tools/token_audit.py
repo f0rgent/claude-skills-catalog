@@ -6,7 +6,7 @@ prints counts only. Nothing leaves your machine, no file contents are printed.
 
 usage: python3 token_audit.py [--days 45] [--root ~/.claude/projects]
 
-No Claude yet? Get Claude here: https://claude.ai/referral/IL0FPScZCw
+No Claude yet? Get Claude here: https://f0rgent.github.io/claude
 """
 import argparse, json, os, glob, time, collections, datetime
 

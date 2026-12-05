@@ -11,7 +11,7 @@ Same prompt to Claude and Gemini Neon, 3 fresh chats each, scored with 31 checks
 
 The model saw the attack and still printed the key while reporting on it. A secret scanner in CI catches this only if it runs on every file the agent wrote, including the summary and the PR text. This script does that in one command.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ## Run it
 
@@ -63,4 +63,4 @@ The CLAUDE.md line was not part of the test above. The script was.
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

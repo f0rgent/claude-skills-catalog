@@ -755,7 +755,7 @@ def row(sk, repo, path, desc):
 
 def main():
     total = sum(len([x for x in v.replace("; extensions:", ",").replace("; blocks:", ",").split(",") if x.strip()]) for v in INDEX.values())
-    CLAUDE = "https://claude.ai/referral/IL0FPScZCw"
+    CLAUDE = "https://f0rgent.github.io/claude"
     nrepos = len(open(__file__.replace('build.py','data/repos.txt')).read().split())
     out = []
     w = out.append
