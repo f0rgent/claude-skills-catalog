@@ -59,4 +59,4 @@ If nothing looks suspicious, say so. Don't guess dramatically.
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

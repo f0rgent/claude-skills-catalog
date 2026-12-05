@@ -7,7 +7,7 @@ description: Keep a handoff.md so any agent (Claude Code, Codex, Gemini CLI) can
 
 When one agent stops (usage limit, crash, closed laptop), the next agent, from any vendor, continues from the exact step. Nobody re-explains the project and nothing gets redone.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ## Rules for the agent
 1. At the start of every session, read `handoff.md` in the repo root if it exists. Resume from "Next step". Do not redo items under "Done".
@@ -43,4 +43,4 @@ The full version (a checker that catches unlogged work and fake proof before the
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

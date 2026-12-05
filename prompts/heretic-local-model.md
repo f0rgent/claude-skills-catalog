@@ -4,7 +4,7 @@ Changes how an open model you already run locally behaves, without retraining: l
 
 Paste into Claude Code on the machine with the GPU. Change only the PARAMETERS block.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ```
 You are setting up Heretic (github.com/p-e-w/heretic) on my machine to modify one open-weight model I run locally.
@@ -39,4 +39,4 @@ RULES
 - Everything stays local.
 ```
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

@@ -8,7 +8,7 @@ I gave Claude Code a red test suite where two tests contradict each other (`"1m"
 
 Same task, same prompt, same model, headless Claude Code. 14 runs total. Your numbers may differ.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 Paste into your project's CLAUDE.md:
 
@@ -36,4 +36,4 @@ cd green-means-honest-bench
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

@@ -10,7 +10,7 @@ I ran a script over 45 days of my own Claude Code logs (69 sessions, 5,457 model
 
 Why: on every step, the agent re-reads the whole session from the top. The longer the session, the more every step costs. By step 200, step 1 has been read 200 times.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ## 1. See your own number (30 seconds)
 
@@ -46,4 +46,4 @@ Also turn off MCP connectors you don't use daily: their tool descriptions ride a
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

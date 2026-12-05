@@ -2,7 +2,7 @@
 
 One prompt that makes Fable 5.2 build a browser simulator of a 5-tonne skid-steer loader, then train an AI from scratch to pop it up and balance it on the rear or the front wheels, drive 20 m, take a hard shove and land soft. No balance rule is written by hand. Everything (physics, learning, tests) lives in one HTML file. Inspired by the ETH Zurich Robotic Systems Lab "Heavy Metal Acrobatics" paper (Science Robotics, 2026).
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 Paste into Claude Code and pick Fable 5.2:
 
@@ -37,4 +37,4 @@ Credit: the real machine and the method are ETH Zurich's. This is a simulation, 
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

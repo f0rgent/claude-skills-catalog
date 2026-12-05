@@ -2,7 +2,7 @@
 
 A robot vacuum for your computer desktop. Paste into Claude Code, started in (or pointed at) your desktop folder. Change only the PARAMETERS block.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ```
 You are a robot vacuum for my desktop. Pick up every file, figure out what it is, and put it into the folder where it belongs. You sort and file. You never delete. Work only inside TARGET and HOMES.
@@ -69,4 +69,4 @@ RULES
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

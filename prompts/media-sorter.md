@@ -2,7 +2,7 @@
 
 Paste into Claude Code, started in (or pointed at) the folder with your photos and videos. Change only the PARAMETERS block.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ```
 You are sorting my photo and video library into folders. Work only inside SOURCE and DEST.
@@ -61,4 +61,4 @@ RULES
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).

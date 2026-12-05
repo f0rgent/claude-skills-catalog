@@ -2,7 +2,7 @@
 
 A visual patient-state monitor: works with any camera you name, watches each patient's state (standing, walking, sitting, lying on the floor), knows who is who from the wristband code even in bad light, and fires the nurse call + EHR alert seconds after a fall. Paste into Claude Code. Runs fully local; the demo uses a mock nurse call board.
 
-No Claude yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 
 ```
 You have a Python environment. Goal: build a visual patient-state monitoring system that works with any camera model I name, knows which patient it is watching, tracks their position and state (standing, walking, sitting, lying on the floor), and alerts that patient's nurse the moment they fall and stay down.
@@ -53,4 +53,4 @@ Rules
 
 ---
 
-Don't have Claude Code yet? [Get Claude here](https://claude.ai/referral/IL0FPScZCw).
+Don't have Claude Code yet? [Get Claude here](https://f0rgent.github.io/claude).
