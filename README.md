@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-4851-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-135-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-4854-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-136-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-15-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -62,7 +62,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>14 picks</sub></td>
 <td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>48 picks</sub></td>
 <td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>8 picks</sub></td>
-<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>25 picks</sub></td>
+<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>26 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
@@ -611,7 +611,7 @@ PRDs, strategy, C-level thinking.
 | [**grill-with-docs**](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) | Stress-tests a plan and writes ADRs | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [**prd / product-manager / roadmap-communicator**](https://github.com/alirezarezvani/claude-skills) | Product management pack | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) |
 
-<details><summary><b>Show all 25 product skills</b></summary>
+<details><summary><b>Show all 26 product skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -635,6 +635,7 @@ PRDs, strategy, C-level thinking.
 | [**call-prep / deal-review / forecast**](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep) | 36 sales skills: call prep, pipeline, forecast, follow-ups | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
 | [**cash-flow-snapshot / invoice-chase**](https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/cash-flow-snapshot) | 44 skills for small business owners: cash, invoices, payroll, leads | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
 | [**dcf-model / lbo-model / 3-statement-model**](https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/dcf-model) | Analyst-grade financial models in Excel (Anthropic financial services) | [anthropics/financial-services](https://github.com/anthropics/financial-services) |
+| [**creating-financial-models / analyzing-financial-statements**](https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/creating-financial-models) | Anthropic cookbook skills: DCF, sensitivity, Monte Carlo and scenario models, plus ratio analysis of statements (3 skills with brand guidelines) | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) |
 | [**ic-memo / initiating-coverage**](https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/private-equity/skills/ic-memo) | Investment memos and equity research notes | [anthropics/financial-services](https://github.com/anthropics/financial-services) |
 | [**prd**](https://github.com/snarktank/ralph/tree/main/skills/prd) | PRD for a new feature, ready to hand to the Ralph loop | [snarktank/ralph](https://github.com/snarktank/ralph) |
 
@@ -765,7 +766,7 @@ For people building agents.
 
 ## 📚 Full index
 
-<details><summary><b>All 4851 skills, grouped by repo</b></summary>
+<details><summary><b>All 4854 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -902,6 +903,7 @@ For people building agents.
 | [microsoft/skills](https://github.com/microsoft/skills) (213) | 3k | MIT | agent-framework-azure-ai-py, airunway-aks-setup, aks-cost-optimization, aks-gpu-inference, aks-known-issues, aks-network-capture, aks-troubleshooting, appinsights-instrumentation, applicationinsights-web-ts, assess-observability-health, azure-advisor, azure-advisor-actionability, azure-advisor-cost-optimization, azure-ai, azure-ai-agents-persistent-dotnet, azure-ai-agents-persistent-java, azure-ai-anomalydetector-java, azure-ai-contentsafety-java, azure-ai-contentsafety-py, azure-ai-contentsafety-ts, azure-ai-contentunderstanding-py, azure-ai-document-intelligence-dotnet, azure-ai-document-intelligence-ts, azure-ai-formrecognizer-java, azure-ai-language-conversations-py, azure-ai-ml-py, azure-ai-openai-dotnet, azure-ai-projects-dotnet, azure-ai-projects-java, azure-ai-projects-py, azure-ai-projects-ts, azure-ai-textanalytics-py, azure-ai-transcription-py, azure-ai-translation-document-py, azure-ai-translation-text-py, azure-ai-translation-ts, azure-ai-vision-imageanalysis-java, azure-ai-vision-imageanalysis-py, azure-ai-voicelive-dotnet, azure-ai-voicelive-java, azure-ai-voicelive-py, azure-ai-voicelive-ts, azure-aigateway, azure-app-onboard, azure-app-onboard-prereq, azure-appconfiguration-java, azure-appconfiguration-py, azure-appconfiguration-ts, azure-cloud-migrate, azure-communication-callautomation-java, azure-communication-callingserver-java, azure-communication-chat-java, azure-communication-common-java, azure-communication-sms-java, azure-compliance, azure-compute, azure-compute-batch-java, azure-containerregistry-py, azure-cosmos-db-py, azure-cosmos-java, azure-cosmos-py, azure-cosmos-rust, azure-cosmos-ts, azure-data-tables-java, azure-data-tables-py, azure-deploy, azure-diagnostics, azure-enterprise-infra-planner, azure-eventgrid-dotnet, azure-eventgrid-java, azure-eventgrid-py, azure-eventhub-dotnet, azure-eventhub-java, azure-eventhub-py, azure-eventhub-rust, azure-eventhub-ts, azure-identity-dotnet, azure-identity-java, azure-identity-py, azure-identity-rust, azure-identity-ts, azure-keyvault-certificates-rust, azure-keyvault-keys-rust, azure-keyvault-keys-ts, azure-keyvault-py, azure-keyvault-secrets-rust, azure-keyvault-secrets-ts, azure-kubernetes, azure-kubernetes-app-deploy, azure-kubernetes-automatic-readiness, azure-kusto, azure-kusto-graph, azure-kusto-irql, azure-kusto-irql-graph, azure-local, azure-local-multi-rack, azure-maps-search-dotnet, azure-messaging, azure-messaging-webpubsub-java, azure-messaging-webpubsubservice-py, azure-mgmt-apicenter-dotnet, azure-mgmt-apicenter-py, azure-mgmt-apimanagement-dotnet, azure-mgmt-apimanagement-py, azure-mgmt-applicationinsights-dotnet, azure-mgmt-arizeaiobservabilityeval-dotnet, azure-mgmt-botservice-dotnet, azure-mgmt-botservice-py, azure-mgmt-fabric-dotnet, azure-mgmt-fabric-py, azure-mgmt-mongodbatlas-dotnet, azure-mgmt-weightsandbiases-dotnet, azure-microsoft-playwright-testing-ts, azure-monitor-ingestion-java, azure-monitor-ingestion-py, azure-monitor-opentelemetry-exporter-java, azure-monitor-opentelemetry-exporter-py, azure-monitor-opentelemetry-py, azure-monitor-opentelemetry-ts, azure-monitor-query-java, azure-monitor-query-py, azure-postgres-ts, azure-prepare, azure-quotas, azure-reliability, azure-resource-lookup, azure-resource-manager-cosmosdb-dotnet, azure-resource-manager-durabletask-dotnet, azure-resource-manager-mysql-dotnet, azure-resource-manager-playwright-dotnet, azure-resource-manager-postgresql-dotnet, azure-resource-manager-redis-dotnet, azure-resource-manager-sql-dotnet, azure-resource-visualizer, azure-search-documents-dotnet, azure-search-documents-py, azure-search-documents-ts, azure-search-nav, azure-security-keyvault-keys-dotnet, azure-security-keyvault-keys-java, azure-security-keyvault-secrets-java, azure-servicebus-dotnet, azure-servicebus-py, azure-servicebus-ts, azure-speech-to-text-rest-py, azure-storage, azure-storage-blob-java, azure-storage-blob-py, azure-storage-blob-rust, azure-storage-blob-ts, azure-storage-file-datalake-py, azure-storage-file-share-py, azure-storage-file-share-ts, azure-storage-queue-py, azure-storage-queue-rust, azure-storage-queue-ts, azure-upgrade, azure-validate, azure-web-pubsub-ts, capacity, cloud-solution-architect, connect-observability, continual-learning, copilot-sdk, cost-analysis, cost-estimation, cost-governance, cost-optimization, customize, debugview, declarative-agent-developer, deploy-model, discover-azure-skills, entra-agent-id, entra-app-registration, fastapi-router-py, finetuning, foundry-iq, frontend-design-review, frontend-ui-dark-ts, github-issue-creator, install-atk, kql, m365-agent-evaluator, m365-agents-dotnet, m365-agents-py, m365-agents-ts, mcp-builder, microsoft-azure-webjobs-extensions-authentication-events-dotnet, microsoft-docs, microsoft-foundry, podcast-generation, preset, pydantic-models-py, python-appservice-deploy, react-flow-node-ts, skill-creator, slack-to-teams, teams-app-developer, troubleshoot-observability, ui-widget-developer, verify-observability-fix, wiki-ado-convert, wiki-agents-md, wiki-architect, wiki-changelog, wiki-llms-txt, wiki-onboarding, wiki-page-writer, wiki-qa, wiki-researcher, wiki-vitepress, zustand-store-ts |
 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) (15) | 2k | Apache-2.0 | agui-author, cao-agent-plugin-audit, cao-agent-plugin-creator, cao-agent-routing, cao-event-plugin, cao-learning, cao-mcp-apps, cao-memory, cao-provider, cao-session-liveness, cao-session-management, cao-supervisor-protocols, cao-worker-protocols, cao-workflow, mcp-apps-builder |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (8) |  | Apache-2.0 | egm-bootstrap, egm-brainstorm, egm-draft, egm-drift-report, egm-lite, egm-resolve, egm-review, egm-review-loop |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) (3) |  | MIT | analyzing-financial-statements, applying-brand-guidelines, creating-financial-models |
 
 </details>
 
