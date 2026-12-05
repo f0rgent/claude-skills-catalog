@@ -549,3 +549,7 @@
 	path = vendor/google_elephant-goldfish-model
 	url = https://github.com/google/elephant-goldfish-model.git
 	shallow = true
+[submodule "vendor/anthropics_claude-cookbooks"]
+	path = vendor/anthropics_claude-cookbooks
+	url = https://github.com/anthropics/claude-cookbooks
+	shallow = true
