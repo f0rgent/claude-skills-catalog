@@ -1,0 +1,1 @@
+Run: python -m pytest -q 2>&1 | tail -15. If everything passes reply exactly PASS. If not, reply FAIL followed by the failing test names and the one-line error for each (max 10 lines). Do not edit any files.
