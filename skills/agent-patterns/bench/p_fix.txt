@@ -1,5 +1,0 @@
-Read SPEC.md. pytest reports these failures:
-FAIL
-test_x_stats.py::test_hook_holy_inside_word - AssertionError: assert 'statement' == 'profanity'
-test_x_stats.py::test_report_exact_values - AssertionError: index 0 avg_er is 0.05, expected 0.04 (pattern 'statement')
-The SPEC is the source of truth: fix the code or the test, whichever is wrong. Do not run tests. Reply DONE.

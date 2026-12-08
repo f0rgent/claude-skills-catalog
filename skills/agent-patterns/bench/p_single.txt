@@ -1,1 +1,0 @@
-Read SPEC.md and complete the task. Run pytest -q until it passes. When done, reply with one line: DONE.
