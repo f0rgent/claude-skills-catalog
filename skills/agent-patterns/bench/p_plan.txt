@@ -1,1 +1,0 @@
-Read SPEC.md. Do NOT write code. Write a short implementation plan for a junior developer to PLAN.md: edge cases, exact rules, pitfalls, test list. Max 40 lines. Reply DONE.

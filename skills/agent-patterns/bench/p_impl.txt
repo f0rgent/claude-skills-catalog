@@ -1,1 +1,0 @@
-Read SPEC.md and PLAN.md. Write x_stats.py and test_x_stats.py exactly per the spec. Do not run tests yourself, another agent will. Reply DONE.
