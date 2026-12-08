@@ -4,7 +4,7 @@ A viral prompt says: "Based on everything you know about me, give me 10 specific
 
 I ran it on a fresh Claude chat with no memory. Twice. Both times the first line was some version of "I don't know anything about you", followed by 10 tips that work "for almost anyone". The AI can't tailor advice to a person it knows nothing about.
 
-This prompt fixes that. The AI first says what it actually knows about you, then asks 7 questions, and only then builds the plan from your answers. In a test with a sample person (office job, wants $1,000/month from freelance design, 14 finished projects never posted, 4h of screen time a day), it called out the contradictions, used the bus commute for outreach, priced a single offer and picked one first action: post 3 projects this week.
+This prompt fixes that. The AI first says what it actually knows about you, then asks 7 fixed questions (goal, normal day, free hours, what you put off, money, past attempts, what can't change), and only then builds the plan from your answers. In a test with a sample person (office job, wants $1,000/month from freelance design, 14 finished projects never posted, 4h of screen time a day), it called out the contradictions, used the bus commute for outreach, priced a single offer and picked one first action: post 3 projects this week.
 
 Works with any article and any AI. Paste the article text under the prompt, because some AIs can't open X links.
 
@@ -16,7 +16,14 @@ No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).
 Read this article. Don't summarize it. Turn it into a plan for MY life.
 
 1. First, list what you actually know about me (memory, past chats, anything I shared). If you know nothing, say so. Don't guess.
-2. Ask me the 5-7 questions this article needs answered to fit me: my goal, my normal day, what I keep avoiding, how much time and money I really have. Ask them all at once, then stop and wait for my answers.
+2. Ask me these questions, adapted to the article, all at once. Then stop and wait for my answers:
+- What do I want to get in 12 months? (one concrete result)
+- What does my normal day look like, hour by hour?
+- How many free hours a week do I really have?
+- What do I keep putting off?
+- How much money can I put into this each month?
+- What did I try before, and why did I stop?
+- What can't change in my life right now?
 3. After I answer, give me 10 actions. For each one:
 - the idea from the article it comes from (one line)
 - what exactly I do, based on my answers
