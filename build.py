@@ -295,6 +295,7 @@ SECTIONS = [
  ("awesome-design-md", "VoltAgent/awesome-design-md", "", "84 DESIGN.md files from real sites to drop into a project"),
  ("design", "firecrawl/firecrawl-claude-plugin", "skills/design", "Extracts a site's visual system into an implementation-ready DESIGN.md"),
  ("brand-identity", "firecrawl/firecrawl-claude-plugin", "skills/brand-identity", "Collects a company's logo, palette and fonts"),
+ ("ai-builder-start (ours)", "", "skills/ai-builder-start", "AI images, 3D characters, browser games and wow demos that hit 8/10: reference, blind judge, dream loop (in Ukrainian)"),
  ("nano-banana", "kingbootoshi/nano-banana-2-skill", "", "Image generation with Gemini via the nano-banana CLI"),
  ("ccskill-nanobanana", "feedtailor/ccskill-nanobanana", "", "Generate and edit images with Nano Banana (Gemini Image API)"),
  ("figma-design-to-code", "openai/plugins", "plugins/figma/skills", "Turns a Figma frame into code, plus FigJam, slides and design libraries"),
@@ -811,7 +812,7 @@ def main():
     w("\n</details>\n")
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
-    w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
+    w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
     w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="{CLAUDE}">Get Claude</a></sub></p>'.replace('{CLAUDE}', CLAUDE))
     open(__file__.replace("build.py", "README.md"), "w").write("\n".join(out))

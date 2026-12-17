@@ -50,7 +50,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>46 picks</sub></td>
 <td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>42 picks</sub></td>
 <td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>11 picks</sub></td>
-<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
+<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>27 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>40 picks</sub></td>
@@ -240,7 +240,7 @@ UI, brand and visuals.
 | [**hallmark**](https://github.com/Nutlope/hallmark/tree/main/skills/hallmark) | New pages that look designed, not generated | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | [**anatomy**](https://github.com/wheresryan22/anatomy) | Interactive isometric SVG figures that explain a technical idea as a physical object | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
 
-<details><summary><b>Show all 26 design skills</b></summary>
+<details><summary><b>Show all 27 design skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -264,6 +264,7 @@ UI, brand and visuals.
 | [**awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) | 84 DESIGN.md files from real sites to drop into a project | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | [**design**](https://github.com/firecrawl/firecrawl-claude-plugin/tree/main/skills/design) | Extracts a site's visual system into an implementation-ready DESIGN.md | [firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) |
 | [**brand-identity**](https://github.com/firecrawl/firecrawl-claude-plugin/tree/main/skills/brand-identity) | Collects a company's logo, palette and fonts | [firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) |
+| [**ai-builder-start (ours)**](skills/ai-builder-start) | AI images, 3D characters, browser games and wow demos that hit 8/10: reference, blind judge, dream loop (in Ukrainian) | this repo |
 | [**nano-banana**](https://github.com/kingbootoshi/nano-banana-2-skill) | Image generation with Gemini via the nano-banana CLI | [kingbootoshi/nano-banana-2-skill](https://github.com/kingbootoshi/nano-banana-2-skill) |
 | [**ccskill-nanobanana**](https://github.com/feedtailor/ccskill-nanobanana) | Generate and edit images with Nano Banana (Gemini Image API) | [feedtailor/ccskill-nanobanana](https://github.com/feedtailor/ccskill-nanobanana) |
 | [**figma-design-to-code**](https://github.com/openai/plugins/tree/main/plugins/figma/skills) | Turns a Figma frame into code, plus FigJam, slides and design libraries | [openai/plugins](https://github.com/openai/plugins) |
@@ -910,7 +911,7 @@ For people building agents.
 ## 📝 Notes
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
-- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
+- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.
 
 <p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="https://f0rgent.github.io/claude">Get Claude</a></sub></p>
