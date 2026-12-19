@@ -153,6 +153,26 @@ REPOS = {
     "Zate/cc-godot": (22, "none stated", "main"),
     "vercel-labs/agent-browser": (56517, "Apache-2.0", "main"),
     "vercel-labs/skills": (44237, "MIT", "main"),
+    "lllyasviel/style2paints": (18136, "Apache-2.0", "master"),
+    "lllyasviel/ControlNet": (34183, "Apache-2.0", "main"),
+    "Mukosame/Anime2Sketch": (2151, "MIT", "master"),
+    "ali-vilab/MangaNinjia": (761, "see repo", "main"),
+    "lllyasviel/Paints-UNDO": (4077, "Apache-2.0", "main"),
+    "HVision-NKU/StoryDiffusion": (6513, "Apache-2.0", "main"),
+    "jianzongwu/DiffSensei": (930, "none stated", "main"),
+    "TencentARC/PhotoMaker": (10082, "see repo", "main"),
+    "Comfy-Org/ComfyUI": (151992, "GPL-3.0", "master"),
+    "mypaint/mypaint": (3023, "GPL-2.0", "master"),
+    "zyddnys/manga-image-translator": (10795, "GPL-3.0", "main"),
+    "dmMaze/BallonsTranslator": (5390, "GPL-3.0", "dev"),
+    "ogkalu2/comic-translate": (3037, "Apache-2.0", "main"),
+    "kha-white/manga-ocr": (2855, "Apache-2.0", "master"),
+    "advimman/lama": (10458, "Apache-2.0", "main"),
+    "bloc97/Anime4K": (21795, "MIT", "master"),
+    "bilibili/ailab": (5879, "none stated", "main"),
+    "mihonapp/mihon": (26327, "Apache-2.0", "main"),
+    "Kareadita/Kavita": (12338, "GPL-3.0", "develop"),
+    "gotson/komga": (6940, "MIT", "master"),
 }
 
 def L(repo, path):
@@ -646,6 +666,28 @@ SECTIONS = [
  ("agent-browser", "vercel-labs/agent-browser", "skills/agent-browser", "The agent drives a real browser"),
  ("find-skills", "vercel-labs/skills", "skills/find-skills", "Finds the right skill for any task"),
 ]),
+("Manga studio for Codex (tools, not skills)", "20 open-source repos Codex can install and run for you: line art, coloring, consistent characters, translation, upscaling, readers. These are apps and models, not SKILL.md skills, so you clone them. Start with Anime2Sketch, MangaNinjia, manga-image-translator. From @elessarxi's list.", [
+ ("style2paints", "lllyasviel/style2paints", "", "Colors your line art in one click, the classic anime colorizer"),
+ ("ControlNet", "lllyasviel/ControlNet", "", "Turns sketches and line art into finished panels you control"),
+ ("Anime2Sketch", "Mukosame/Anime2Sketch", "", "Pulls clean line art out of any anime frame or illustration"),
+ ("MangaNinjia", "ali-vilab/MangaNinjia", "", "Colors line art from one reference image, palette stays locked"),
+ ("Paints-UNDO", "lllyasviel/Paints-UNDO", "", "Turns a finished drawing into its full drawing timelapse"),
+ ("StoryDiffusion", "HVision-NKU/StoryDiffusion", "", "Keeps the same character across every panel of a story"),
+ ("DiffSensei", "jianzongwu/DiffSensei", "", "Generates whole manga pages with consistent characters"),
+ ("PhotoMaker", "TencentARC/PhotoMaker", "", "Locks a character's face from a few reference images"),
+ ("ComfyUI", "Comfy-Org/ComfyUI", "", "Node graph that wires all the image models into one pipeline"),
+ ("MyPaint", "mypaint/mypaint", "", "Free painting app for fixing panels by hand"),
+ ("manga-image-translator", "zyddnys/manga-image-translator", "", "Translates a raw page and typesets it back in one run"),
+ ("BallonsTranslator", "dmMaze/BallonsTranslator", "", "Desktop app to erase, translate and retype every bubble"),
+ ("comic-translate", "ogkalu2/comic-translate", "", "Translates comics, manga and webtoons in any language"),
+ ("manga-ocr", "kha-white/manga-ocr", "", "Reads Japanese text in bubbles, vertical and furigana included"),
+ ("LaMa", "advimman/lama", "", "Erases text and SFX and rebuilds the art behind it"),
+ ("Anime4K", "bloc97/Anime4K", "", "Real-time upscaling built for anime art"),
+ ("Real-CUGAN", "bilibili/ailab", "Real-CUGAN", "Bilibili's anime super-resolution for scans and covers"),
+ ("Mihon", "mihonapp/mihon", "", "Open-source manga reader for Android"),
+ ("Kavita", "Kareadita/Kavita", "", "Self-hosted reader server for manga and comics"),
+ ("Komga", "gotson/komga", "", "Media server for your comic and manga library"),
+]),
 ]
 
 INDEX = {
@@ -791,9 +833,11 @@ def stars(r):
     s = REPOS.get(r, (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","💬"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","ChatGPT"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","💬","🎌"]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","ChatGPT","Manga"]
 SHOW = 3
+# repos that are apps/models, not skills: install = git clone
+TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga"}
 
 def row(sk, repo, path, desc):
     if not repo:

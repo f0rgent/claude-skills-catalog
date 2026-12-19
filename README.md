@@ -2,14 +2,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/skills-4854-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-149-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-16-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/repos-169-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-17-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#s16">ChatGPT</a></p>
+<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
 
@@ -69,6 +69,9 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>22 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
 <td align="center" width="25%"><a href="#s16"><h1>💬</h1><b>ChatGPT</b></a><br><sub>31 picks</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#s17"><h1>🎌</h1><b>Manga</b></a><br><sub>20 picks</sub></td>
 </tr>
 </table>
 
@@ -806,6 +809,45 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**codex-security**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | Official OpenAI: scan, threat model, verify fixes (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
 | [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | The agent drives a real browser | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | [**find-skills**](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Finds the right skill for any task | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="s17"></a>
+## 🎌 Manga studio for Codex (tools, not skills)
+
+20 open-source repos Codex can install and run for you: line art, coloring, consistent characters, translation, upscaling, readers. These are apps and models, not SKILL.md skills, so you clone them. Start with Anime2Sketch, MangaNinjia, manga-image-translator. From @elessarxi's list.
+
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**style2paints**](https://github.com/lllyasviel/style2paints) | Colors your line art in one click, the classic anime colorizer | [lllyasviel/style2paints](https://github.com/lllyasviel/style2paints) |
+| [**ControlNet**](https://github.com/lllyasviel/ControlNet) | Turns sketches and line art into finished panels you control | [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) |
+| [**Anime2Sketch**](https://github.com/Mukosame/Anime2Sketch) | Pulls clean line art out of any anime frame or illustration | [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch) |
+
+<details><summary><b>Show all 20 manga skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**MangaNinjia**](https://github.com/ali-vilab/MangaNinjia) | Colors line art from one reference image, palette stays locked | [ali-vilab/MangaNinjia](https://github.com/ali-vilab/MangaNinjia) |
+| [**Paints-UNDO**](https://github.com/lllyasviel/Paints-UNDO) | Turns a finished drawing into its full drawing timelapse | [lllyasviel/Paints-UNDO](https://github.com/lllyasviel/Paints-UNDO) |
+| [**StoryDiffusion**](https://github.com/HVision-NKU/StoryDiffusion) | Keeps the same character across every panel of a story | [HVision-NKU/StoryDiffusion](https://github.com/HVision-NKU/StoryDiffusion) |
+| [**DiffSensei**](https://github.com/jianzongwu/DiffSensei) | Generates whole manga pages with consistent characters | [jianzongwu/DiffSensei](https://github.com/jianzongwu/DiffSensei) |
+| [**PhotoMaker**](https://github.com/TencentARC/PhotoMaker) | Locks a character's face from a few reference images | [TencentARC/PhotoMaker](https://github.com/TencentARC/PhotoMaker) |
+| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | Node graph that wires all the image models into one pipeline | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
+| [**MyPaint**](https://github.com/mypaint/mypaint) | Free painting app for fixing panels by hand | [mypaint/mypaint](https://github.com/mypaint/mypaint) |
+| [**manga-image-translator**](https://github.com/zyddnys/manga-image-translator) | Translates a raw page and typesets it back in one run | [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) |
+| [**BallonsTranslator**](https://github.com/dmMaze/BallonsTranslator) | Desktop app to erase, translate and retype every bubble | [dmMaze/BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) |
+| [**comic-translate**](https://github.com/ogkalu2/comic-translate) | Translates comics, manga and webtoons in any language | [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate) |
+| [**manga-ocr**](https://github.com/kha-white/manga-ocr) | Reads Japanese text in bubbles, vertical and furigana included | [kha-white/manga-ocr](https://github.com/kha-white/manga-ocr) |
+| [**LaMa**](https://github.com/advimman/lama) | Erases text and SFX and rebuilds the art behind it | [advimman/lama](https://github.com/advimman/lama) |
+| [**Anime4K**](https://github.com/bloc97/Anime4K) | Real-time upscaling built for anime art | [bloc97/Anime4K](https://github.com/bloc97/Anime4K) |
+| [**Real-CUGAN**](https://github.com/bilibili/ailab/tree/main/Real-CUGAN) | Bilibili's anime super-resolution for scans and covers | [bilibili/ailab](https://github.com/bilibili/ailab) |
+| [**Mihon**](https://github.com/mihonapp/mihon) | Open-source manga reader for Android | [mihonapp/mihon](https://github.com/mihonapp/mihon) |
+| [**Kavita**](https://github.com/Kareadita/Kavita) | Self-hosted reader server for manga and comics | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) |
+| [**Komga**](https://github.com/gotson/komga) | Media server for your comic and manga library | [gotson/komga](https://github.com/gotson/komga) |
 
 </details>
 

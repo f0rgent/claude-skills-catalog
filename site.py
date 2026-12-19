@@ -16,6 +16,8 @@ total = sum(count(v) for v in INDEX.values())
 nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split())
 
 def install(sk, repo, path):
+    if repo in B.get("TOOLS", ()):
+        return f"git clone https://github.com/{repo}"
     if not repo:
         return "npx skills@latest add f0rgent/claude-skills-catalog/" + path.rstrip("/").split("/")[-1]
     if not path or "(" in sk:
