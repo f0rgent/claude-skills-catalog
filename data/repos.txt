@@ -134,3 +134,16 @@ machina-exm/anti-slop
 mvanhorn/last30days-skill
 google/elephant-goldfish-model
 anthropics/claude-cookbooks
+EL4CTEO/blender-skills
+majidmanzarpour/blender-game-skills
+mrgoonie/claudekit-skills
+earthtojake/text-to-cad
+gAmUssA/cadquery-skills
+calesthio/OpenMontage
+mugnimaestra/video-frames-skill
+openai/skills
+raphaelsalaja/audio
+Leonxlnx/taste-skill
+Zate/cc-godot
+vercel-labs/agent-browser
+vercel-labs/skills

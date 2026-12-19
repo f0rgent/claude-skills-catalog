@@ -140,6 +140,19 @@ REPOS = {
     "awslabs/cli-agent-orchestrator": (1700, "Apache-2.0", "main"),
     "google/elephant-goldfish-model": (0, "Apache-2.0", "main"),
     "anthropics/claude-cookbooks": (0, "MIT", "main"),
+    "EL4CTEO/blender-skills": (6776, "MIT", "main"),
+    "majidmanzarpour/blender-game-skills": (283, "MIT", "main"),
+    "mrgoonie/claudekit-skills": (2257, "none stated", "main"),
+    "earthtojake/text-to-cad": (29058, "MIT", "main"),
+    "gAmUssA/cadquery-skills": (2, "MIT", "main"),
+    "calesthio/OpenMontage": (0, "see repo", "main"),
+    "mugnimaestra/video-frames-skill": (17, "none stated", "main"),
+    "openai/skills": (30491, "see each skill", "main"),
+    "raphaelsalaja/audio": (0, "see repo", "main"),
+    "Leonxlnx/taste-skill": (131162, "MIT", "main"),
+    "Zate/cc-godot": (22, "none stated", "main"),
+    "vercel-labs/agent-browser": (56517, "Apache-2.0", "main"),
+    "vercel-labs/skills": (44237, "MIT", "main"),
 }
 
 def L(repo, path):
@@ -600,6 +613,39 @@ SECTIONS = [
  ("trl-training / hf-cli", "huggingface/skills", "skills/trl-training", "Official Hugging Face: fine-tune LLMs with TRL (SFT, DPO, GRPO) and manage models from the CLI"),
  ("cao-supervisor-protocols / cao-workflow", "awslabs/cli-agent-orchestrator", "agent-plugin/cao/skills/cao-supervisor-protocols", "AWS CLI Agent Orchestrator: one boss agent runs Claude Code, Codex and Kiro workers"),
 ]),
+("ChatGPT and Codex (GPT-6.3 Astra)", "Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.", [
+ ("blender-skills", "EL4CTEO/blender-skills", "skills", "28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA"),
+ ("blender-image-to-3d", "majidmanzarpour/blender-game-skills", "skills/blender-image-to-3d", "Concept art to a game-ready 3D asset in Blender"),
+ ("threejs", "mrgoonie/claudekit-skills", ".claude/skills/threejs", "3D on the web: scenes, shaders, physics, XR"),
+ ("cad", "earthtojake/text-to-cad", "skills/cad", "Text to STEP parts and assemblies"),
+ ("robot-simulation", "earthtojake/text-to-cad", "skills/robot-simulation", "Robot and world files (URDF, MJCF) for MuJoCo and ROS from your CAD model"),
+ ("implicits", "earthtojake/text-to-cad", "skills/implicits", "SDF (signed-distance) shapes with live sliders: lattices, gyroids, organic forms"),
+ ("cadquery-skills", "gAmUssA/cadquery-skills", "skills", "Parametric code-CAD with CadQuery: plan, generate, assemble, export"),
+ ("video-understand", "calesthio/OpenMontage", ".agents/skills/video-understand", "Watches a video: key frames plus a Whisper transcript"),
+ ("video-frames", "mugnimaestra/video-frames-skill", "skills/video-frames", "Pulls scene-aware frames so the model can see a video"),
+ ("transcribe", "openai/skills", "skills/.curated/transcribe", "Official OpenAI: audio and video to text"),
+ ("speech", "openai/skills", "skills/.curated/speech", "Official OpenAI: text to natural narration"),
+ ("hyperframes", "heygen-com/hyperframes", "skills/hyperframes", "HTML videos from one prompt"),
+ ("create-sound", "raphaelsalaja/audio", "skills/create-sound", "Sound effects from a prompt"),
+ ("frontend-design", A, "skills/frontend-design", "Production-grade UI, works in Codex too"),
+ ("design-taste-frontend", "Leonxlnx/taste-skill", "skills/taste-skill", "Sites with taste: art direction plus a responsive browser check"),
+ ("product-design (url-to-code, image-to-code)", "openai/plugins", "plugins/product-design/skills", "Official OpenAI: prototypes from URLs, images and Figma"),
+ ("game-studio", "openai/plugins", "plugins/game-studio/skills/game-studio", "Official OpenAI: browser games, prototyped and playtested"),
+ ("godot-dev", "Zate/cc-godot", "plugins/gd/skills/godot-dev", "Godot scenes, nodes and scripts, plus debugging and UI"),
+ ("remotion-best-practices", RM, "skills/remotion-best-practices", "Motion graphics in code with Remotion"),
+ ("dcf-model-builder", "openai/plugins", "plugins/public-equity-investing/skills/dcf-model-builder", "Official OpenAI: a DCF valuation workbook"),
+ ("three-statement-model-builder", "openai/plugins", "plugins/public-equity-investing/skills/three-statement-model-builder", "Official OpenAI: linked P&L, balance sheet and cash flow"),
+ ("build-dashboard", "openai/plugins", "plugins/data-analytics/skills/build-dashboard", "Official OpenAI: dashboards from your data"),
+ ("xlsx", A, "skills/xlsx", "Spreadsheets with live formulas"),
+ ("pptx", A, "skills/pptx", "Decks from scratch or a template"),
+ ("pdf", A, "skills/pdf", "Read, fill and build PDFs"),
+ ("openai-docs", "openai/skills", "skills/.curated/openai-docs", "Official OpenAI: current API docs, helps move a project to Astra"),
+ ("define-goal", "openai/skills", "skills/.curated/define-goal", "Official OpenAI: a measurable goal for long agent runs"),
+ ("migrate-to-codex", "openai/skills", "skills/.curated/migrate-to-codex", "Official OpenAI: moves your rules, skills and MCPs into Codex"),
+ ("codex-security", "openai/plugins", "plugins/codex-security/skills", "Official OpenAI: scan, threat model, verify fixes (20 skills)"),
+ ("agent-browser", "vercel-labs/agent-browser", "skills/agent-browser", "The agent drives a real browser"),
+ ("find-skills", "vercel-labs/skills", "skills/find-skills", "Finds the right skill for any task"),
+]),
 ]
 
 INDEX = {
@@ -745,8 +791,8 @@ def stars(r):
     s = REPOS.get(r, (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","💬"]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","ChatGPT"]
 SHOW = 3
 
 def row(sk, repo, path, desc):

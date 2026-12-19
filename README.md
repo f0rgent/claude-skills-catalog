@@ -2,14 +2,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/skills-4854-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-136-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-15-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/repos-149-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-16-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a></p>
+<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#s16">ChatGPT</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
 
@@ -68,6 +68,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
 <td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>22 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
+<td align="center" width="25%"><a href="#s16"><h1>💬</h1><b>ChatGPT</b></a><br><sub>31 picks</sub></td>
 </tr>
 </table>
 
@@ -755,6 +756,56 @@ For people building agents.
 | [**n8n-cli**](https://github.com/n8n-io/n8n/tree/master/packages/@n8n/cli/skills/n8n-cli) | Runs your n8n instance from the terminal: workflows, credentials, executions | [n8n-io/n8n](https://github.com/n8n-io/n8n) |
 | [**trl-training / hf-cli**](https://github.com/huggingface/skills/tree/main/skills/trl-training) | Official Hugging Face: fine-tune LLMs with TRL (SFT, DPO, GRPO) and manage models from the CLI | [huggingface/skills](https://github.com/huggingface/skills) |
 | [**cao-supervisor-protocols / cao-workflow**](https://github.com/awslabs/cli-agent-orchestrator/tree/main/agent-plugin/cao/skills/cao-supervisor-protocols) | AWS CLI Agent Orchestrator: one boss agent runs Claude Code, Codex and Kiro workers | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="s16"></a>
+## 💬 ChatGPT and Codex (GPT-6.3 Astra)
+
+Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.
+
+<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**blender-skills**](https://github.com/EL4CTEO/blender-skills/tree/main/skills) | 28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) |
+| [**blender-image-to-3d**](https://github.com/majidmanzarpour/blender-game-skills/tree/main/skills/blender-image-to-3d) | Concept art to a game-ready 3D asset in Blender | [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) |
+| [**threejs**](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/threejs) | 3D on the web: scenes, shaders, physics, XR | [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills) |
+
+<details><summary><b>Show all 31 chatgpt skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**cad**](https://github.com/earthtojake/text-to-cad/tree/main/skills/cad) | Text to STEP parts and assemblies | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| [**robot-simulation**](https://github.com/earthtojake/text-to-cad/tree/main/skills/robot-simulation) | Robot and world files (URDF, MJCF) for MuJoCo and ROS from your CAD model | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| [**implicits**](https://github.com/earthtojake/text-to-cad/tree/main/skills/implicits) | SDF (signed-distance) shapes with live sliders: lattices, gyroids, organic forms | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| [**cadquery-skills**](https://github.com/gAmUssA/cadquery-skills/tree/main/skills) | Parametric code-CAD with CadQuery: plan, generate, assemble, export | [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills) |
+| [**video-understand**](https://github.com/calesthio/OpenMontage/tree/main/.agents/skills/video-understand) | Watches a video: key frames plus a Whisper transcript | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
+| [**video-frames**](https://github.com/mugnimaestra/video-frames-skill/tree/main/skills/video-frames) | Pulls scene-aware frames so the model can see a video | [mugnimaestra/video-frames-skill](https://github.com/mugnimaestra/video-frames-skill) |
+| [**transcribe**](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) | Official OpenAI: audio and video to text | [openai/skills](https://github.com/openai/skills) |
+| [**speech**](https://github.com/openai/skills/tree/main/skills/.curated/speech) | Official OpenAI: text to natural narration | [openai/skills](https://github.com/openai/skills) |
+| [**hyperframes**](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) | HTML videos from one prompt | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| [**create-sound**](https://github.com/raphaelsalaja/audio/tree/main/skills/create-sound) | Sound effects from a prompt | [raphaelsalaja/audio](https://github.com/raphaelsalaja/audio) |
+| [**frontend-design**](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Production-grade UI, works in Codex too | [anthropics/skills](https://github.com/anthropics/skills) |
+| [**design-taste-frontend**](https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill) | Sites with taste: art direction plus a responsive browser check | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| [**product-design (url-to-code, image-to-code)**](https://github.com/openai/plugins/tree/main/plugins/product-design/skills) | Official OpenAI: prototypes from URLs, images and Figma | [openai/plugins](https://github.com/openai/plugins) |
+| [**game-studio**](https://github.com/openai/plugins/tree/main/plugins/game-studio/skills/game-studio) | Official OpenAI: browser games, prototyped and playtested | [openai/plugins](https://github.com/openai/plugins) |
+| [**godot-dev**](https://github.com/Zate/cc-godot/tree/main/plugins/gd/skills/godot-dev) | Godot scenes, nodes and scripts, plus debugging and UI | [Zate/cc-godot](https://github.com/Zate/cc-godot) |
+| [**remotion-best-practices**](https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices) | Motion graphics in code with Remotion | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
+| [**dcf-model-builder**](https://github.com/openai/plugins/tree/main/plugins/public-equity-investing/skills/dcf-model-builder) | Official OpenAI: a DCF valuation workbook | [openai/plugins](https://github.com/openai/plugins) |
+| [**three-statement-model-builder**](https://github.com/openai/plugins/tree/main/plugins/public-equity-investing/skills/three-statement-model-builder) | Official OpenAI: linked P&L, balance sheet and cash flow | [openai/plugins](https://github.com/openai/plugins) |
+| [**build-dashboard**](https://github.com/openai/plugins/tree/main/plugins/data-analytics/skills/build-dashboard) | Official OpenAI: dashboards from your data | [openai/plugins](https://github.com/openai/plugins) |
+| [**xlsx**](https://github.com/anthropics/skills/tree/main/skills/xlsx) | Spreadsheets with live formulas | [anthropics/skills](https://github.com/anthropics/skills) |
+| [**pptx**](https://github.com/anthropics/skills/tree/main/skills/pptx) | Decks from scratch or a template | [anthropics/skills](https://github.com/anthropics/skills) |
+| [**pdf**](https://github.com/anthropics/skills/tree/main/skills/pdf) | Read, fill and build PDFs | [anthropics/skills](https://github.com/anthropics/skills) |
+| [**openai-docs**](https://github.com/openai/skills/tree/main/skills/.curated/openai-docs) | Official OpenAI: current API docs, helps move a project to Astra | [openai/skills](https://github.com/openai/skills) |
+| [**define-goal**](https://github.com/openai/skills/tree/main/skills/.curated/define-goal) | Official OpenAI: a measurable goal for long agent runs | [openai/skills](https://github.com/openai/skills) |
+| [**migrate-to-codex**](https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex) | Official OpenAI: moves your rules, skills and MCPs into Codex | [openai/skills](https://github.com/openai/skills) |
+| [**codex-security**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | Official OpenAI: scan, threat model, verify fixes (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
+| [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | The agent drives a real browser | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
+| [**find-skills**](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Finds the right skill for any task | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
 
 </details>
 
