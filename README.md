@@ -786,7 +786,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 
 | Skill | What it does | Repo |
 |---|---|---|
-| [**blender-skills**](https://github.com/EL4CTEO/blender-skills/tree/main/skills) | 28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) |
+| [**blender-skills (28 skills)**](https://github.com/EL4CTEO/blender-skills/tree/main/skills) | 28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) |
 | [**blender-image-to-3d**](https://github.com/majidmanzarpour/blender-game-skills/tree/main/skills/blender-image-to-3d) | Concept art to a game-ready 3D asset in Blender | [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) |
 | [**threejs**](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/threejs) | 3D on the web: scenes, shaders, physics, XR | [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills) |
 
@@ -797,7 +797,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**cad**](https://github.com/earthtojake/text-to-cad/tree/main/skills/cad) | Text to STEP parts and assemblies | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | [**robot-simulation**](https://github.com/earthtojake/text-to-cad/tree/main/skills/robot-simulation) | Robot and world files (URDF, MJCF) for MuJoCo and ROS from your CAD model | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | [**implicits**](https://github.com/earthtojake/text-to-cad/tree/main/skills/implicits) | SDF (signed-distance) shapes with live sliders: lattices, gyroids, organic forms | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
-| [**cadquery-skills**](https://github.com/gAmUssA/cadquery-skills/tree/main/skills) | Parametric code-CAD with CadQuery: plan, generate, assemble, export | [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills) |
+| [**cadquery-skills (5 skills)**](https://github.com/gAmUssA/cadquery-skills/tree/main/skills) | Parametric code-CAD with CadQuery: plan, generate, assemble, export | [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills) |
 | [**video-understand**](https://github.com/calesthio/OpenMontage/tree/main/.agents/skills/video-understand) | Watches a video: key frames plus a Whisper transcript | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
 | [**video-frames**](https://github.com/mugnimaestra/video-frames-skill/tree/main/skills/video-frames) | Pulls scene-aware frames so the model can see a video | [mugnimaestra/video-frames-skill](https://github.com/mugnimaestra/video-frames-skill) |
 | [**transcribe**](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) | Official OpenAI: audio and video to text | [openai/skills](https://github.com/openai/skills) |
@@ -819,7 +819,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**openai-docs**](https://github.com/openai/skills/tree/main/skills/.curated/openai-docs) | Official OpenAI: current API docs, helps move a project to Astra | [openai/skills](https://github.com/openai/skills) |
 | [**define-goal**](https://github.com/openai/skills/tree/main/skills/.curated/define-goal) | Official OpenAI: a measurable goal for long agent runs | [openai/skills](https://github.com/openai/skills) |
 | [**migrate-to-codex**](https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex) | Official OpenAI: moves your rules, skills and MCPs into Codex | [openai/skills](https://github.com/openai/skills) |
-| [**codex-security**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | Official OpenAI: scan, threat model, verify fixes (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
+| [**codex-security (20 skills)**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | Official OpenAI: scan, threat model, verify fixes (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
 | [**figma-design-to-code**](https://github.com/openai/plugins/tree/main/plugins/figma/skills) | Official OpenAI: a Figma frame to code, plus FigJam, slides and design libraries | [openai/plugins](https://github.com/openai/plugins) |
 | [**stripe-best-practices / shopify**](https://github.com/openai/plugins/tree/main/plugins/stripe/skills) | Vendor skills in OpenAI's plugin repo: Stripe, Shopify, Twilio, Zoom, Vercel | [openai/plugins](https://github.com/openai/plugins) |
 | [**three-webgl-game / phaser-2d-game**](https://github.com/openai/plugins/tree/main/plugins/game-studio/skills) | Official OpenAI: browser games with Three.js or Phaser, plus sprites and playtests | [openai/plugins](https://github.com/openai/plugins) |
