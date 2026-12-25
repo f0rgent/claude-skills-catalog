@@ -16,8 +16,6 @@
 
 ## ⚡ Install in 10 seconds
 
-No Claude yet? [Get Claude here](https://f0rgent.github.io/claude), then install any skill below.
-
 ```bash
 # one skill
 npx skills@latest add coreyhaines31/marketingskills/copywriting
@@ -95,8 +93,6 @@ Skills made for Claude Code. Many also run in other agents.
 
 How the agent plans, codes, reviews and ships.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**brainstorming**](https://github.com/obra/superpowers/tree/main/skills/brainstorming) | Forces a design conversation before any new feature | [obra/superpowers](https://github.com/obra/superpowers) |
@@ -160,8 +156,6 @@ How the agent plans, codes, reviews and ships.
 
 Specialist skills per stack.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**awesome-gamedev-agent-skills (77 skills)**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills) | Game dev for Godot, Unity, Unreal and more: game feel, AI, dialogue, cameras | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
@@ -219,8 +213,6 @@ Specialist skills per stack.
 
 From Trail of Bits, one of the best-known security firms (97 skills).
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**semgrep / codeql**](https://github.com/trailofbits/skills) | Static analysis with Semgrep and CodeQL | [trailofbits/skills](https://github.com/trailofbits/skills) |
@@ -247,8 +239,6 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 ## 🎨 Designers
 
 UI, brand and visuals.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -292,8 +282,6 @@ UI, brand and visuals.
 ## 🔎 SEO and AI search
 
 Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -352,8 +340,6 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 
 53 skills in one repo; this is the best single marketing pack.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**marketing-plan**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-plan) | Full marketing plan for a product | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
@@ -403,8 +389,6 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 
 Writing that sells and reads like a person.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**humanizer**](https://github.com/blader/humanizer) | Strips the signs of AI writing so text reads like a person wrote it | [blader/humanizer](https://github.com/blader/humanizer) |
@@ -442,8 +426,6 @@ Writing that sells and reads like a person.
 ## 📱 SMM, X, LinkedIn, Instagram
 
 Social content, scheduling, analytics.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -492,8 +474,6 @@ Social content, scheduling, analytics.
 
 Ads that convert, scripts for UGC videos.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**ad-creative**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative) | Headlines, primary text, full ad variations at scale | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
@@ -524,8 +504,6 @@ Ads that convert, scripts for UGC videos.
 ## 🎬 Video and motion
 
 Videos and animation written as code.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -592,8 +570,6 @@ Videos and animation written as code.
 
 Office files from plain language.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**pdf**](https://github.com/anthropics/skills/tree/main/skills/pdf) | Read, merge, split, fill PDFs | [anthropics/skills](https://github.com/anthropics/skills) |
@@ -618,8 +594,6 @@ Office files from plain language.
 ## 🚀 Product, founders, business
 
 PRDs, strategy, C-level thinking.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -664,8 +638,6 @@ PRDs, strategy, C-level thinking.
 
 Agents that find jobs, score them against your CV and tailor every application. You still read it and press Submit.
 
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
-
 | Skill | What it does | Repo |
 |---|---|---|
 | [**job-application-assistant / scrape / upskill**](https://github.com/ai-job-search-dev/ai-job-search/tree/master/.claude/skills/job-application-assistant) | A laid-off developer's own system: rates a posting, tailors your CV, writes the cover letter, preps the interview (3 skills) | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
@@ -689,8 +661,6 @@ Agents that find jobs, score them against your CV and tailor every application. 
 ## 🧠 Research and knowledge
 
 Second brain, notes, deep research.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -729,8 +699,6 @@ Second brain, notes, deep research.
 ## 🤖 AI agents, context and evals
 
 For people building agents.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -1022,4 +990,4 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.
 
-<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts · <a href="https://f0rgent.github.io/claude">Get Claude</a></sub></p>
+<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>
