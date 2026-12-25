@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Skills Catalog · @f0rgent</title>
-<meta name="description" content="Every Claude skill you actually need. Open-source skills for Claude Code, sorted by niche, with links to the original authors.">
+<meta name="description" content="Every Claude skill you actually need, plus a separate ChatGPT and Codex part. Open-source skills sorted by niche, with links to the original authors.">
 <meta property="og:title" content="Every Claude skill you actually need">
 <meta property="og:description" content="Open-source Claude skills sorted by niche: dev, design, SEO, marketing, copywriting, SMM, UGC, video.">
 <meta property="og:image" content="https://f0rgent.github.io/claude-skills-catalog/assets/og-v7.jpg">
@@ -53,6 +53,9 @@ h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.03em;margin:0 0 6px;font-we
 .search kbd{font:600 12px var(--mono);color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+.plat{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.pt{border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:14px;padding:12px 20px;font:800 17px Inter,sans-serif;cursor:pointer}
+.pt.on{background:var(--ink);color:var(--bg)}
 .chip{flex:none;border:2px solid var(--ink);background:transparent;border-radius:999px;padding:7px 14px;font:700 14px Inter,sans-serif;color:var(--ink);cursor:pointer}
 .chip.on{background:var(--ink);color:var(--bg)}
 .chip i{font-style:normal;opacity:.6;font-weight:600;margin-left:4px}
@@ -139,6 +142,11 @@ footer a{font-weight:700;color:var(--ink)}
 
 <section id="skills" style="margin-top:0">
   <h2>Find a skill</h2>
+  <span id="claude"></span><span id="chatgpt"></span>
+  <div class="plat" id="plat" role="tablist">
+    <button class="pt on" data-p="0" role="tab">🟠 Claude Code skills</button>
+    <button class="pt" data-p="1" role="tab">🟢 ChatGPT &amp; Codex skills</button>
+  </div>
   <p class="sub">Search by name or task, or pick a niche. Click the black bar to copy the install command.</p>
   <div class="tools">
     <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Try “seo”, “video”, “humanizer”, “tdd”…" autocomplete="off"><kbd>/</kbd></label>
@@ -190,17 +198,27 @@ footer a{font-weight:700;color:var(--ink)}
 <script>
 const D = {{DATA}};
 const grid = document.getElementById('grid'), chips = document.getElementById('chips'), q = document.getElementById('q');
-let cur = -1;
+let cur = -1, plat = location.hash === '#chatgpt' ? 1 : 0;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const all = D.skills.length;
-chips.innerHTML = `<button class="chip on" data-c="-1">All<i>${all}</i></button>` +
-  D.niches.map((n, i) => `<button class="chip" data-c="${i}">${n.e} ${esc(n.t)}<i>${n.k}</i></button>`).join('');
+const inPlat = s => D.niches[s.c].p === plat;
+function drawChips() {
+  const all = D.skills.filter(inPlat).length;
+  chips.innerHTML = `<button class="chip on" data-c="-1">All<i>${all}</i></button>` +
+    D.niches.map((n, i) => n.p === plat ? `<button class="chip" data-c="${i}">${n.e} ${esc(n.t)}<i>${n.k}</i></button>` : '').join('');
+  document.querySelectorAll('.pt').forEach(b => b.classList.toggle('on', +b.dataset.p === plat));
+}
+document.getElementById('plat').onclick = e => { const b = e.target.closest('.pt'); if (!b) return;
+  plat = +b.dataset.p; cur = -1; history.replaceState(null, '', plat ? '#chatgpt' : '#claude'); drawChips(); render(); };
+addEventListener('hashchange', () => { const p = location.hash === '#chatgpt' ? 1 : location.hash === '#claude' ? 0 : plat;
+  if (p !== plat) { plat = p; cur = -1; drawChips(); render(); } });
+drawChips();
 chips.onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cur = +b.dataset.c;
   chips.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); render(); };
 function render() {
   const t = q.value.trim().toLowerCase();
   const seen = new Set();
   const list = D.skills.filter(s => {
+    if (!inPlat(s)) return false;
     if (cur >= 0 && s.c !== cur) return false;
     if (t && !(s.n + ' ' + s.d + ' ' + s.r + ' ' + D.niches[s.c].t).toLowerCase().includes(t)) return false;
     if (cur < 0) { const k = s.n + '|' + s.r; if (seen.has(k)) return false; seen.add(k); }

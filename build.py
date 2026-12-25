@@ -287,8 +287,6 @@ SECTIONS = [
  ("azure-* (201 skills)", "MicrosoftDocs/Agent-Skills", "", "Official Microsoft Docs: one skill per Azure service"),
  ("accelerated-computing-cudf", "NVIDIA/skills", "skills/accelerated-computing-cudf", "Official NVIDIA: GPU DataFrames, pandas on GPU, joins and Parquet ETL (500+ NVIDIA skills)"),
  ("cloud-solution-architect / kql", "microsoft/skills", ".github/skills", "Official Microsoft: Azure architecture, KQL queries, Azure SDKs for 6 languages (213 skills)"),
- ("stripe-best-practices / shopify", "openai/plugins", "plugins/stripe/skills", "OpenAI's plugin repo: Stripe, Shopify, Twilio, Zoom, Vercel skills from the vendors"),
- ("three-webgl-game / phaser-2d-game", "openai/plugins", "plugins/game-studio/skills", "Browser games with Three.js or Phaser, plus sprites and playtests"),
  ("huggingface-gradio / spaces", "huggingface/skills", "skills/huggingface-gradio", "Official Hugging Face: build Gradio demos and ship them to Spaces"),
 ]),
 ("Developers: security", "From Trail of Bits, one of the best-known security firms (97 skills).", [
@@ -302,7 +300,6 @@ SECTIONS = [
  ("VibeSec-Skill", "BehiSecc/VibeSec-Skill", "", "Makes Claude write secure web apps by default"),
  ("security-and-hardening", "addyosmani/agent-skills", "skills/security-and-hardening", "Hardens input handlers and auth against common vulnerabilities"),
  ("tail-check (ours)", "", "skills/tail-check", "Checks if a phone is following you with a Raspberry Pi (Chasing Your Tail) and writes a report for your lawyer"),
- ("threat-model / security-scan", "openai/plugins", "plugins/codex-security/skills", "OpenAI's Codex Security: threat model, scan, triage and fix findings (20 skills)"),
 ]),
 ("Designers", "UI, brand and visuals.", [
  ("impeccable", "pbakaus/impeccable", ".claude/skills/impeccable", "/polish, /bolder, /critique: audits and fixes a frontend so it stops looking like AI slop"),
@@ -331,7 +328,6 @@ SECTIONS = [
  ("ai-builder-start (ours)", "", "skills/ai-builder-start", "AI images, 3D characters, browser games and wow demos that hit 8/10: reference, blind judge, dream loop (in Ukrainian)"),
  ("nano-banana", "kingbootoshi/nano-banana-2-skill", "", "Image generation with Gemini via the nano-banana CLI"),
  ("ccskill-nanobanana", "feedtailor/ccskill-nanobanana", "", "Generate and edit images with Nano Banana (Gemini Image API)"),
- ("figma-design-to-code", "openai/plugins", "plugins/figma/skills", "Turns a Figma frame into code, plus FigJam, slides and design libraries"),
 ]),
 ("SEO and AI search", "Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.", [
  ("seo", SEO, "skills/seo", "Orchestrator for all SEO checks"),
@@ -599,7 +595,6 @@ SECTIONS = [
  ("analyze / explore-data / sql-queries", "anthropics/knowledge-work-plugins", "data/skills/analyze", "Ask your data questions in plain English, get SQL and answers"),
  ("research-pipeline", "wanshuiyin/Auto-claude-code-research-in-sleep", "skills/research-pipeline", "ARIS: research overnight, from a broad direction to ideas, experiments and a paper (87 skills)"),
  ("auto-review-loop", "wanshuiyin/Auto-claude-code-research-in-sleep", "skills/auto-review-loop", "A second model reviews the research, Claude fixes and re-reviews until it passes"),
- ("dcf-model-builder / earnings-preview", "openai/plugins", "plugins/public-equity-investing/skills", "Equity research: DCF, comps, earnings previews, thesis tracking (23 skills)"),
 ]),
 ("AI agents, context and evals", "For people building agents.", [
  ("repomix-explorer", "yamadashy/repomix", "skills/repomix-explorer", "Packs a whole repo into one file so the agent can read and search it"),
@@ -663,6 +658,10 @@ SECTIONS = [
  ("define-goal", "openai/skills", "skills/.curated/define-goal", "Official OpenAI: a measurable goal for long agent runs"),
  ("migrate-to-codex", "openai/skills", "skills/.curated/migrate-to-codex", "Official OpenAI: moves your rules, skills and MCPs into Codex"),
  ("codex-security", "openai/plugins", "plugins/codex-security/skills", "Official OpenAI: scan, threat model, verify fixes (20 skills)"),
+ ("figma-design-to-code", "openai/plugins", "plugins/figma/skills", "Official OpenAI: a Figma frame to code, plus FigJam, slides and design libraries"),
+ ("stripe-best-practices / shopify", "openai/plugins", "plugins/stripe/skills", "Vendor skills in OpenAI's plugin repo: Stripe, Shopify, Twilio, Zoom, Vercel"),
+ ("three-webgl-game / phaser-2d-game", "openai/plugins", "plugins/game-studio/skills", "Official OpenAI: browser games with Three.js or Phaser, plus sprites and playtests"),
+ ("public-equity-investing (23 skills)", "openai/plugins", "plugins/public-equity-investing/skills", "Official OpenAI: equity research pack: comps, earnings previews, thesis tracking"),
  ("agent-browser", "vercel-labs/agent-browser", "skills/agent-browser", "The agent drives a real browser"),
  ("find-skills", "vercel-labs/skills", "skills/find-skills", "Finds the right skill for any task"),
 ]),
@@ -836,6 +835,8 @@ def stars(r):
 EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","💬","🎌"]
 SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","ChatGPT","Manga"]
 SHOW = 3
+# sections from this index on are the ChatGPT / Codex part of the catalog
+CHATGPT_FROM = 16
 # repos that are apps/models, not skills: install = git clone
 TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga"}
 
@@ -856,29 +857,37 @@ def main():
         w(f'  <img src="https://img.shields.io/badge/{lab}-{val.replace(" ", "%20")}-{col}?style=flat-square" alt="{lab}">')
     w('  <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>')
     w('</p>\n')
-    w('<p align="center">' + " · ".join(f'<a href="#s{i}">{SHORT[i]}</a>' for i in range(1, len(SECTIONS))) + '</p>\n')
-    w('<p align="center"><b>The best open-source skills for Claude Code, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>\n')
+    w('<p align="center"><b>🟠 Claude Code:</b> ' + " · ".join(f'<a href="#s{i}">{SHORT[i]}</a>' for i in range(1, CHATGPT_FROM)) + '</p>')
+    w('<p align="center"><b>🟢 ChatGPT and Codex:</b> ' + " · ".join(f'<a href="#s{i}">{SHORT[i]}</a>' for i in range(CHATGPT_FROM, len(SECTIONS))) + '</p>\n')
+    w('<p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>\n')
     w("## ⚡ Install in 10 seconds\n")
     w(f"No Claude yet? [Get Claude here]({CLAUDE}), then install any skill below.\n")
     w("```bash\n# one skill\nnpx skills@latest add coreyhaines31/marketingskills/copywriting\n\n# everything in this catalog (pulls each repo from its author)\ngit clone --recursive https://github.com/f0rgent/claude-skills-catalog\n```\n")
+    w("Using ChatGPT's Codex? Add `-a codex` to install into Codex, for example `npx skills@latest add openai/skills --skill transcribe -a codex`.\n")
     name, intro, rows = SECTIONS[0]
     w(f'<a id="s0"></a>\n## {EMO[0]} Start here: top 10\n\n{intro}\n')
     w("| # | Skill | What it does | Repo | ⭐ |\n|---|---|---|---|---|")
     for k, (sk, repo, path, desc) in enumerate(rows, 1):
         w(f"| {k} | [**{sk}**]({L(repo, path)}) | {desc} | [{repo}]({GH}{repo}) | {stars(repo)} |")
     w("\n## 🗂 Browse by niche\n")
-    w("<table>")
-    cells = list(range(1, len(SECTIONS)))
-    for r0 in range(0, len(cells), 4):
-        w("<tr>")
-        for i in cells[r0:r0+4]:
-            w(f'<td align="center" width="25%"><a href="#s{i}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2])} picks</sub></td>')
-        w("</tr>")
-    w("</table>\n")
+    for label, cells in [("🟠 Claude Code skills", list(range(1, CHATGPT_FROM))), ("🟢 ChatGPT and Codex skills", list(range(CHATGPT_FROM, len(SECTIONS))))]:
+        w(f"### {label}\n")
+        w("<table>")
+        for r0 in range(0, len(cells), 4):
+            w("<tr>")
+            for i in cells[r0:r0+4]:
+                w(f'<td align="center" width="25%"><a href="#s{i}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2])} picks</sub></td>')
+            w("</tr>")
+        w("</table>\n")
     for i in range(1, len(SECTIONS)):
         name, intro, rows = SECTIONS[i]
+        if i == 1:
+            w('<a id="claude"></a>\n# 🟠 Claude Code skills\n\nSkills made for Claude Code. Many also run in other agents.\n')
+        if i == CHATGPT_FROM:
+            w('<a id="chatgpt"></a>\n# 🟢 ChatGPT and Codex skills\n\nSkills for ChatGPT\'s Codex agent (GPT-6.3 Astra), including OpenAI\'s own skill and plugin repos. Install with `-a codex`.\n')
         w(f'<a id="s{i}"></a>\n## {EMO[i]} {name}\n\n{intro}\n')
-        w(f"<sub>No Claude yet? [Get Claude here]({CLAUDE}).</sub>\n")
+        if i < CHATGPT_FROM:
+            w(f"<sub>No Claude yet? [Get Claude here]({CLAUDE}).</sub>\n")
         w("| Skill | What it does | Repo |\n|---|---|---|")
         for r in rows[:SHOW]:
             w(row(*r))

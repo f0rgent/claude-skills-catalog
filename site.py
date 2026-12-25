@@ -33,10 +33,10 @@ for i, (name, intro, rows) in enumerate(SECTIONS):
         skills.append({
             "n": sk, "d": desc, "r": repo or "f0rgent/claude-skills-catalog",
             "u": L(repo, path) if repo else "https://github.com/f0rgent/claude-skills-catalog/tree/main/" + path,
-            "s": stars(repo) if repo else "", "c": i, "i": install(sk, repo, path),
+            "s": stars(repo) if repo else "", "c": i, "i": install(sk, repo, path) + (" -a codex" if i >= B["CHATGPT_FROM"] and repo not in B.get("TOOLS", ()) else ""),
         })
 
-niches = [{"t": SHORT[i], "e": EMO[i], "h": SECTIONS[i][0], "x": SECTIONS[i][1], "k": len(SECTIONS[i][2])} for i in range(len(SECTIONS))]
+niches = [{"t": SHORT[i], "e": EMO[i], "h": SECTIONS[i][0], "x": SECTIONS[i][1], "k": len(SECTIONS[i][2]), "p": int(i >= B["CHATGPT_FROM"])} for i in range(len(SECTIONS))]
 index = [{"r": r, "s": stars(r), "l": REPOS[r][1], "k": count(INDEX[r]), "v": INDEX[r]} for r in REPOS if r in INDEX]
 
 DATA = json.dumps({"skills": skills, "niches": niches, "index": index}, ensure_ascii=False)

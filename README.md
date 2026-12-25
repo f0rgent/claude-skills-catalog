@@ -9,9 +9,10 @@
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
+<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a></p>
+<p align="center"><b>🟢 ChatGPT and Codex:</b> <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
 
-<p align="center"><b>The best open-source skills for Claude Code, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
+<p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
 
 ## ⚡ Install in 10 seconds
 
@@ -24,6 +25,8 @@ npx skills@latest add coreyhaines31/marketingskills/copywriting
 # everything in this catalog (pulls each repo from its author)
 git clone --recursive https://github.com/f0rgent/claude-skills-catalog
 ```
+
+Using ChatGPT's Codex? Add `-a codex` to install into Codex, for example `npx skills@latest add openai/skills --skill transcribe -a codex`.
 
 <a id="s0"></a>
 ## 🏆 Start here: top 10
@@ -45,12 +48,14 @@ If you install nothing else, install these.
 
 ## 🗂 Browse by niche
 
+### 🟠 Claude Code skills
+
 <table>
 <tr>
 <td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>46 picks</sub></td>
-<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>42 picks</sub></td>
-<td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>11 picks</sub></td>
-<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>27 picks</sub></td>
+<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>40 picks</sub></td>
+<td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>10 picks</sub></td>
+<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>40 picks</sub></td>
@@ -66,14 +71,24 @@ If you install nothing else, install these.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>22 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
-<td align="center" width="25%"><a href="#s16"><h1>💬</h1><b>ChatGPT</b></a><br><sub>31 picks</sub></td>
 </tr>
+</table>
+
+### 🟢 ChatGPT and Codex skills
+
+<table>
 <tr>
+<td align="center" width="25%"><a href="#s16"><h1>💬</h1><b>ChatGPT</b></a><br><sub>35 picks</sub></td>
 <td align="center" width="25%"><a href="#s17"><h1>🎌</h1><b>Manga</b></a><br><sub>20 picks</sub></td>
 </tr>
 </table>
+
+<a id="claude"></a>
+# 🟠 Claude Code skills
+
+Skills made for Claude Code. Many also run in other agents.
 
 <a id="s1"></a>
 ## 💻 Developers: workflow
@@ -153,7 +168,7 @@ Specialist skills per stack.
 | [**unity-mcp-skill**](https://github.com/CoplayDev/unity-mcp/tree/beta/unity-mcp-skill) | Drives the Unity editor through Unity MCP (needs the MCP server) | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) |
 | [**sprite-gen**](https://github.com/aldegad/sprite-gen) | Game sprites and images via GPT or Grok, with cleanup, atlases and palette swaps | [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
 
-<details><summary><b>Show all 42 dev stacks skills</b></summary>
+<details><summary><b>Show all 40 dev stacks skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -193,8 +208,6 @@ Specialist skills per stack.
 | [**azure-* (201 skills)**](https://github.com/MicrosoftDocs/Agent-Skills) | Official Microsoft Docs: one skill per Azure service | [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills) |
 | [**accelerated-computing-cudf**](https://github.com/NVIDIA/skills/tree/main/skills/accelerated-computing-cudf) | Official NVIDIA: GPU DataFrames, pandas on GPU, joins and Parquet ETL (500+ NVIDIA skills) | [NVIDIA/skills](https://github.com/NVIDIA/skills) |
 | [**cloud-solution-architect / kql**](https://github.com/microsoft/skills/tree/main/.github/skills) | Official Microsoft: Azure architecture, KQL queries, Azure SDKs for 6 languages (213 skills) | [microsoft/skills](https://github.com/microsoft/skills) |
-| [**stripe-best-practices / shopify**](https://github.com/openai/plugins/tree/main/plugins/stripe/skills) | OpenAI's plugin repo: Stripe, Shopify, Twilio, Zoom, Vercel skills from the vendors | [openai/plugins](https://github.com/openai/plugins) |
-| [**three-webgl-game / phaser-2d-game**](https://github.com/openai/plugins/tree/main/plugins/game-studio/skills) | Browser games with Three.js or Phaser, plus sprites and playtests | [openai/plugins](https://github.com/openai/plugins) |
 | [**huggingface-gradio / spaces**](https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio) | Official Hugging Face: build Gradio demos and ship them to Spaces | [huggingface/skills](https://github.com/huggingface/skills) |
 
 </details>
@@ -214,7 +227,7 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 | [**supply-chain-risk-auditor**](https://github.com/trailofbits/skills) | Checks dependencies for supply-chain risk | [trailofbits/skills](https://github.com/trailofbits/skills) |
 | [**differential-review**](https://github.com/trailofbits/skills) | Security review of a diff | [trailofbits/skills](https://github.com/trailofbits/skills) |
 
-<details><summary><b>Show all 11 security skills</b></summary>
+<details><summary><b>Show all 10 security skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -225,7 +238,6 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 | [**VibeSec-Skill**](https://github.com/BehiSecc/VibeSec-Skill) | Makes Claude write secure web apps by default | [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) |
 | [**security-and-hardening**](https://github.com/addyosmani/agent-skills/tree/main/skills/security-and-hardening) | Hardens input handlers and auth against common vulnerabilities | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | [**tail-check (ours)**](skills/tail-check) | Checks if a phone is following you with a Raspberry Pi (Chasing Your Tail) and writes a report for your lawyer | this repo |
-| [**threat-model / security-scan**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | OpenAI's Codex Security: threat model, scan, triage and fix findings (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
 
 </details>
 
@@ -244,7 +256,7 @@ UI, brand and visuals.
 | [**hallmark**](https://github.com/Nutlope/hallmark/tree/main/skills/hallmark) | New pages that look designed, not generated | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | [**anatomy**](https://github.com/wheresryan22/anatomy) | Interactive isometric SVG figures that explain a technical idea as a physical object | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
 
-<details><summary><b>Show all 27 design skills</b></summary>
+<details><summary><b>Show all 26 design skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -271,7 +283,6 @@ UI, brand and visuals.
 | [**ai-builder-start (ours)**](skills/ai-builder-start) | AI images, 3D characters, browser games and wow demos that hit 8/10: reference, blind judge, dream loop (in Ukrainian) | this repo |
 | [**nano-banana**](https://github.com/kingbootoshi/nano-banana-2-skill) | Image generation with Gemini via the nano-banana CLI | [kingbootoshi/nano-banana-2-skill](https://github.com/kingbootoshi/nano-banana-2-skill) |
 | [**ccskill-nanobanana**](https://github.com/feedtailor/ccskill-nanobanana) | Generate and edit images with Nano Banana (Gemini Image API) | [feedtailor/ccskill-nanobanana](https://github.com/feedtailor/ccskill-nanobanana) |
-| [**figma-design-to-code**](https://github.com/openai/plugins/tree/main/plugins/figma/skills) | Turns a Figma frame into code, plus FigJam, slides and design libraries | [openai/plugins](https://github.com/openai/plugins) |
 
 </details>
 
@@ -687,7 +698,7 @@ Second brain, notes, deep research.
 | [**defuddle**](https://github.com/kepano/obsidian-skills) | Any web page to clean Markdown | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) |
 | [**notebooklm**](https://github.com/pleaseprompto/notebooklm-skill) | Query your NotebookLM notebooks from Claude Code | [pleaseprompto/notebooklm-skill](https://github.com/pleaseprompto/notebooklm-skill) |
 
-<details><summary><b>Show all 22 research skills</b></summary>
+<details><summary><b>Show all 21 research skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -709,7 +720,6 @@ Second brain, notes, deep research.
 | [**analyze / explore-data / sql-queries**](https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/analyze) | Ask your data questions in plain English, get SQL and answers | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
 | [**research-pipeline**](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/research-pipeline) | ARIS: research overnight, from a broad direction to ideas, experiments and a paper (87 skills) | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) |
 | [**auto-review-loop**](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/auto-review-loop) | A second model reviews the research, Claude fixes and re-reviews until it passes | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) |
-| [**dcf-model-builder / earnings-preview**](https://github.com/openai/plugins/tree/main/plugins/public-equity-investing/skills) | Equity research: DCF, comps, earnings previews, thesis tracking (23 skills) | [openai/plugins](https://github.com/openai/plugins) |
 
 </details>
 
@@ -764,12 +774,15 @@ For people building agents.
 
 <p align="right"><a href="#s0">↑ top</a></p>
 
+<a id="chatgpt"></a>
+# 🟢 ChatGPT and Codex skills
+
+Skills for ChatGPT's Codex agent (GPT-6.3 Astra), including OpenAI's own skill and plugin repos. Install with `-a codex`.
+
 <a id="s16"></a>
 ## 💬 ChatGPT and Codex (GPT-6.3 Astra)
 
 Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -777,7 +790,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**blender-image-to-3d**](https://github.com/majidmanzarpour/blender-game-skills/tree/main/skills/blender-image-to-3d) | Concept art to a game-ready 3D asset in Blender | [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) |
 | [**threejs**](https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/threejs) | 3D on the web: scenes, shaders, physics, XR | [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills) |
 
-<details><summary><b>Show all 31 chatgpt skills</b></summary>
+<details><summary><b>Show all 35 chatgpt skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -807,6 +820,10 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**define-goal**](https://github.com/openai/skills/tree/main/skills/.curated/define-goal) | Official OpenAI: a measurable goal for long agent runs | [openai/skills](https://github.com/openai/skills) |
 | [**migrate-to-codex**](https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex) | Official OpenAI: moves your rules, skills and MCPs into Codex | [openai/skills](https://github.com/openai/skills) |
 | [**codex-security**](https://github.com/openai/plugins/tree/main/plugins/codex-security/skills) | Official OpenAI: scan, threat model, verify fixes (20 skills) | [openai/plugins](https://github.com/openai/plugins) |
+| [**figma-design-to-code**](https://github.com/openai/plugins/tree/main/plugins/figma/skills) | Official OpenAI: a Figma frame to code, plus FigJam, slides and design libraries | [openai/plugins](https://github.com/openai/plugins) |
+| [**stripe-best-practices / shopify**](https://github.com/openai/plugins/tree/main/plugins/stripe/skills) | Vendor skills in OpenAI's plugin repo: Stripe, Shopify, Twilio, Zoom, Vercel | [openai/plugins](https://github.com/openai/plugins) |
+| [**three-webgl-game / phaser-2d-game**](https://github.com/openai/plugins/tree/main/plugins/game-studio/skills) | Official OpenAI: browser games with Three.js or Phaser, plus sprites and playtests | [openai/plugins](https://github.com/openai/plugins) |
+| [**public-equity-investing (23 skills)**](https://github.com/openai/plugins/tree/main/plugins/public-equity-investing/skills) | Official OpenAI: equity research pack: comps, earnings previews, thesis tracking | [openai/plugins](https://github.com/openai/plugins) |
 | [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | The agent drives a real browser | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | [**find-skills**](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Finds the right skill for any task | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
 
@@ -818,8 +835,6 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 ## 🎌 Manga studio for Codex (tools, not skills)
 
 20 open-source repos Codex can install and run for you: line art, coloring, consistent characters, translation, upscaling, readers. These are apps and models, not SKILL.md skills, so you clone them. Start with Anime2Sketch, MangaNinjia, manga-image-translator. From @elessarxi's list.
-
-<sub>No Claude yet? [Get Claude here](https://f0rgent.github.io/claude).</sub>
 
 | Skill | What it does | Repo |
 |---|---|---|
