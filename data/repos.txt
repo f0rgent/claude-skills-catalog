@@ -167,3 +167,14 @@ bilibili/ailab
 mihonapp/mihon
 Kareadita/Kavita
 gotson/komga
+n8n-io/skills
+grafana/skills
+netdata/skills
+realsigridjin/hello-ansible-skills
+nitinjain999/platform-skills
+prometheus/prometheus
+grafana/grafana
+netdata/netdata
+getsentry/sentry
+argoproj/argo-cd
+ansible/ansible

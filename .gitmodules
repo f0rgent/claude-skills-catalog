@@ -553,3 +553,23 @@
 	path = vendor/anthropics_claude-cookbooks
 	url = https://github.com/anthropics/claude-cookbooks
 	shallow = true
+[submodule "vendor/grafana_skills"]
+	path = vendor/grafana_skills
+	url = https://github.com/grafana/skills
+	shallow = true
+[submodule "vendor/netdata_skills"]
+	path = vendor/netdata_skills
+	url = https://github.com/netdata/skills
+	shallow = true
+[submodule "vendor/n8n-io_skills"]
+	path = vendor/n8n-io_skills
+	url = https://github.com/n8n-io/skills
+	shallow = true
+[submodule "vendor/realsigridjin_hello-ansible-skills"]
+	path = vendor/realsigridjin_hello-ansible-skills
+	url = https://github.com/realsigridjin/hello-ansible-skills
+	shallow = true
+[submodule "vendor/nitinjain999_platform-skills"]
+	path = vendor/nitinjain999_platform-skills
+	url = https://github.com/nitinjain999/platform-skills
+	shallow = true

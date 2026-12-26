@@ -126,7 +126,18 @@ REPOS = {
     "wanshuiyin/Auto-claude-code-research-in-sleep": (0, "MIT", "main"),
     "firecrawl/firecrawl": (0, "AGPL-3.0", "main"),
     "vendurehq/vendure": (0, "GPL-3.0", "master"),
-    "n8n-io/n8n": (0, "Sustainable Use", "master"),
+    "n8n-io/n8n": (215633, "Sustainable Use", "master"),
+    "n8n-io/skills": (692, "Apache-2.0", "main"),
+    "grafana/skills": (343, "Apache-2.0", "main"),
+    "netdata/skills": (4, "Apache-2.0", "master"),
+    "realsigridjin/hello-ansible-skills": (101, "MIT", "main"),
+    "nitinjain999/platform-skills": (78, "Apache-2.0", "main"),
+    "prometheus/prometheus": (68454, "Apache-2.0", "main"),
+    "grafana/grafana": (78592, "AGPL-3.0", "main"),
+    "netdata/netdata": (82045, "GPL-3.0", "master"),
+    "getsentry/sentry": (46053, "FSL-1.1-Apache-2.0", "master"),
+    "argoproj/argo-cd": (24933, "Apache-2.0", "master"),
+    "ansible/ansible": (72111, "GPL-3.0", "devel"),
     "ai-job-search-dev/ai-job-search": (0, "MIT", "master"),
     "career-ops-hq/career-ops": (0, "MIT", "main"),
     "agent-data/job-search": (0, "MIT", "main"),
@@ -628,6 +639,29 @@ SECTIONS = [
  ("trl-training / hf-cli", "huggingface/skills", "skills/trl-training", "Official Hugging Face: fine-tune LLMs with TRL (SFT, DPO, GRPO) and manage models from the CLI"),
  ("cao-supervisor-protocols / cao-workflow", "awslabs/cli-agent-orchestrator", "agent-plugin/cao/skills/cao-supervisor-protocols", "AWS CLI Agent Orchestrator: one boss agent runs Claude Code, Codex and Kiro workers"),
 ]),
+("DevOps and monitoring", "Watch your servers and ship safely. The skills teach the agent, the entries marked (app) are the free self-hosted tools it works with. Let the agent read and diagnose on its own, but approve every restart, rollback or Ansible run yourself.", [
+ ("promql", "grafana/skills", "skills/grafana-core/promql", "Official Grafana: writes and checks Prometheus queries, SLO and burn-rate math (53 skills in the repo)"),
+ ("troubleshoot-postgresql", "netdata/skills", "skills/troubleshoot-postgresql", "Official Netdata: finds why Postgres is slow or stuck from live metrics (57 skills, most cover one service each)"),
+ ("n8n-debugging-official", "n8n-io/skills", "skills/n8n-debugging-official", "Official n8n: finds out why a workflow broke (15 skills)"),
+ ("alerting-irm", "grafana/skills", "skills/grafana-core/alerting-irm", "Official Grafana: alert rules, Slack and PagerDuty contact points, on-call schedules"),
+ ("dashboarding", "grafana/skills", "skills/grafana-core/dashboarding", "Official Grafana: builds dashboards as JSON through the API"),
+ ("prometheus-cardinality-troubleshooter", "grafana/skills", "skills/grafana-cloud/prometheus-cardinality-troubleshooter", "Official Grafana: why Prometheus is slow, out of memory or expensive"),
+ ("netdata-mcp-integration", "netdata/skills", "skills/netdata-mcp-integration", "Official Netdata: connects Claude Code to live server metrics over MCP"),
+ ("troubleshoot-nginx", "netdata/skills", "skills/troubleshoot-nginx", "Official Netdata: nginx connection, file descriptor and backend failures"),
+ ("n8n-error-handling-official", "n8n-io/skills", "skills/n8n-error-handling-official", "Official n8n: error branches, so scheduled workflows do not fail silently"),
+ ("sentry-sdk-setup", "getsentry/sentry-for-ai", "", "Official Sentry: add error tracking to any stack, fix issues via MCP (34 skills)"),
+ ("ansible-playbook", "realsigridjin/hello-ansible-skills", "skills/ansible-playbook", "Playbooks, roles and inventory for Ansible (community)"),
+ ("ansible-debug", "realsigridjin/hello-ansible-skills", "skills/ansible-debug", "Fixes UNREACHABLE, permission denied and MODULE FAILURE errors (community)"),
+ ("ansible-convert", "realsigridjin/hello-ansible-skills", "skills/ansible-convert", "Turns shell scripts into Ansible playbooks (community)"),
+ ("argocd", "nitinjain999/platform-skills", "plugins/directory/platform-gitops/skills/argocd", "Argo CD apps: sync, lock down, debug, roll back (community, author marks it as preview)"),
+ ("Prometheus (app)", "prometheus/prometheus", "", "Collects metrics from servers, APIs and containers and fires alerts"),
+ ("Grafana (app)", "grafana/grafana", "", "Dashboards for metrics, logs and traces"),
+ ("Netdata (app)", "netdata/netdata", "", "Per-second CPU, memory, disk and container metrics from every node"),
+ ("Sentry (app)", "getsentry/sentry", "", "Catches crashes, stack traces and slow endpoints. Source-available license"),
+ ("Argo CD (app)", "argoproj/argo-cd", "", "Keeps Kubernetes deploys in sync with Git, so you can roll back to a known version"),
+ ("Ansible (app)", "ansible/ansible", "", "Server patching, restarts and setup from playbooks over SSH"),
+ ("n8n (app)", "n8n-io/n8n", "", "Connects alerts, checks and Slack messages into one workflow. Fair-code license"),
+]),
 ("ChatGPT and Codex (GPT-6.3 Astra)", "Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.", [
  ("blender-skills (28 skills)", "EL4CTEO/blender-skills", "skills", "28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA"),
  ("blender-image-to-3d", "majidmanzarpour/blender-game-skills", "skills/blender-image-to-3d", "Concept art to a game-ready 3D asset in Blender"),
@@ -690,6 +724,11 @@ SECTIONS = [
 ]
 
 INDEX = {
+ "grafana/skills": "adaptive-metrics, admin, admission-control, alerting-irm, alloy, app-observability, app-sdk-concepts, assistant-mcp, audit-and-reduce-dependencies, beyla, check-npm, cloud-integrations, cost-management, cue-kind-definition, dashboarding, database-observability, datasources-provisioning, dpm-finder, fleet-management, frontend-session-rca, grafana-oss, grafana-scenes, infrastructure, k6, k6-browser-test, k6-cloud-investigate-test, k6-docs, k6-manage, k6-perf-test-website, k6-test-maintenance, k6-trend-analysis, loki, loki-label-analyzer, mimir, ml-ai, oncall-irm, opentelemetry, performance-rca, plugin-bundle-size, private-connectivity, profilecli-insights, prometheus, prometheus-cardinality-troubleshooter, prometheus-label-strategy, promql, pyroscope, react-19-plugin-migration, reconciler-logic, send-data, skill-authoring, synthetic-monitoring-checks, tempo, testing",
+ "netdata/skills": "netdata-alert-migration, netdata-collector-config, netdata-config-from-requirements, netdata-custom-collector, netdata-instrumentation, netdata-mcp-integration, netdata-migration, netdata-otel-setup, troubleshoot-activemq, troubleshoot-apache-httpd, troubleshoot-apache-pulsar, troubleshoot-bind-dns, troubleshoot-cassandra, troubleshoot-ceph, troubleshoot-clickhouse, troubleshoot-cockroachdb, troubleshoot-consul, troubleshoot-coredns, troubleshoot-docker, troubleshoot-docker-engine, troubleshoot-elasticsearch, troubleshoot-envoy, troubleshoot-fluentd, troubleshoot-haproxy, troubleshoot-kafka, troubleshoot-kubernetes-api-server, troubleshoot-kubernetes-cluster-state, troubleshoot-kubernetes-kube-proxy, troubleshoot-kubernetes-kubelet, troubleshoot-logstash, troubleshoot-lvm, troubleshoot-memcached, troubleshoot-microsoft-sql-server, troubleshoot-mongodb, troubleshoot-mysql, troubleshoot-nats, troubleshoot-nginx, troubleshoot-nvidia-dcgm, troubleshoot-nvidia-gpu, troubleshoot-nvme, troubleshoot-oracle-database, troubleshoot-pgbouncer, troubleshoot-php-fpm, troubleshoot-postfix, troubleshoot-postgresql, troubleshoot-proxysql, troubleshoot-rabbitmq, troubleshoot-redis, troubleshoot-smartctl-disk-monitoring, troubleshoot-tomcat, troubleshoot-traefik, troubleshoot-uwsgi, troubleshoot-varnish, troubleshoot-vmware-vcsa, troubleshoot-vmware-vsphere, troubleshoot-zfs, troubleshoot-zookeeper",
+ "n8n-io/skills": "n8n-agents-official, n8n-ai-nodes-official, n8n-binary-and-data-official, n8n-code-nodes-official, n8n-credentials-and-security-official, n8n-data-tables-official, n8n-debugging-official, n8n-error-handling-official, n8n-expressions-official, n8n-extending-mcp-official, n8n-loops-official, n8n-node-configuration-official, n8n-subworkflows-official, n8n-workflow-lifecycle-official, using-n8n-skills-official",
+ "realsigridjin/hello-ansible-skills": "ansible-convert, ansible-debug, ansible-interactive, ansible-playbook",
+ "nitinjain999/platform-skills": "ai-governance, argocd, awesome-docs, aws, aws-profile, azure, backup-dr, cert-manager, chaos, checkov, cluster-upgrade, commit, compliance, composite-actions, datadog, debug, dev-setup, dockerfile, document, dora, dynatrace, finops, fluxcd, gateway-api, gcp, github-actions, gitlab-ci, gitops, helmchart, incident-response, karpenter, keda, kingfisher, kubernetes, kubescape, kubescape-operator, kyverno, linkerd, linux, mcp, observability, opa, openshift, platform-skills, pr-review, preflight, product, progressive-delivery, renovate, runtime-security, secrets, self-improve, setup-agents, start, supply-chain, terraform, token-optimizer, triage, trivy, zizmor",
  "blader/humanizer": "humanizer",
  "heygen-com/hyperframes": "captions-overlay, changelog-video, cut-the-curve, figma, hyperframes, hyperframes-cli, hyperframes-registry, media-use, motion-doctrine, oversized-cursor, remotion-to-hyperframes, reverse-any-video, seam-craft, slideshow, style-sampling; blocks: canopy-part-title, code-slice-hero, cuboid-carousel, frost-sequence-camera-orbit, glass-shard-title, orbit-card, wireframe-portal-title",
  "retieedra-profound/skills-marketing-library": "aeo-operator-2026, ai-answer-accuracy-auditor, ai-citation-mix-strategist, ai-commerce-readiness-auditor, ai-prompt-portfolio-builder, ai-retrieval-fanout-mapper, ai-search-attribution-planner, brand-voice, claude-code-discoverability-auditor, commercial-ai-journey-mapper, copy-editing, humanizer, improved-copywriting, international-aeo-strategist, link-creator, newsletter-copy, session-end, session-start, writing",
@@ -832,13 +871,17 @@ def stars(r):
     s = REPOS.get(r, (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","💬","🎌"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","ChatGPT","Manga"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","💬","🎌"]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","ChatGPT","Manga"]
 SHOW = 3
 # sections from this index on are the ChatGPT / Codex part of the catalog
-CHATGPT_FROM = 16
+CHATGPT_FROM = 17
 # repos that are apps/models, not skills: install = git clone
 TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga"}
+
+# README anchors: DevOps was added later, so ChatGPT and Manga keep their old s16 / s17 links
+def sid(i):
+    return {16: "devops", 17: "s16", 18: "s17"}.get(i, f"s{i}")
 
 def row(sk, repo, path, desc):
     if not repo:
@@ -857,11 +900,11 @@ def main():
         w(f'  <img src="https://img.shields.io/badge/{lab}-{val.replace(" ", "%20")}-{col}?style=flat-square" alt="{lab}">')
     w('  <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>')
     w('</p>\n')
-    w('<p align="center"><b>🟠 Claude Code:</b> ' + " · ".join(f'<a href="#s{i}">{SHORT[i]}</a>' for i in range(1, CHATGPT_FROM)) + '</p>')
-    w('<p align="center"><b>🟢 ChatGPT and Codex:</b> ' + " · ".join(f'<a href="#s{i}">{SHORT[i]}</a>' for i in range(CHATGPT_FROM, len(SECTIONS))) + '</p>\n')
+    w('<p align="center"><b>🟠 Claude Code:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(1, CHATGPT_FROM)) + '</p>')
+    w('<p align="center"><b>🟢 ChatGPT and Codex:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(CHATGPT_FROM, len(SECTIONS))) + '</p>\n')
     w('<p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>\n')
     w("## ⚡ Install in 10 seconds\n")
-    w("```bash\n# one skill\nnpx skills@latest add coreyhaines31/marketingskills/copywriting\n\n# everything in this catalog (pulls each repo from its author)\ngit clone --recursive https://github.com/f0rgent/claude-skills-catalog\n```\n")
+    w("```bash\n# one skill\nnpx skills@latest add coreyhaines31/marketingskills --skill copywriting\n\n# everything in this catalog (pulls each repo from its author)\ngit clone --recursive https://github.com/f0rgent/claude-skills-catalog\n```\n")
     w("Using ChatGPT's Codex? Add `-a codex` to install into Codex, for example `npx skills@latest add openai/skills --skill transcribe -a codex`.\n")
     name, intro, rows = SECTIONS[0]
     w(f'<a id="s0"></a>\n## {EMO[0]} Start here: top 10\n\n{intro}\n')
@@ -875,7 +918,7 @@ def main():
         for r0 in range(0, len(cells), 4):
             w("<tr>")
             for i in cells[r0:r0+4]:
-                w(f'<td align="center" width="25%"><a href="#s{i}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2])} picks</sub></td>')
+                w(f'<td align="center" width="25%"><a href="#{sid(i)}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2])} picks</sub></td>')
             w("</tr>")
         w("</table>\n")
     for i in range(1, len(SECTIONS)):
@@ -884,7 +927,7 @@ def main():
             w('<a id="claude"></a>\n# 🟠 Claude Code skills\n\nSkills made for Claude Code. Many also run in other agents.\n')
         if i == CHATGPT_FROM:
             w('<a id="chatgpt"></a>\n# 🟢 ChatGPT and Codex skills\n\nSkills for ChatGPT\'s Codex agent (GPT-6.3 Astra), including OpenAI\'s own skill and plugin repos. Install with `-a codex`.\n')
-        w(f'<a id="s{i}"></a>\n## {EMO[i]} {name}\n\n{intro}\n')
+        w(f'<a id="{sid(i)}"></a>\n## {EMO[i]} {name}\n\n{intro}\n')
         w("| Skill | What it does | Repo |\n|---|---|---|")
         for r in rows[:SHOW]:
             w(row(*r))

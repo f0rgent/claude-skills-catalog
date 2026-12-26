@@ -16,16 +16,24 @@ total = sum(count(v) for v in INDEX.values())
 nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split())
 
 def install(sk, repo, path):
-    if repo in B.get("TOOLS", ()):
+    if repo in B.get("TOOLS", ()) or "(app)" in sk:
         return f"git clone https://github.com/{repo}"
     if not repo:
-        return "npx skills@latest add f0rgent/claude-skills-catalog/" + path.rstrip("/").split("/")[-1]
+        return "npx skills@latest add f0rgent/claude-skills-catalog --skill " + path.rstrip("/").split("/")[-1]
     if not path or "(" in sk:
         return f"npx skills@latest add {repo}"
     name = sk.split(" / ")[0].strip()
     if " " in name:
         return f"npx skills@latest add {repo}"
-    return f"npx skills@latest add {repo}/{name}"
+    # "owner/repo/name" fails with "No skills found", the CLI needs --skill
+    if name not in [x.strip() for x in INDEX.get(repo, "").replace(";", ",").split(",")]:
+        return f"npx skills@latest add {repo}"
+    # these skills are published under a different name than their folder
+    if repo == "vercel-labs/agent-skills" and name in ("composition-patterns", "react-best-practices", "react-native-skills", "react-view-transitions"):
+        name = "vercel-" + name
+    if name == "unity-mcp-skill":
+        name = "unity-mcp-orchestrator"
+    return f"npx skills@latest add {repo} --skill {name}"
 
 skills = []
 for i, (name, intro, rows) in enumerate(SECTIONS):

@@ -1,15 +1,15 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-4854-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-169-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-17-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/skills-5043-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-180-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-18-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a></p>
+<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a></p>
 <p align="center"><b>🟢 ChatGPT and Codex:</b> <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
@@ -18,7 +18,7 @@
 
 ```bash
 # one skill
-npx skills@latest add coreyhaines31/marketingskills/copywriting
+npx skills@latest add coreyhaines31/marketingskills --skill copywriting
 
 # everything in this catalog (pulls each repo from its author)
 git clone --recursive https://github.com/f0rgent/claude-skills-catalog
@@ -71,6 +71,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
 <td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
+<td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>21 picks</sub></td>
 </tr>
 </table>
 
@@ -742,6 +743,44 @@ For people building agents.
 
 <p align="right"><a href="#s0">↑ top</a></p>
 
+<a id="devops"></a>
+## 🖥️ DevOps and monitoring
+
+Watch your servers and ship safely. The skills teach the agent, the entries marked (app) are the free self-hosted tools it works with. Let the agent read and diagnose on its own, but approve every restart, rollback or Ansible run yourself.
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**promql**](https://github.com/grafana/skills/tree/main/skills/grafana-core/promql) | Official Grafana: writes and checks Prometheus queries, SLO and burn-rate math (53 skills in the repo) | [grafana/skills](https://github.com/grafana/skills) |
+| [**troubleshoot-postgresql**](https://github.com/netdata/skills/tree/master/skills/troubleshoot-postgresql) | Official Netdata: finds why Postgres is slow or stuck from live metrics (57 skills, most cover one service each) | [netdata/skills](https://github.com/netdata/skills) |
+| [**n8n-debugging-official**](https://github.com/n8n-io/skills/tree/main/skills/n8n-debugging-official) | Official n8n: finds out why a workflow broke (15 skills) | [n8n-io/skills](https://github.com/n8n-io/skills) |
+
+<details><summary><b>Show all 21 devops skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**alerting-irm**](https://github.com/grafana/skills/tree/main/skills/grafana-core/alerting-irm) | Official Grafana: alert rules, Slack and PagerDuty contact points, on-call schedules | [grafana/skills](https://github.com/grafana/skills) |
+| [**dashboarding**](https://github.com/grafana/skills/tree/main/skills/grafana-core/dashboarding) | Official Grafana: builds dashboards as JSON through the API | [grafana/skills](https://github.com/grafana/skills) |
+| [**prometheus-cardinality-troubleshooter**](https://github.com/grafana/skills/tree/main/skills/grafana-cloud/prometheus-cardinality-troubleshooter) | Official Grafana: why Prometheus is slow, out of memory or expensive | [grafana/skills](https://github.com/grafana/skills) |
+| [**netdata-mcp-integration**](https://github.com/netdata/skills/tree/master/skills/netdata-mcp-integration) | Official Netdata: connects Claude Code to live server metrics over MCP | [netdata/skills](https://github.com/netdata/skills) |
+| [**troubleshoot-nginx**](https://github.com/netdata/skills/tree/master/skills/troubleshoot-nginx) | Official Netdata: nginx connection, file descriptor and backend failures | [netdata/skills](https://github.com/netdata/skills) |
+| [**n8n-error-handling-official**](https://github.com/n8n-io/skills/tree/main/skills/n8n-error-handling-official) | Official n8n: error branches, so scheduled workflows do not fail silently | [n8n-io/skills](https://github.com/n8n-io/skills) |
+| [**sentry-sdk-setup**](https://github.com/getsentry/sentry-for-ai) | Official Sentry: add error tracking to any stack, fix issues via MCP (34 skills) | [getsentry/sentry-for-ai](https://github.com/getsentry/sentry-for-ai) |
+| [**ansible-playbook**](https://github.com/realsigridjin/hello-ansible-skills/tree/main/skills/ansible-playbook) | Playbooks, roles and inventory for Ansible (community) | [realsigridjin/hello-ansible-skills](https://github.com/realsigridjin/hello-ansible-skills) |
+| [**ansible-debug**](https://github.com/realsigridjin/hello-ansible-skills/tree/main/skills/ansible-debug) | Fixes UNREACHABLE, permission denied and MODULE FAILURE errors (community) | [realsigridjin/hello-ansible-skills](https://github.com/realsigridjin/hello-ansible-skills) |
+| [**ansible-convert**](https://github.com/realsigridjin/hello-ansible-skills/tree/main/skills/ansible-convert) | Turns shell scripts into Ansible playbooks (community) | [realsigridjin/hello-ansible-skills](https://github.com/realsigridjin/hello-ansible-skills) |
+| [**argocd**](https://github.com/nitinjain999/platform-skills/tree/main/plugins/directory/platform-gitops/skills/argocd) | Argo CD apps: sync, lock down, debug, roll back (community, author marks it as preview) | [nitinjain999/platform-skills](https://github.com/nitinjain999/platform-skills) |
+| [**Prometheus (app)**](https://github.com/prometheus/prometheus) | Collects metrics from servers, APIs and containers and fires alerts | [prometheus/prometheus](https://github.com/prometheus/prometheus) |
+| [**Grafana (app)**](https://github.com/grafana/grafana) | Dashboards for metrics, logs and traces | [grafana/grafana](https://github.com/grafana/grafana) |
+| [**Netdata (app)**](https://github.com/netdata/netdata) | Per-second CPU, memory, disk and container metrics from every node | [netdata/netdata](https://github.com/netdata/netdata) |
+| [**Sentry (app)**](https://github.com/getsentry/sentry) | Catches crashes, stack traces and slow endpoints. Source-available license | [getsentry/sentry](https://github.com/getsentry/sentry) |
+| [**Argo CD (app)**](https://github.com/argoproj/argo-cd) | Keeps Kubernetes deploys in sync with Git, so you can roll back to a known version | [argoproj/argo-cd](https://github.com/argoproj/argo-cd) |
+| [**Ansible (app)**](https://github.com/ansible/ansible) | Server patching, restarts and setup from playbooks over SSH | [ansible/ansible](https://github.com/ansible/ansible) |
+| [**n8n (app)**](https://github.com/n8n-io/n8n) | Connects alerts, checks and Slack messages into one workflow. Fair-code license | [n8n-io/n8n](https://github.com/n8n-io/n8n) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
 <a id="chatgpt"></a>
 # 🟢 ChatGPT and Codex skills
 
@@ -843,7 +882,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 
 ## 📚 Full index
 
-<details><summary><b>All 4854 skills, grouped by repo</b></summary>
+<details><summary><b>All 5043 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -967,7 +1006,12 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) (87) |  | MIT | ablation-planner, alphaxiv, analyze-results, arxiv, auto-paper-improvement-loop, auto-review-loop, auto-review-loop-llm, auto-review-loop-minimax, citation-audit, citation-crosscheck, claims-drafting, comm-lit-review, deepxiv, dse-loop, embodiment-description, exa-search, experiment-audit, experiment-bridge, experiment-plan, experiment-queue, feishu-notify, figure-description, figure-spec, firecrawl-search, formula-derivation, gemini-search, grant-proposal, idea-creator, idea-discovery, idea-discovery-robot, integrity-forensics, interview-cheatsheet, invention-structuring, jurisdiction-format, keenable-search, kill-argument, lean-formalize, mermaid-diagram, meta-apply, meta-optimize, monitor-experiment, novelty-check, openalex, overleaf-sync, paper-claim-audit, paper-compile, paper-figure, paper-illustration, paper-illustration-image2, paper-plan, paper-poster, paper-poster-html, paper-slides, paper-talk, paper-write, paper-writing, patent-novelty-check, patent-pipeline, patent-review, pixel-art, prior-art-search, proof-checker, proof-orchestrator, proof-writer, qzcli, rebuttal, render-html, research-implement-feature, research-lit, research-pipeline, research-refine, research-refine-pipeline, research-review, research-wiki, resubmit-pipeline, result-to-claim, run-experiment, semantic-scholar, serverless-modal, slides-polish, specification-writing, system-profile, training-check, vast-gpu, web-debug-search, wiki-enrich, writing-systems-papers |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (5) |  | AGPL-3.0 | firecrawl-build, firecrawl-build-interact, firecrawl-build-onboarding, firecrawl-build-scrape, firecrawl-build-search |
 | [vendurehq/vendure](https://github.com/vendurehq/vendure) (4) |  | GPL-3.0 | radix-to-base-ui-migration, vendure-cli, vendure-dashboard-migration, vendure-troubleshooting |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) (4) |  | Sustainable Use | cold-email, humanizer, n8n-cli, research |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) (4) | 216k | Sustainable Use | cold-email, humanizer, n8n-cli, research |
+| [n8n-io/skills](https://github.com/n8n-io/skills) (15) | 692 | Apache-2.0 | n8n-agents-official, n8n-ai-nodes-official, n8n-binary-and-data-official, n8n-code-nodes-official, n8n-credentials-and-security-official, n8n-data-tables-official, n8n-debugging-official, n8n-error-handling-official, n8n-expressions-official, n8n-extending-mcp-official, n8n-loops-official, n8n-node-configuration-official, n8n-subworkflows-official, n8n-workflow-lifecycle-official, using-n8n-skills-official |
+| [grafana/skills](https://github.com/grafana/skills) (53) | 343 | Apache-2.0 | adaptive-metrics, admin, admission-control, alerting-irm, alloy, app-observability, app-sdk-concepts, assistant-mcp, audit-and-reduce-dependencies, beyla, check-npm, cloud-integrations, cost-management, cue-kind-definition, dashboarding, database-observability, datasources-provisioning, dpm-finder, fleet-management, frontend-session-rca, grafana-oss, grafana-scenes, infrastructure, k6, k6-browser-test, k6-cloud-investigate-test, k6-docs, k6-manage, k6-perf-test-website, k6-test-maintenance, k6-trend-analysis, loki, loki-label-analyzer, mimir, ml-ai, oncall-irm, opentelemetry, performance-rca, plugin-bundle-size, private-connectivity, profilecli-insights, prometheus, prometheus-cardinality-troubleshooter, prometheus-label-strategy, promql, pyroscope, react-19-plugin-migration, reconciler-logic, send-data, skill-authoring, synthetic-monitoring-checks, tempo, testing |
+| [netdata/skills](https://github.com/netdata/skills) (57) | 4 | Apache-2.0 | netdata-alert-migration, netdata-collector-config, netdata-config-from-requirements, netdata-custom-collector, netdata-instrumentation, netdata-mcp-integration, netdata-migration, netdata-otel-setup, troubleshoot-activemq, troubleshoot-apache-httpd, troubleshoot-apache-pulsar, troubleshoot-bind-dns, troubleshoot-cassandra, troubleshoot-ceph, troubleshoot-clickhouse, troubleshoot-cockroachdb, troubleshoot-consul, troubleshoot-coredns, troubleshoot-docker, troubleshoot-docker-engine, troubleshoot-elasticsearch, troubleshoot-envoy, troubleshoot-fluentd, troubleshoot-haproxy, troubleshoot-kafka, troubleshoot-kubernetes-api-server, troubleshoot-kubernetes-cluster-state, troubleshoot-kubernetes-kube-proxy, troubleshoot-kubernetes-kubelet, troubleshoot-logstash, troubleshoot-lvm, troubleshoot-memcached, troubleshoot-microsoft-sql-server, troubleshoot-mongodb, troubleshoot-mysql, troubleshoot-nats, troubleshoot-nginx, troubleshoot-nvidia-dcgm, troubleshoot-nvidia-gpu, troubleshoot-nvme, troubleshoot-oracle-database, troubleshoot-pgbouncer, troubleshoot-php-fpm, troubleshoot-postfix, troubleshoot-postgresql, troubleshoot-proxysql, troubleshoot-rabbitmq, troubleshoot-redis, troubleshoot-smartctl-disk-monitoring, troubleshoot-tomcat, troubleshoot-traefik, troubleshoot-uwsgi, troubleshoot-varnish, troubleshoot-vmware-vcsa, troubleshoot-vmware-vsphere, troubleshoot-zfs, troubleshoot-zookeeper |
+| [realsigridjin/hello-ansible-skills](https://github.com/realsigridjin/hello-ansible-skills) (4) | 101 | MIT | ansible-convert, ansible-debug, ansible-interactive, ansible-playbook |
+| [nitinjain999/platform-skills](https://github.com/nitinjain999/platform-skills) (60) | 78 | Apache-2.0 | ai-governance, argocd, awesome-docs, aws, aws-profile, azure, backup-dr, cert-manager, chaos, checkov, cluster-upgrade, commit, compliance, composite-actions, datadog, debug, dev-setup, dockerfile, document, dora, dynatrace, finops, fluxcd, gateway-api, gcp, github-actions, gitlab-ci, gitops, helmchart, incident-response, karpenter, keda, kingfisher, kubernetes, kubescape, kubescape-operator, kyverno, linkerd, linux, mcp, observability, opa, openshift, platform-skills, pr-review, preflight, product, progressive-delivery, renovate, runtime-security, secrets, self-improve, setup-agents, start, supply-chain, terraform, token-optimizer, triage, trivy, zizmor |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) (3) |  | MIT | job-application-assistant, scrape, upskill |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (1) |  | MIT | career-ops |
 | [agent-data/job-search](https://github.com/agent-data/job-search) (7) |  | MIT | agent-data-reference, evaluate-job-fit, job-preference-interview, job-search, job-search-agent, job-search-run, job-search-runbook |
