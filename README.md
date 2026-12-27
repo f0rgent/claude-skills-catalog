@@ -1,15 +1,15 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-5043-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-180-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-18-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/skills-5134-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-198-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-19-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a></p>
+<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a> · <a href="#game-studio">Game studio</a></p>
 <p align="center"><b>🟢 ChatGPT and Codex:</b> <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
@@ -51,7 +51,7 @@ If you install nothing else, install these.
 <table>
 <tr>
 <td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>46 picks</sub></td>
-<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>40 picks</sub></td>
+<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>38 picks</sub></td>
 <td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>10 picks</sub></td>
 <td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
 </tr>
@@ -72,6 +72,9 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
 <td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>21 picks</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#game-studio"><h1>🎮</h1><b>Game studio</b></a><br><sub>22 picks</sub></td>
 </tr>
 </table>
 
@@ -159,16 +162,14 @@ Specialist skills per stack.
 
 | Skill | What it does | Repo |
 |---|---|---|
-| [**awesome-gamedev-agent-skills (77 skills)**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills) | Game dev for Godot, Unity, Unreal and more: game feel, AI, dialogue, cameras | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
-| [**unity-mcp-skill**](https://github.com/CoplayDev/unity-mcp/tree/beta/unity-mcp-skill) | Drives the Unity editor through Unity MCP (needs the MCP server) | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) |
 | [**sprite-gen**](https://github.com/aldegad/sprite-gen) | Game sprites and images via GPT or Grok, with cleanup, atlases and palette swaps | [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
+| [**vendure-cli / vendure-troubleshooting**](https://github.com/vendurehq/vendure/tree/master/skills/vendure-cli) | Vendure headless store: scaffold, migrate, build and debug it from the agent (4 skills) | [vendurehq/vendure](https://github.com/vendurehq/vendure) |
+| [**universal-modder (13 skills)**](https://github.com/rehan-remade/universal-modder/tree/main/skills) | Research, decompile and mod existing games | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) |
 
-<details><summary><b>Show all 40 dev stacks skills</b></summary>
+<details><summary><b>Show all 38 dev stacks skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
-| [**vendure-cli / vendure-troubleshooting**](https://github.com/vendurehq/vendure/tree/master/skills/vendure-cli) | Vendure headless store: scaffold, migrate, build and debug it from the agent (4 skills) | [vendurehq/vendure](https://github.com/vendurehq/vendure) |
-| [**universal-modder (13 skills)**](https://github.com/rehan-remade/universal-modder/tree/main/skills) | Research, decompile and mod existing games | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) |
 | [**react-best-practices**](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | Vercel's React and Next.js performance rules | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [**composition-patterns**](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) | React composition patterns that scale | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [**react-native-skills**](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills) | React Native and Expo best practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
@@ -781,6 +782,45 @@ Watch your servers and ship safely. The skills teach the agent, the entries mark
 
 <p align="right"><a href="#s0">↑ top</a></p>
 
+<a id="game-studio"></a>
+## 🎮 Game studio
+
+A whole game team for your agent: director, designer, engine devs, artists, animators, composer and playtester. The skills teach the agent, the entries marked (app) are free tools, models and libraries it works with. Collected from two posts by @HoodieFade_, every link checked.
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**Claude Code Game Studios (78 skills)**](https://github.com/Donchitos/Claude-Code-Game-Studios/tree/main/.claude/skills) | The director: 49 agents and 78 skills that turn an idea into a brief, a playable build, playtests and a release. Work inside a copy of the repo | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| [**awesome-gamedev-agent-skills (83 skills)**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills) | The game designer: Godot, Unity, Unreal, Roblox, Three.js and more, plus genres, game feel, AI and level design | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
+| [**unity-mcp-skill**](https://github.com/CoplayDev/unity-mcp/tree/beta/unity-mcp-skill) | Drives the Unity editor through Unity MCP (needs the MCP server) | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) |
+
+<details><summary><b>Show all 22 game studio skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**blender-to-unity**](https://github.com/CoplayDev/unity-mcp/tree/beta/.claude/skills/blender-to-unity) | Moves a finished Blender model into the open Unity scene (needs both MCP servers) | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) |
+| [**rigby2d**](https://github.com/jaisurya-dev-art/rigby2d/tree/develop/skills/rigby2d) | 2D animator: rigs layered PNGs or a PSD with bones, edits keyframes, exports to Unity, Godot, Phaser and more | [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) |
+| [**acestep**](https://github.com/ACE-Music/ACE-Step-1.5/tree/main/.claude/skills/acestep) | Composer: makes, edits and remixes game music with the open ACE-Step model | [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) |
+| [**acestep-songwriting**](https://github.com/ACE-Music/ACE-Step-1.5/tree/main/.claude/skills/acestep-songwriting) | Writes the lyrics, style prompt, BPM and key before ACE-Step makes the track | [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) |
+| [**MCP for Blender (app)**](https://github.com/ahujasid/mcp-for-blender) | 3D artist: Claude models and builds scenes in your open Blender | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) |
+| [**EngineWire, Unreal MCP (app)**](https://github.com/ChiR24/Unreal_mcp) | Unreal dev: levels, Blueprints, materials and builds inside the running Unreal Editor | [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) |
+| [**Genex (app)**](https://github.com/genex-games/genex-desktop) | Playtester: desktop app where agents set up the engine, build the game and play it themselves | [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) |
+| [**TRELLIS.2 (app)**](https://github.com/microsoft/TRELLIS.2) | Image to textured 3D model, by Microsoft. Needs an NVIDIA GPU with 24 GB | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
+| [**UniRig (app)**](https://github.com/VAST-AI-Research/UniRig) | Rigging: adds a skeleton and skin weights to a 3D model automatically | [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) |
+| [**HY-Motion 1.0 (app)**](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | Animator: text to 3D character motion. Needs a 24 GB GPU. The license does not cover the EU, UK and South Korea | [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) |
+| [**Material Maker (app)**](https://github.com/RodZill4/material-maker) | Textures: procedural materials and 3D painting, node by node | [RodZill4/material-maker](https://github.com/RodZill4/material-maker) |
+| [**jsfxr (app)**](https://github.com/chr15m/jsfxr) | Sound effects: retro jumps, coins, lasers and explosions, in the browser or from code | [chr15m/jsfxr](https://github.com/chr15m/jsfxr) |
+| [**Kokoro (app)**](https://github.com/hexgrad/kokoro) | Voice acting: a small open text-to-speech model you can run yourself | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) |
+| [**Three.js (app)**](https://github.com/mrdoob/three.js) | Graphics: the standard library for 3D games in the browser | [mrdoob/three.js](https://github.com/mrdoob/three.js) |
+| [**Rapier (app)**](https://github.com/dimforge/rapier) | Physics: fast 2D and 3D collisions, joints and rigid bodies | [dimforge/rapier](https://github.com/dimforge/rapier) |
+| [**three-geospatial (app)**](https://github.com/takram-design-engineering/three-geospatial) | Sky and clouds: realistic atmosphere and volumetric clouds for Three.js | [takram-design-engineering/three-geospatial](https://github.com/takram-design-engineering/three-geospatial) |
+| [**three.quarks (app)**](https://github.com/Alchemist0823/three.quarks) | Explosions and sparks: particle effects for Three.js, with a visual editor | [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) |
+| [**postprocessing (app)**](https://github.com/pmndrs/postprocessing) | Cinematic look: bloom, depth of field and color effects for Three.js | [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) |
+| [**howler.js (app)**](https://github.com/goldfire/howler.js) | Game audio in the browser: music, sound sprites and 3D sound | [goldfire/howler.js](https://github.com/goldfire/howler.js) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
 <a id="chatgpt"></a>
 # 🟢 ChatGPT and Codex skills
 
@@ -882,7 +922,7 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 
 ## 📚 Full index
 
-<details><summary><b>All 5043 skills, grouped by repo</b></summary>
+<details><summary><b>All 5134 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -973,13 +1013,13 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) (169) |  | Apache-2.0 | 8-bit-orbit-video-template, ad-creative, after-hours-editorial-template, agent-browser, ai-music-album, algorithmic-art, animate, apple-hig, article-magazine, artifacts-builder, brainstorming, brand-extract, brand-guidelines, brandkit, brutalist-skill, canvas-design, card-twitter, card-xiaohongshu, chat-motion-overlay, color-expert, competitive-ads-extractor, copywriting, creative-director, d3-visualization, data-report, deck-guizang-editorial, deck-open-slide-canvas, deck-swiss-international, design-brief, design-consultation, design-md, design-review, digits-fintech-swiss-template, doc, doc-kami-parchment, docx, domain-name-brainstormer, ecommerce-image-workflow, editorial-burgundy-principles-template, emil-design-eng, emilkowalski-motion, enhance-prompt, export-download-debugging, fal-3d, fal-generate, fal-image-edit, fal-kling-o3, fal-lip-sync, fal-realtime, fal-restore, fal-train, fal-tryon, fal-upscale, fal-video-edit, fal-vision, faq-page, field-notes-editorial-template, figma-code-connect-components, figma-create-design-system-rules, figma-create-new-file, figma-generate-design, figma-generate-library, figma-implement-design, figma-use, flutter-animating-apps, frame-data-chart-nyt, frame-flowchart-sticky, frame-glitch-title, frame-light-leak-cinema, frame-liquid-bg-hero, frame-logo-outro, frame-macos-notification, frontend-design, frontend-dev, frontend-skill, frontend-slides, full-page-screenshot, gif-sticker-maker, gpt-tasteskill, gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils, hand-drawn-diagrams, hatch-pet, html-ppt-retro-quarterly-review, huashu-art-motion, image-enhancer, image-to-code-skill, imagegen, imagegen-frontend-mobile, imagegen-frontend-web, imagen, impeccable-design-polish, library-curator, login-flow, marketing-psychology, minimalist-skill, minimax-docx, minimax-pdf, mockup-device-3d, motion-design, motion-lab, nanobanana-ppt, od-next-media-inputs, oil-motion, output-skill, paywall-upgrade-cro, pdf, pixelbin-media, plan-design-review, platform-design, poster-hero, ppt-keynote, pptx, pptx-generator, pptx-html-fidelity-audit, pr-feedback-quality-gate, redesign-skill, reference-design-contract, release-notes-one-pager, remotion, replicate, research-decision-room, resume-modern, review-animations, screenshot, screenshots-marketing, shadcn-ui, shader-dev, slack-gif-creator, slides, social-reddit-card, social-spotify-card, social-x-post-card, soft-skill, sora, speech, stitch-loop, stitch-skill, swiftui-design, swiss-creative-mode-template, swiss-user-research-video-template, taste-skill, taste-skill-v1, theme-factory, threejs, ui-animation, ui-skills, ui-ux-pro-max, venice-audio-music, venice-audio-speech, venice-image-edit, venice-image-generate, venice-video, vfx-text-cursor, video-downloader, video-hyperframes, web-artifacts-builder, web-clone, web-design-guidelines, weread-year-in-review-video-template, wpds, writing-guidelines, youtube-clipper |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (1) |  | MIT | hallmark |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) (1) |  | MIT | anatomy |
-| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (3) |  | MIT | blender-to-unity, mcp-source, unity-mcp-skill |
+| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (3) | 17k | MIT | blender-to-unity, mcp-source, unity-mcp-skill |
 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (94) |  | MIT | analog-found-footage-horror, animation, anime-style, apocalypse-worlds, archviz, asset-optimization, biome-worlds, blender-director, blender-modeler, body-horror-style, brutalist-mood, camera-cinematography, cartoon-style, character-archetypes, character-artist, chibi-style, cloth-sim, collision-proxy, comic-book-style, compositing, cosmic-eldritch-horror, cozy-wholesome-mood, creature-artist, dark-gritty-mood, dream-surreal-mood, dream-weirdcore-style, environment-artist, export-pipeline, fantasy-worlds, folk-horror-style, frutiger-aero-style, genre-action-combat, genre-card-party-idle, genre-metroidvania-roguelike, genre-narrative-vn, genre-open-world-sandbox, genre-puzzle-platformer, genre-racing-sports, genre-rpg, genre-shooter, genre-soulslike, genre-stealth, genre-strategy-sim, genre-survival, geometry-nodes, godot-export, hair-groom, hand-painted-style, hard-surface, hd-2d-style, historical-worlds, horror-style, indie-horror-aesthetics, isometric-style, lighting, liminal-space-style, lod-pipeline, lookdev, lowpoly-style, manga-style, mascot-puppet-horror, materials, minimalist-style, neon-retrofuturism, noir-style, painterly-style, physics-sim, pixel-art-style, procedural-modeling, prop-artist, psx-horror-style, qa-review, realistic-style, rendering, retopology, retro-16bit-style, retro-8bit-style, rigging, scene-assembly, sci-fi-punk-worlds, sculpting, set-dressing, stop-motion-craft-style, stylized-style, texture-workflow, unity-export, unreal-export, uv-workflow, vector-style, vegetation-artist, vehicle-artist, vfx-fx, visual-console-eras, voxel-style |
 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) (1) |  | Noncommercial (commercial use needs author's OK) | anything2explainer |
 | [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) (1) |  | MIT | oil-motion |
 | [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) (15) |  | MIT | cut-mistakes, cut-silences, edit-video, gsap, hyperframes, hyperframes-cli, hyperframes-registry, hyperframes-video-beats, make-a-video, motion-showreel, short-form-edit, short-form-video, style-library, video-storytelling, website-to-hyperframes |
 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) (13) |  | MIT | asset-pipeline, blitz3d-decomp, fal-assets, game-automation, game-recon, game-research-websearch, mashup-mods, mod-any-game, port-a-mod, publish-mod, reverse-engineering, share-field-notes, showcase-video |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (77) |  | Apache-2.0 | ai-behavior-trees-utility-ai, audio-design, bevy-ecs, camera-systems, card-game, create-game-assets, defold-core, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-feel, game-jam, game-ui-ux, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, input-systems, itch-publish, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, router, rpg, save-systems, shader-programming, steam-publish, survival-crafting, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, visual-novel |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (83) | 19k | Apache-2.0 | ai-behavior-trees-utility-ai, audio-design, bevy-ecs, camera-systems, card-game, create-game-assets, defold-core, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-docs, game-feel, game-jam, game-loop, game-ui-ux, game-visuals, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-gdscript-headless-testing, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, input-systems, itch-publish, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, router, rpg, save-systems, shader-programming, steam-publish, survival-crafting, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-build-size, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, visual-novel, web-game-playtest |
 | [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) (1) |  | Apache-2.0 | sprite-gen |
 | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) (13) |  | MIT | ig-audit, ig-caption, ig-carousel, ig-comment, ig-dm, ig-human, ig-plan, ig-profile, ig-reel, ig-reply, ig-repurpose, ig-story, ig-viral |
 | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) (13) |  | MIT | ad-library-teardown, audience-research, comment-mining, competitor-social-research, content-repurposing, creator-profile-teardown, influencer-prospecting, outlier-post-finder, product-demand-research, scrapecreators-api, social-listening-brief, transcript-intelligence, trend-discovery |
@@ -1012,6 +1052,9 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [netdata/skills](https://github.com/netdata/skills) (57) | 4 | Apache-2.0 | netdata-alert-migration, netdata-collector-config, netdata-config-from-requirements, netdata-custom-collector, netdata-instrumentation, netdata-mcp-integration, netdata-migration, netdata-otel-setup, troubleshoot-activemq, troubleshoot-apache-httpd, troubleshoot-apache-pulsar, troubleshoot-bind-dns, troubleshoot-cassandra, troubleshoot-ceph, troubleshoot-clickhouse, troubleshoot-cockroachdb, troubleshoot-consul, troubleshoot-coredns, troubleshoot-docker, troubleshoot-docker-engine, troubleshoot-elasticsearch, troubleshoot-envoy, troubleshoot-fluentd, troubleshoot-haproxy, troubleshoot-kafka, troubleshoot-kubernetes-api-server, troubleshoot-kubernetes-cluster-state, troubleshoot-kubernetes-kube-proxy, troubleshoot-kubernetes-kubelet, troubleshoot-logstash, troubleshoot-lvm, troubleshoot-memcached, troubleshoot-microsoft-sql-server, troubleshoot-mongodb, troubleshoot-mysql, troubleshoot-nats, troubleshoot-nginx, troubleshoot-nvidia-dcgm, troubleshoot-nvidia-gpu, troubleshoot-nvme, troubleshoot-oracle-database, troubleshoot-pgbouncer, troubleshoot-php-fpm, troubleshoot-postfix, troubleshoot-postgresql, troubleshoot-proxysql, troubleshoot-rabbitmq, troubleshoot-redis, troubleshoot-smartctl-disk-monitoring, troubleshoot-tomcat, troubleshoot-traefik, troubleshoot-uwsgi, troubleshoot-varnish, troubleshoot-vmware-vcsa, troubleshoot-vmware-vsphere, troubleshoot-zfs, troubleshoot-zookeeper |
 | [realsigridjin/hello-ansible-skills](https://github.com/realsigridjin/hello-ansible-skills) (4) | 101 | MIT | ansible-convert, ansible-debug, ansible-interactive, ansible-playbook |
 | [nitinjain999/platform-skills](https://github.com/nitinjain999/platform-skills) (60) | 78 | Apache-2.0 | ai-governance, argocd, awesome-docs, aws, aws-profile, azure, backup-dr, cert-manager, chaos, checkov, cluster-upgrade, commit, compliance, composite-actions, datadog, debug, dev-setup, dockerfile, document, dora, dynatrace, finops, fluxcd, gateway-api, gcp, github-actions, gitlab-ci, gitops, helmchart, incident-response, karpenter, keda, kingfisher, kubernetes, kubescape, kubescape-operator, kyverno, linkerd, linux, mcp, observability, opa, openshift, platform-skills, pr-review, preflight, product, progressive-delivery, renovate, runtime-security, secrets, self-improve, setup-agents, start, supply-chain, terraform, token-optimizer, triage, trivy, zizmor |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (78) | 45k | MIT | adopt, architecture-decision, architecture-review, art-bible, asset-audit, asset-spec, balance-check, brainstorm, bug-report, bug-triage, changelog, code-review, consistency-check, content-audit, create-architecture, create-control-manifest, create-epics, create-stories, cut, day-one-patch, design-review, design-system, dev-story, estimate, gate-check, help, hotfix, launch-checklist, localize, map-systems, milestone-review, next-step, onboard, patch-notes, perf-profile, playtest-report, project-settings, project-stage-detect, propagate-design-change, prototype, qa-plan, quick-design, regression-suite, release-checklist, retrospective, reverse-document, review-all-gdds, scope-check, security-audit, settings, setup-engine, skill-improve, skill-test, smoke-check, soak-test, sprint-plan, sprint-status, start, story-done, story-readiness, team-audio, team-combat, team-level, team-live-ops, team-narrative, team-polish, team-qa, team-release, team-ui, tech-debt, test-evidence-review, test-flakiness, test-helpers, test-setup, ux-design, ux-review, vertical-slice, write-changelog |
+| [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) (1) | 777 | MIT or Apache-2.0 | rigby2d |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) (6) | 17k | MIT | acestep, acestep-docs, acestep-lyrics-transcription, acestep-simplemv, acestep-songwriting, acestep-thumbnail |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) (3) |  | MIT | job-application-assistant, scrape, upskill |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (1) |  | MIT | career-ops |
 | [agent-data/job-search](https://github.com/agent-data/job-search) (7) |  | MIT | agent-data-reference, evaluate-job-fit, job-preference-interview, job-search, job-search-agent, job-search-run, job-search-runbook |
@@ -1032,6 +1075,6 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
-- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.
+- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_ on X.
 
 <p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>

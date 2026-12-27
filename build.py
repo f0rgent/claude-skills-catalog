@@ -93,13 +93,13 @@ REPOS = {
     "nexu-io/open-design": (0, "Apache-2.0", "main"),
     "Nutlope/hallmark": (0, "MIT", "main"),
     "wheresryan22/anatomy": (0, "MIT", "main"),
-    "CoplayDev/unity-mcp": (0, "MIT", "beta"),
+    "CoplayDev/unity-mcp": (17069, "MIT", "beta"),
     "arjun988/blender-skills": (0, "MIT", "main"),
     "Vincentwei1021/anything2explainer": (0, "Noncommercial (commercial use needs author's OK)", "main"),
     "oil-oil/oil-motion": (0, "MIT", "main"),
     "nateherkai/herk-edit-kit": (0, "MIT", "main"),
     "rehan-remade/universal-modder": (0, "MIT", "main"),
-    "gamedev-skills/awesome-gamedev-agent-skills": (0, "Apache-2.0", "main"),
+    "gamedev-skills/awesome-gamedev-agent-skills": (18634, "Apache-2.0", "main"),
     "aldegad/sprite-gen": (0, "Apache-2.0", "main"),
     "Jakeschincariol/instagram-agent-skill": (0, "MIT", "main"),
     "ScrapeCreators/social-media-research-skills": (0, "MIT", "main"),
@@ -138,6 +138,24 @@ REPOS = {
     "getsentry/sentry": (46053, "FSL-1.1-Apache-2.0", "master"),
     "argoproj/argo-cd": (24933, "Apache-2.0", "master"),
     "ansible/ansible": (72111, "GPL-3.0", "devel"),
+    "Donchitos/Claude-Code-Game-Studios": (44747, "MIT", "main"),
+    "jaisurya-dev-art/rigby2d": (777, "MIT or Apache-2.0", "develop"),
+    "ACE-Music/ACE-Step-1.5": (16791, "MIT", "main"),
+    "ChiR24/Unreal_mcp": (1170, "MIT", "dev"),
+    "genex-games/genex-desktop": (1014, "MIT", "dev"),
+    "ahujasid/mcp-for-blender": (41895, "GPL-3.0", "main"),
+    "microsoft/TRELLIS.2": (14074, "MIT", "main"),
+    "VAST-AI-Research/UniRig": (2934, "MIT", "main"),
+    "Tencent-Hunyuan/HY-Motion-1.0": (2890, "Tencent community license (not for EU, UK, South Korea)", "master"),
+    "RodZill4/material-maker": (6791, "MIT", "master"),
+    "chr15m/jsfxr": (575, "Unlicense", "master"),
+    "hexgrad/kokoro": (11104, "Apache-2.0", "main"),
+    "mrdoob/three.js": (123020, "MIT", "dev"),
+    "dimforge/rapier": (6588, "Apache-2.0", "master"),
+    "takram-design-engineering/three-geospatial": (1855, "MIT", "main"),
+    "Alchemist0823/three.quarks": (1595, "MIT", "master"),
+    "pmndrs/postprocessing": (3214, "Zlib", "main"),
+    "goldfire/howler.js": (25522, "MIT", "master"),
     "ai-job-search-dev/ai-job-search": (0, "MIT", "master"),
     "career-ops-hq/career-ops": (0, "MIT", "main"),
     "agent-data/job-search": (0, "MIT", "main"),
@@ -259,8 +277,6 @@ SECTIONS = [
  ("pstack (58 skills)", "cursor/plugins", "pstack", "Lauren Tan's skills for careful agent coding: arena, blast-radius, swarm, unslop"),
 ]),
 ("Developers: languages, frameworks, infra", "Specialist skills per stack.", [
- ("awesome-gamedev-agent-skills (77 skills)", "gamedev-skills/awesome-gamedev-agent-skills", "skills", "Game dev for Godot, Unity, Unreal and more: game feel, AI, dialogue, cameras"),
- ("unity-mcp-skill", "CoplayDev/unity-mcp", "unity-mcp-skill", "Drives the Unity editor through Unity MCP (needs the MCP server)"),
  ("sprite-gen", "aldegad/sprite-gen", "", "Game sprites and images via GPT or Grok, with cleanup, atlases and palette swaps"),
  ("vendure-cli / vendure-troubleshooting", "vendurehq/vendure", "skills/vendure-cli", "Vendure headless store: scaffold, migrate, build and debug it from the agent (4 skills)"),
  ("universal-modder (13 skills)", "rehan-remade/universal-modder", "skills", "Research, decompile and mod existing games"),
@@ -662,6 +678,30 @@ SECTIONS = [
  ("Ansible (app)", "ansible/ansible", "", "Server patching, restarts and setup from playbooks over SSH"),
  ("n8n (app)", "n8n-io/n8n", "", "Connects alerts, checks and Slack messages into one workflow. Fair-code license"),
 ]),
+("Game studio", "A whole game team for your agent: director, designer, engine devs, artists, animators, composer and playtester. The skills teach the agent, the entries marked (app) are free tools, models and libraries it works with. Collected from two posts by @HoodieFade_, every link checked.", [
+ ("Claude Code Game Studios (78 skills)", "Donchitos/Claude-Code-Game-Studios", ".claude/skills", "The director: 49 agents and 78 skills that turn an idea into a brief, a playable build, playtests and a release. Work inside a copy of the repo"),
+ ("awesome-gamedev-agent-skills (83 skills)", "gamedev-skills/awesome-gamedev-agent-skills", "skills", "The game designer: Godot, Unity, Unreal, Roblox, Three.js and more, plus genres, game feel, AI and level design"),
+ ("unity-mcp-skill", "CoplayDev/unity-mcp", "unity-mcp-skill", "Drives the Unity editor through Unity MCP (needs the MCP server)"),
+ ("blender-to-unity", "CoplayDev/unity-mcp", ".claude/skills/blender-to-unity", "Moves a finished Blender model into the open Unity scene (needs both MCP servers)"),
+ ("rigby2d", "jaisurya-dev-art/rigby2d", "skills/rigby2d", "2D animator: rigs layered PNGs or a PSD with bones, edits keyframes, exports to Unity, Godot, Phaser and more"),
+ ("acestep", "ACE-Music/ACE-Step-1.5", ".claude/skills/acestep", "Composer: makes, edits and remixes game music with the open ACE-Step model"),
+ ("acestep-songwriting", "ACE-Music/ACE-Step-1.5", ".claude/skills/acestep-songwriting", "Writes the lyrics, style prompt, BPM and key before ACE-Step makes the track"),
+ ("MCP for Blender (app)", "ahujasid/mcp-for-blender", "", "3D artist: Claude models and builds scenes in your open Blender"),
+ ("EngineWire, Unreal MCP (app)", "ChiR24/Unreal_mcp", "", "Unreal dev: levels, Blueprints, materials and builds inside the running Unreal Editor"),
+ ("Genex (app)", "genex-games/genex-desktop", "", "Playtester: desktop app where agents set up the engine, build the game and play it themselves"),
+ ("TRELLIS.2 (app)", "microsoft/TRELLIS.2", "", "Image to textured 3D model, by Microsoft. Needs an NVIDIA GPU with 24 GB"),
+ ("UniRig (app)", "VAST-AI-Research/UniRig", "", "Rigging: adds a skeleton and skin weights to a 3D model automatically"),
+ ("HY-Motion 1.0 (app)", "Tencent-Hunyuan/HY-Motion-1.0", "", "Animator: text to 3D character motion. Needs a 24 GB GPU. The license does not cover the EU, UK and South Korea"),
+ ("Material Maker (app)", "RodZill4/material-maker", "", "Textures: procedural materials and 3D painting, node by node"),
+ ("jsfxr (app)", "chr15m/jsfxr", "", "Sound effects: retro jumps, coins, lasers and explosions, in the browser or from code"),
+ ("Kokoro (app)", "hexgrad/kokoro", "", "Voice acting: a small open text-to-speech model you can run yourself"),
+ ("Three.js (app)", "mrdoob/three.js", "", "Graphics: the standard library for 3D games in the browser"),
+ ("Rapier (app)", "dimforge/rapier", "", "Physics: fast 2D and 3D collisions, joints and rigid bodies"),
+ ("three-geospatial (app)", "takram-design-engineering/three-geospatial", "", "Sky and clouds: realistic atmosphere and volumetric clouds for Three.js"),
+ ("three.quarks (app)", "Alchemist0823/three.quarks", "", "Explosions and sparks: particle effects for Three.js, with a visual editor"),
+ ("postprocessing (app)", "pmndrs/postprocessing", "", "Cinematic look: bloom, depth of field and color effects for Three.js"),
+ ("howler.js (app)", "goldfire/howler.js", "", "Game audio in the browser: music, sound sprites and 3D sound"),
+]),
 ("ChatGPT and Codex (GPT-6.3 Astra)", "Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.", [
  ("blender-skills (28 skills)", "EL4CTEO/blender-skills", "skills", "28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA"),
  ("blender-image-to-3d", "majidmanzarpour/blender-game-skills", "skills/blender-image-to-3d", "Concept art to a game-ready 3D asset in Blender"),
@@ -823,7 +863,7 @@ INDEX = {
  "oil-oil/oil-motion": "oil-motion",
  "nateherkai/herk-edit-kit": "cut-mistakes, cut-silences, edit-video, gsap, hyperframes, hyperframes-cli, hyperframes-registry, hyperframes-video-beats, make-a-video, motion-showreel, short-form-edit, short-form-video, style-library, video-storytelling, website-to-hyperframes",
  "rehan-remade/universal-modder": "asset-pipeline, blitz3d-decomp, fal-assets, game-automation, game-recon, game-research-websearch, mashup-mods, mod-any-game, port-a-mod, publish-mod, reverse-engineering, share-field-notes, showcase-video",
- "gamedev-skills/awesome-gamedev-agent-skills": "ai-behavior-trees-utility-ai, audio-design, bevy-ecs, camera-systems, card-game, create-game-assets, defold-core, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-feel, game-jam, game-ui-ux, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, input-systems, itch-publish, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, router, rpg, save-systems, shader-programming, steam-publish, survival-crafting, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, visual-novel",
+ "gamedev-skills/awesome-gamedev-agent-skills": "ai-behavior-trees-utility-ai, audio-design, bevy-ecs, camera-systems, card-game, create-game-assets, defold-core, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-docs, game-feel, game-jam, game-loop, game-ui-ux, game-visuals, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-gdscript-headless-testing, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, input-systems, itch-publish, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, router, rpg, save-systems, shader-programming, steam-publish, survival-crafting, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-build-size, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, visual-novel, web-game-playtest",
  "aldegad/sprite-gen": "sprite-gen",
  "Jakeschincariol/instagram-agent-skill": "ig-audit, ig-caption, ig-carousel, ig-comment, ig-dm, ig-human, ig-plan, ig-profile, ig-reel, ig-reply, ig-repurpose, ig-story, ig-viral",
  "ScrapeCreators/social-media-research-skills": "ad-library-teardown, audience-research, comment-mining, competitor-social-research, content-repurposing, creator-profile-teardown, influencer-prospecting, outlier-post-finder, product-demand-research, scrapecreators-api, social-listening-brief, transcript-intelligence, trend-discovery",
@@ -865,23 +905,40 @@ INDEX = {
  "anthropics/claude-cookbooks": "analyzing-financial-statements, applying-brand-guidelines, creating-financial-models",
  "google/elephant-goldfish-model": "egm-bootstrap, egm-brainstorm, egm-draft, egm-drift-report, egm-lite, egm-resolve, egm-review, egm-review-loop",
 }
+INDEX.update({
+ "Donchitos/Claude-Code-Game-Studios": "adopt, architecture-decision, architecture-review, art-bible, asset-audit, asset-spec, balance-check, brainstorm, bug-report, bug-triage, changelog, code-review, consistency-check, content-audit, create-architecture, create-control-manifest, create-epics, create-stories, cut, day-one-patch, design-review, design-system, dev-story, estimate, gate-check, help, hotfix, launch-checklist, localize, map-systems, milestone-review, next-step, onboard, patch-notes, perf-profile, playtest-report, project-settings, project-stage-detect, propagate-design-change, prototype, qa-plan, quick-design, regression-suite, release-checklist, retrospective, reverse-document, review-all-gdds, scope-check, security-audit, settings, setup-engine, skill-improve, skill-test, smoke-check, soak-test, sprint-plan, sprint-status, start, story-done, story-readiness, team-audio, team-combat, team-level, team-live-ops, team-narrative, team-polish, team-qa, team-release, team-ui, tech-debt, test-evidence-review, test-flakiness, test-helpers, test-setup, ux-design, ux-review, vertical-slice, write-changelog",
+ "ACE-Music/ACE-Step-1.5": "acestep, acestep-docs, acestep-lyrics-transcription, acestep-simplemv, acestep-songwriting, acestep-thumbnail",
+ "jaisurya-dev-art/rigby2d": "rigby2d",
+})
 INDEX["alirezarezvani/claude-skills"] = open(__file__.replace("build.py", "data/alirezarezvani.txt")).read().strip()
 
 def stars(r):
     s = REPOS.get(r, (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","💬","🎌"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","ChatGPT","Manga"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","🎮","💬","🎌"]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","Game studio","ChatGPT","Manga"]
 SHOW = 3
 # sections from this index on are the ChatGPT / Codex part of the catalog
-CHATGPT_FROM = 17
+CHATGPT_FROM = 18
 # repos that are apps/models, not skills: install = git clone
-TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga"}
+TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga", "Donchitos/Claude-Code-Game-Studios"}
+# tools with a shorter official install than git clone
+INSTALL = {
+    "ahujasid/mcp-for-blender": "claude mcp add blender uvx mcp-for-blender",
+    "chr15m/jsfxr": "npm install jsfxr",
+    "hexgrad/kokoro": "pip install kokoro",
+    "mrdoob/three.js": "npm install three",
+    "dimforge/rapier": "npm install @dimforge/rapier3d-compat",
+    "takram-design-engineering/three-geospatial": "npm install @takram/three-atmosphere @takram/three-clouds",
+    "Alchemist0823/three.quarks": "npm install three.quarks",
+    "pmndrs/postprocessing": "npm install three postprocessing",
+    "goldfire/howler.js": "npm install howler",
+}
 
-# README anchors: DevOps was added later, so ChatGPT and Manga keep their old s16 / s17 links
+# README anchors: DevOps and Game studio were added later, so ChatGPT and Manga keep their old s16 / s17 links
 def sid(i):
-    return {16: "devops", 17: "s16", 18: "s17"}.get(i, f"s{i}")
+    return {16: "devops", 17: "game-studio", 18: "s16", 19: "s17"}.get(i, f"s{i}")
 
 def row(sk, repo, path, desc):
     if not repo:
@@ -952,7 +1009,7 @@ def main():
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
-    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs on X.\n")
+    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_ on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>'.replace('{CLAUDE}', CLAUDE))
     open(__file__.replace("build.py", "README.md"), "w").write("\n".join(out))
     print("skills in index:", total)

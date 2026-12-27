@@ -16,6 +16,8 @@ total = sum(count(v) for v in INDEX.values())
 nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split())
 
 def install(sk, repo, path):
+    if repo in B["INSTALL"]:
+        return B["INSTALL"][repo]
     if repo in B.get("TOOLS", ()) or "(app)" in sk:
         return f"git clone https://github.com/{repo}"
     if not repo:

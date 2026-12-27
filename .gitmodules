@@ -573,3 +573,15 @@
 	path = vendor/nitinjain999_platform-skills
 	url = https://github.com/nitinjain999/platform-skills
 	shallow = true
+[submodule "vendor/Donchitos_Claude-Code-Game-Studios"]
+	path = vendor/Donchitos_Claude-Code-Game-Studios
+	url = https://github.com/Donchitos/Claude-Code-Game-Studios
+	shallow = true
+[submodule "vendor/jaisurya-dev-art_rigby2d"]
+	path = vendor/jaisurya-dev-art_rigby2d
+	url = https://github.com/jaisurya-dev-art/rigby2d
+	shallow = true
+[submodule "vendor/ACE-Music_ACE-Step-1.5"]
+	path = vendor/ACE-Music_ACE-Step-1.5
+	url = https://github.com/ACE-Music/ACE-Step-1.5
+	shallow = true
