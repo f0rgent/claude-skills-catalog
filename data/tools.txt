@@ -1,0 +1,485 @@
+# niche | repo | stars | license | what it does
+local-ai | ollama/ollama | 191909 | MIT | Download and run open models on your own machine with one command.
+local-ai | open-webui/open-webui | 162502 | see repo | Self-hosted chat interface that works with Ollama and any OpenAI-style API.
+local-ai | LibreChat-AI/LibreChat | 48754 | MIT | One self-hosted chat window for OpenAI, Claude, Gemini and local models.
+local-ai | nomic-ai/gpt4all | 77330 | MIT | Desktop app for chatting with local models, no cloud account needed.
+local-ai | mudler/LocalAI | 51235 | MIT | Self-hosted engine that runs text, voice, image and video models on your hardware.
+local-ai | Mintplex-Labs/anything-llm | 69789 | MIT | Local-first workspace for chatting with your documents and running agents.
+local-ai | khoj-ai/khoj | 38570 | AGPL-3.0 | Personal assistant that answers from the web and your own notes.
+local-ai | zylon-ai/private-gpt | 57704 | Apache-2.0 | API layer for building private apps on top of local models.
+local-ai | mozilla-ai/llamafile | 27016 | see repo | Packs a whole language model into one file you can just run.
+local-ai | chatchat-space/Langchain-Chatchat | 38709 | Apache-2.0 | Question answering over local documents, popular with Chinese open models.
+local-ai | RasaHQ/rasa | 21424 | Apache-2.0 | Framework for building text and voice chatbots with your own dialogue logic.
+local-ai | different-ai/openwork | 24926 | see repo | Open-source take on Claude Cowork for office-style work.
+local-ai | Twigpine/openclaude | 34905 | see repo | Terminal assistant that lets you plug in the model you prefer.
+local-ai | codewhale-hq/Codewhale | 41311 | MIT | One open agent for the terminal, the browser and the desktop.
+local-ai | FlashML-org/FreeToken | 18162 | Apache-2.0 | Runs large models on a desktop computer.
+local-ai | Michael-A-Kuykendall/shimmy | 6062 | Apache-2.0 | Small Rust server for GGUF models with an OpenAI-compatible API.
+local-ai | assistant-ui/assistant-ui | 13836 | MIT | React components for adding a chat interface to your product.
+local-ai | AtomicBot-ai/Atomic-Chat | 5045 | see repo | Private offline chat app with its own local inference engine.
+local-ai | leon-ai/leon | 17803 | MIT | Personal assistant you host yourself.
+local-ai | Osmantic/ODS | 8345 | Apache-2.0 | Sets up models, chat, agents and workflows on your own computer.
+local-ai | vllm-project/vllm | 99872 | Apache-2.0 | High-throughput engine for serving language models.
+local-ai | vllm-project/vllm-omni | 8714 | Apache-2.0 | vLLM for models that handle images, audio and video.
+local-ai | sgl-project/sglang | 40321 | Apache-2.0 | Fast serving for language and multimodal models.
+local-ai | LMCache/LMCache | 12718 | Apache-2.0 | Reuses earlier computation so repeated prompts answer faster.
+local-ai | ai-dynamo/dynamo | 8793 | see repo | Spreads model serving across a data center.
+local-ai | InternLM/lmdeploy | 8189 | Apache-2.0 | Compresses and serves language models.
+local-ai | ModelTC/LightLLM | 4397 | Apache-2.0 | Lightweight Python serving framework.
+local-ai | bentoml/OpenLLM | 12641 | Apache-2.0 | Serves open models behind an OpenAI-style API.
+local-ai | bentoml/BentoML | 8999 | Apache-2.0 | Packages a model as a production API.
+local-ai | kserve/kserve | 6359 | Apache-2.0 | Serves models on Kubernetes.
+local-ai | triton-inference-server/server | 11226 | BSD-3-Clause | NVIDIA's server for many model formats.
+local-ai | NVIDIA/TensorRT | 13562 | Apache-2.0 | Speeds up models on NVIDIA GPUs.
+local-ai | flashinfer-ai/flashinfer | 7197 | Apache-2.0 | Low-level GPU building blocks for model serving.
+local-ai | openvinotoolkit/openvino | 13962 | Apache-2.0 | Intel's toolkit for running models faster.
+local-ai | Tencent/ncnn | 24341 | see repo | Runs neural networks on phones.
+local-ai | OpenNMT/CTranslate2 | 4821 | MIT | Fast engine for Transformer models on CPU and GPU.
+local-ai | dusty-nv/jetson-inference | 9050 | MIT | Guide to running vision models on NVIDIA Jetson boards.
+local-ai | Tiiny-AI/PowerInfer | 9934 | MIT | Speeds up local models on consumer hardware.
+local-ai | jesdga95/basalt | 11088 | MIT | Local engine tuned for NVIDIA Blackwell cards.
+local-ai | incoai/splash | 5335 | Apache-2.0 | Local engine for Apple silicon.
+local-ai | raullenchai/Rapid-MLX | 4308 | Apache-2.0 | Local model server for Macs with OpenAI and Anthropic APIs.
+local-ai | drumih/turbo-fieldfare | 7514 | Apache-2.0 | Runs a 26B Gemma model on a MacBook with little memory.
+local-ai | mw00/project-maya | 4596 | MIT | Runs huge models by spreading them over GPU, RAM and disk.
+local-ai | lemonade-sdk/lemonade | 6549 | Apache-2.0 | Finds and runs local models on your GPU or NPU.
+local-ai | cactus-compute/jacobi | 6219 | Apache-2.0 | Machine learning framework for Rust.
+local-ai | huggingface/transformers.js | 16543 | Apache-2.0 | Runs models directly in the browser.
+local-ai | FedML-AI/FedML | 4073 | Apache-2.0 | Trains and serves models across many machines.
+local-ai | flyteorg/flyte | 7819 | Apache-2.0 | Runs data and AI pipelines on Kubernetes.
+local-ai | superduper-io/superduper | 5325 | Apache-2.0 | Connects AI models to your existing database.
+local-ai | NVIDIA/GenerativeAIExamples | 4262 | Apache-2.0 | NVIDIA's sample generative AI projects.
+dev-workflow | OpenHands/OpenHands | 96697 | MIT | Agent that writes code, runs commands and fixes issues in a repo.
+dev-workflow | google-gemini/gemini-cli | 110414 | Apache-2.0 | Google's Gemini agent in the terminal.
+dev-workflow | QwenLM/qwen-code | 31694 | Apache-2.0 | Alibaba's Qwen coding agent for terminal, editor and desktop.
+dev-workflow | Kilo-Org/kilocode | 28444 | MIT | Coding agent that covers building, testing and shipping.
+dev-workflow | can1357/oh-my-pi | 42239 | MIT | Coding agent with editor features wired straight in.
+dev-workflow | 1jehuang/jcode | 24275 | MIT | Fast coding agent harness in Rust, made for several agents at once.
+dev-workflow | plandex-ai/plandex | 15943 | MIT | Terminal agent aimed at large projects and multi-file tasks.
+dev-workflow | Pythagora-io/gpt-pilot | 33604 | see repo | Agent that builds an app step by step and asks you along the way.
+dev-workflow | twinnydotdev/twinny | 3734 | MIT | Code completion and chat for VS Code, with local model support.
+dev-workflow | intitni/CopilotForXcode | 8192 | MIT | Brings Copilot, Codeium and ChatGPT into Xcode.
+dev-workflow | vastsa/PI-Desktop | 8813 | LGPL-3.0 | Local-first desktop app for a coding agent with plugins.
+dev-workflow | ParadevAI/Paradev | 17773 | MIT | Runs many coding agents side by side, each on its own task.
+dev-workflow | OrchestratorInc/agent-orchestrator | 16318 | Apache-2.0 | Plans and supervises a group of agents from task to merged PR.
+dev-workflow | pingdotgg/t3code | 117578 | MIT | Control Claude Code or Codex from another computer or your phone.
+dev-workflow | herdrdev/herdr | 56891 | Apache-2.0 | A runtime for keeping your coding agents alive and organized.
+dev-workflow | YaoApp/yao | 8420 | see repo | Task board that keeps all your agents and workspaces in one place.
+dev-workflow | tryatlas/atlas | 9040 | Apache-2.0 | Tracks what each coding agent changed, like source control for agents.
+dev-workflow | farion1231/cc-switch | 165164 | MIT | Desktop switcher for Claude Code, Codex and other coding tools.
+dev-workflow | The-PR-Agent/pr-agent | 17353 | MIT | Reviews pull requests and leaves comments automatically.
+dev-workflow | zai-org/CodeGeeX2 | 7492 | Apache-2.0 | Open multilingual code model, second generation.
+dev-workflow | zai-org/CodeGeeX | 8790 | Apache-2.0 | The original CodeGeeX model for generating code in many languages.
+dev-workflow | algorithmicsuperintelligence/openevolve | 8157 | Apache-2.0 | Evolves code with a language model until it scores better on your test.
+dev-workflow | shanraisshan/claude-code-best-practice | 76995 | MIT | Collected practices for getting more out of Claude Code.
+dev-workflow | shareAI-lab/learn-claude-code | 82177 | MIT | Builds a tiny Claude Code-style agent from zero so you see how it works.
+dev-workflow | garrytan/gstack | 146463 | MIT | Review, QA and command-guard skills for shipping agent-written code.
+dev-workflow | coleam00/Archon | 24239 | MIT | Turns AI coding into a repeatable process you define yourself.
+dev-workflow | cobusgreyling/loop-engineering | 11976 | MIT | Patterns and starters for running agents in checked loops.
+dev-workflow | code-yeongyu/oh-my-openagent | 71677 | see repo | Orchestration layer that splits a prompt across several agents.
+dev-workflow | microsoft/FreeHand | 15283 | MIT | Microsoft research on agent harnesses with fewer preset workflows.
+dev-workflow | DietrichGebert/ponytail | 222175 | MIT | Pushes your agent to write less code and pick the simplest fix.
+dev-workflow | JuliusBrussee/caveman | 129520 | Apache-2.0 | Makes agents answer in fewer words to save tokens.
+dev-workflow | rtk-ai/rtk | 91773 | Apache-2.0 | Shrinks command output before the agent reads it, so it costs less.
+dev-workflow | headroomlabs-ai/headroom | 82783 | Apache-2.0 | Compresses logs, files and tool output before they reach the model.
+dev-workflow | microsoft/TokenEconomizer | 9791 | MIT | Microsoft project for controlling what coding agents spend.
+dev-workflow | upstash/context7 | 67146 | MIT | Feeds agents current library docs instead of outdated ones.
+dev-workflow | oraios/serena | 32629 | see repo | Gives an agent symbol-level search and editing across your code.
+dev-workflow | tirth8205/code-review-graph | 33330 | MIT | Maps your codebase so an agent reads only the files that matter.
+dev-workflow | zilliztech/claude-context | 12804 | MIT | Lets Claude Code search the whole codebase by meaning.
+dev-workflow | MinishLab/semble | 6602 | MIT | Code search for agents that returns short, relevant snippets.
+dev-workflow | thedotmack/claude-mem | 124605 | Apache-2.0 | Remembers what your agent did in earlier sessions.
+dev-workflow | CaviraOSS/LongMemory | 4662 | Apache-2.0 | Local memory store shared by Claude Desktop, Copilot, Codex and others.
+dev-workflow | tt-a1i/archify | 115610 | Apache-2.0 | Draws architecture and flow diagrams from an idea or a codebase.
+dev-workflow | The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge | 12841 | MIT | Reads a repository and writes a beginner tutorial for it.
+dev-workflow | virgiliojr94/book-to-skill | 41309 | MIT | Turns a book or document into a skill your agent can use.
+dev-stacks | InsForge/InsForge | 13412 | Apache-2.0 | Database, auth and other backend parts an agent can set up itself.
+dev-stacks | Avaiga/taipy | 19453 | Apache-2.0 | Turns Python data scripts into web apps.
+dev-stacks | hey-api/hey-api | 5665 | MIT | Generates typed API clients from an API description.
+dev-stacks | mailru/easyjson | 4914 | MIT | Fast JSON encoding for Go.
+dev-stacks | asmjit/asmjit | 4657 | Zlib | Generates machine code at run time in C++.
+research | Imbad0202/academic-research-skills | 62186 | see repo | Skills for research papers, from sources to final revision.
+research | aiming-lab/AutoResearchClaw | 15142 | MIT | Takes a research idea and drafts a full paper.
+research | HKUDS/DeepTutor | 69953 | Apache-2.0 | Tutor that adapts lessons to one learner over time.
+research | stanford-oval/storm | 32106 | MIT | Researches a topic and writes a cited article.
+ai-agents | langchain-ai/langchain | 151349 | MIT | The best-known toolkit for building apps and agents on language models.
+ai-agents | langchain-ai/langgraph | 47001 | MIT | Builds agents as graphs, so long tasks can pause and recover.
+ai-agents | crewAIInc/crewAI | 62398 | MIT | Gives each agent a role and lets the crew work on one task.
+ai-agents | Significant-Gravitas/AutoGPT | 188825 | see repo | One of the first autonomous agents, now a platform for building them.
+ai-agents | FoundationAgents/MetaGPT | 71890 | MIT | Simulates a software company made of agents.
+ai-agents | pydantic/pydantic-ai | 22009 | MIT | Typed Python framework for agents, from the Pydantic team.
+ai-agents | google/adk-python | 22886 | Apache-2.0 | Google's Python kit for building and testing agents.
+ai-agents | google/adk-go | 9150 | Apache-2.0 | The same Google agent kit for Go.
+ai-agents | strands-agents/harness-sdk | 9587 | Apache-2.0 | SDK for building an agent harness in Python or TypeScript.
+ai-agents | deepset-ai/haystack | 27348 | Apache-2.0 | Pipelines for search, question answering and agent apps.
+ai-agents | agentscope-ai/agentscope | 38165 | Apache-2.0 | Framework for agents whose steps you can see and inspect.
+ai-agents | camel-ai/camel | 18177 | Apache-2.0 | Research framework for many agents working together.
+ai-agents | camel-ai/owl | 20213 | none stated | Agent team for everyday computer tasks, built on CAMEL.
+ai-agents | The-Pocket/PocketFlow | 11494 | MIT | A tiny agent framework of about 100 lines, easy to read in full.
+ai-agents | conductor-oss/conductor | 32621 | Apache-2.0 | Runs long workflows that survive crashes and restarts.
+ai-agents | openinterpreter/openinterpreter | 69158 | Apache-2.0 | Agent that works on your desktop and in your terminal.
+ai-agents | aaif-goose/goose | 58382 | Apache-2.0 | Extensible local agent that installs, runs, edits and tests.
+ai-agents | NousResearch/hermes-agent | 277772 | see repo | Personal agent that learns from use and keeps its skills.
+ai-agents | fathah/hermes-desktop | 14729 | MIT | Desktop app for the Hermes agent.
+ai-agents | NousResearch/hermes-agent-self-evolution | 6175 | MIT | Experiments in improving Hermes prompts and skills automatically.
+ai-agents | HKUDS/nanobot | 51083 | MIT | Lightweight personal agent you can host yourself.
+ai-agents | agentscope-ai/QwenPaw | 38833 | Apache-2.0 | Personal assistant that connects to several chat apps.
+ai-agents | bytedance/deer-flow | 87604 | MIT | Runs long research, coding and writing tasks in sandboxes.
+ai-agents | Fosowl/agenticSeek | 27782 | GPL-3.0 | Fully local agent that browses, plans and writes code.
+ai-agents | eigent-ai/eigent | 16094 | Apache-2.0 | Desktop agent team, an open alternative to Claude Cowork.
+ai-agents | elie222/rakazo | 12846 | Apache-2.0 | Open alternative to Grok Bot with your own choice of model.
+ai-agents | simular-ai/Agent-S | 13377 | Apache-2.0 | Agent that operates a computer through its screen.
+ai-agents | OthersideAI/self-operating-computer | 10338 | MIT | Early framework for letting a model control mouse and keyboard.
+ai-agents | nanobrowser/nanobrowser | 14703 | Apache-2.0 | Browser agent that works inside your own logged-in browser.
+ai-agents | ruvnet/ruflo | 85662 | MIT | Coordinates swarms of agents on shared workflows.
+ai-agents | aden-hive/hive | 11258 | Apache-2.0 | Harness for running several agents in production.
+ai-agents | TransformerOptimus/SuperAGI | 17764 | MIT | Framework for building and managing autonomous agents.
+ai-agents | xlang-ai/OpenAgents | 4871 | Apache-2.0 | Research platform for language agents, from a COLM 2024 paper.
+ai-agents | spinabot/brigade | 11391 | MIT | Self-hosted personal assistant built for company use.
+ai-agents | GetBindu/Bindu | 9883 | see repo | Identity, messaging and payments between agents.
+ai-agents | Human-Agent-Society/reef | 7626 | Apache-2.0 | Infrastructure for agents that keep improving themselves.
+ai-agents | EvoMap/evolver | 8732 | GPL-3.0 | Lets agents record and reuse what worked.
+ai-agents | beclab/Olares | 5452 | AGPL-3.0 | Personal cloud system for keeping agents running at home.
+ai-agents | rocketride-org/rocketride-server | 19775 | MIT | Runtime with a C++ core for building and testing agent pipelines.
+ai-agents | NirDiamant/agents-towards-production | 22205 | see repo | Step-by-step tutorials for taking an agent to production.
+ai-agents | langgenius/dify | 163970 | Apache-2.0 | Visual builder for AI apps, agents and document search.
+ai-agents | langflow-ai/langflow | 157592 | MIT | Drag-and-drop builder for agents and AI workflows.
+ai-agents | simstudioai/sim | 30398 | Apache-2.0 | Turns company processes into background agents with many integrations.
+ai-agents | dataelement/bisheng | 12754 | Apache-2.0 | Platform for building and managing AI apps inside a company.
+ai-agents | ComposioHQ/composio | 31825 | MIT | Connects agents to thousands of outside apps and handles sign-in.
+ai-agents | Zipstack/unstract | 7529 | AGPL-3.0 | Pulls structured data out of messy documents through an API.
+ai-agents | f/prompts.chat | 181829 | see repo | Large community collection of prompts.
+ai-agents | linshenkx/prompt-optimizer | 44291 | see repo | Rewrites your prompt and lets you compare the results.
+ai-agents | darrenhinde/OpenAgentsControl | 5010 | MIT | Agents propose a plan first and wait for approval.
+ai-agents | EKKOLearnAI/ekko-studio | 12180 | MIT | Local workspace for multi-agent chat, coding and visual flows.
+ai-agents | deepseek-ai/deepseek-harness | 302652 | MIT | DeepSeek's agent harness, where every part is a plugin.
+ai-agents | getzep/graphiti | 34048 | Apache-2.0 | Knowledge graph that tracks how facts change over time.
+ai-agents | topoteretes/cognee | 34305 | Apache-2.0 | Memory layer that links what an agent has learned.
+ai-agents | volcengine/OpenViking | 44294 | AGPL-3.0 | One store for an agent's memory, documents and skills.
+ai-agents | memvid/memvid | 17579 | Apache-2.0 | Keeps an agent's memory in a single portable file.
+ai-agents | volcengine/MineContext | 5571 | Apache-2.0 | Watches your work context and offers help at the right time.
+ai-agents | zilliztech/GPTCache | 8246 | MIT | Caches model answers to similar questions so you pay less.
+training | HumanSignal/label-studio | 28953 | Apache-2.0 | Labels text, images, audio and video for training data.
+training | pytorch/pytorch | 106563 | see repo | The most used deep learning framework in research.
+training | tensorflow/tensorflow | 200449 | Apache-2.0 | Google's framework for training and deploying neural networks.
+training | keras-team/keras | 64502 | Apache-2.0 | Simple high-level interface for deep learning.
+training | scikit-learn/scikit-learn | 68811 | BSD-3-Clause | Classic machine learning in Python.
+training | unslothai/unsloth | 85802 | Apache-2.0 | Fine-tunes models faster and with less memory.
+training | hiyouga/LlamaFactory | 76751 | Apache-2.0 | Fine-tunes many models from one interface.
+training | axolotl-ai-cloud/axolotl | 12833 | Apache-2.0 | Fine-tunes models from a config file.
+training | huggingface/peft | 22087 | Apache-2.0 | Adapts big models by training only a small part.
+training | MakazhanAlpamys/Soup | 11449 | Apache-2.0 | Fine-tunes a model from one YAML file, even on a small GPU.
+training | oumi-ai/oumi | 9458 | Apache-2.0 | Tunes, tests and deploys open models.
+training | h2oai/h2o-llmstudio | 5200 | Apache-2.0 | Fine-tunes language models without writing code.
+training | Kiln-AI/Kiln | 5373 | see repo | Builds evals, training data and tuned models in one app.
+training | ConardLi/easy-dataset | 15207 | see repo | Creates training datasets from your documents.
+training | huggingface/datasets | 22298 | Apache-2.0 | Loads and prepares thousands of public datasets.
+training | microsoft/agent-lightning | 19384 | MIT | Trains agents with reinforcement learning.
+training | rllm-org/rllm | 5971 | Apache-2.0 | Reinforcement learning for language model agents.
+training | deepspeedai/DeepSpeed | 43533 | Apache-2.0 | Makes training of large models faster and cheaper.
+training | NVIDIA/Megatron-LM | 18928 | see repo | NVIDIA's framework for training very large models.
+training | hpcaitech/ColossalAI | 41426 | Apache-2.0 | Trains large models across many GPUs.
+training | linkedin/Liger-Kernel | 6751 | BSD-2-Clause | Drop-in GPU code that saves memory during training.
+training | ray-project/ray | 44665 | Apache-2.0 | Scales Python and AI jobs across many machines.
+training | skypilot-org/skypilot | 11024 | Apache-2.0 | Runs AI jobs on whichever cloud has the GPUs.
+training | ludwig-ai/ludwig | 11797 | Apache-2.0 | Builds models from a config instead of code.
+training | autogluon/autogluon | 10895 | Apache-2.0 | Trains strong models on your data in a few lines.
+training | ddbourgin/numpy-ml | 16311 | GPL-3.0 | Machine learning algorithms written in plain NumPy.
+training | tensorlayer/TensorLayer | 7384 | see repo | Deep and reinforcement learning library for researchers.
+training | NVIDIA/DALI | 5817 | Apache-2.0 | Loads and prepares training data on the GPU.
+training | huggingface/transformers | 170514 | Apache-2.0 | The main library for loading pretrained models.
+training | Lightning-AI/litgpt | 13808 | Apache-2.0 | Recipes for training and running 20+ language models.
+training | QwenLM/Qwen | 22254 | Apache-2.0 | The first Qwen chat models from Alibaba.
+training | BlinkDL/RWKV-LM | 14822 | Apache-2.0 | Language model with a recurrent design instead of a transformer.
+training | OpenMOSS/MOSS | 12413 | Apache-2.0 | Chat model from Fudan University that can use tools.
+training | sapientinc/HRM | 12676 | Apache-2.0 | Small model that reasons in two levels.
+training | PaddlePaddle/PaddleNLP | 13019 | Apache-2.0 | PaddlePaddle's library for language models.
+training | microsoft/unilm | 22260 | MIT | Microsoft's research on pretraining for text, images and speech.
+training | explosion/spaCy | 34182 | MIT | Fast text processing for real products.
+training | JohnSnowLabs/spark-nlp | 4166 | Apache-2.0 | Text processing at scale on Apache Spark.
+training | google/langextract | 40126 | Apache-2.0 | Extracts structured facts and shows where each came from.
+training | NandhaKishorM/laya | 36582 | Apache-2.0 | Makes quick typed decisions about a text.
+training | argosopentech/argos-translate | 6777 | MIT | Offline translation in Python.
+training | OpenNMT/OpenNMT-py | 7022 | MIT | Toolkit for training translation models.
+training | GoogleCloudPlatform/generative-ai | 18190 | Apache-2.0 | Google Cloud examples for Gemini.
+training | eugeneyan/open-llms | 12891 | Apache-2.0 | List of open models you may use commercially.
+training | RUCAIBox/LLMSurvey | 12232 | none stated | Companion page for a survey of language models.
+training | sebastianruder/NLP-progress | 22948 | MIT | Tracks the best results for language tasks.
+rag | infiniflow/ragflow | 96909 | Apache-2.0 | Document search and answering engine for messy real-world files.
+rag | run-llama/llama_index | 53415 | MIT | Connects your documents and data to language models.
+rag | HKUDS/LightRAG | 41377 | MIT | Simple, fast retrieval that also builds a graph of facts.
+rag | HKUDS/RAG-Anything | 25894 | MIT | Extends retrieval to images, tables and formulas.
+rag | microsoft/graphrag | 37579 | MIT | Microsoft's graph-based way to answer questions over many documents.
+rag | VectifyAI/PageIndex | 41445 | MIT | Finds answers through a document's structure, without vectors.
+rag | labring/FastGPT | 30259 | see repo | Knowledge-base assistant with a visual flow editor.
+rag | onyx-dot-app/onyx | 33968 | see repo | Company chat and search that connects to your work apps.
+rag | Tencent/WeKnora | 40288 | see repo | Tencent's platform for turning documents into a knowledge base.
+rag | MODSetter/SurfSense | 17602 | Apache-2.0 | Private NotebookLM alternative that runs on your computer.
+rag | arc53/DocsGPT | 18445 | MIT | Private assistant and search over company documents.
+rag | ItzCrazyKns/Vane | 38726 | MIT | Self-hosted answer engine that cites web sources.
+rag | zilliztech/deep-searcher | 8429 | Apache-2.0 | Deep research over your own private data.
+rag | The-Vibe-Company/quivr | 39734 | MIT | Turns constant content streams into search and monitoring.
+rag | pathwaycom/serviette | 58530 | MIT | No-code document search that stays in sync with your files.
+rag | ehl-markets/R2R | 8158 | MIT | Retrieval system with a ready REST API.
+rag | neuml/txtai | 13922 | Apache-2.0 | Semantic search and language workflows in one Python package.
+rag | llmware-ai/llmware | 14824 | Apache-2.0 | Retrieval pipelines built around small specialized models.
+rag | StarTrail-org/LEANN | 13881 | MIT | Searches personal files with a much smaller index on disk.
+rag | Marker-Inc-Korea/AutoRAG | 6352 | Apache-2.0 | Local search over files and email that adapts to you.
+rag | langchain4j/langchain4j | 13581 | Apache-2.0 | Java library for building apps on language models.
+rag | genkit-ai/genkit | 6763 | Apache-2.0 | Google-backed framework for AI apps in JavaScript, Go, Dart and Python.
+rag | Shubhamsaboo/awesome-llm-apps | 149980 | Apache-2.0 | More than a hundred sample agent and retrieval apps to copy from.
+rag | oracle-devrel/oracle-ai-developer-hub | 4529 | none stated | Oracle's sample apps and workshops for search and agents.
+rag | cocoindex-io/cocoindex | 12084 | Apache-2.0 | Keeps an index fresh by processing only what changed.
+rag | Ontos-AI/knowhere | 4427 | Apache-2.0 | Splits documents into clean chunks for agents.
+rag | FlagOpen/FlagEmbedding | 12459 | MIT | Embedding and reranking models behind the BGE family.
+rag | milvus-io/milvus | 46971 | Apache-2.0 | Vector database built for very large collections.
+rag | qdrant/qdrant | 36235 | Apache-2.0 | Vector database in Rust with rich filtering.
+rag | weaviate/weaviate | 17023 | see repo | Vector database that stores objects next to their vectors.
+rag | lancedb/lancedb | 12171 | Apache-2.0 | Embedded database for searching text, images and vectors.
+rag | alibaba/zvec | 16379 | Apache-2.0 | Small vector database that runs inside your app.
+rag | RyanCodrai/turbovec | 17615 | MIT | Compact vector index in Rust with Python bindings.
+rag | infiniflow/infinity | 4811 | Apache-2.0 | Database for hybrid search across vectors and full text.
+rag | meilisearch/meilisearch | 60374 | see repo | Fast search engine that is easy to add to a site.
+rag | typesense/typesense | 27309 | GPL-3.0 | Typo-tolerant search engine, an alternative to Algolia.
+rag | vespa-engine/vespa | 7236 | Apache-2.0 | Search platform for large, heavily used services.
+rag | oramasearch/orama | 10643 | see repo | Search engine that can run in the browser or at the edge.
+rag | vcaesar/riot | 6077 | Apache-2.0 | Distributed text and vector search in Go.
+rag | RediSearch/RediSearch | 6257 | see repo | Adds search and vector queries to Redis.
+rag | paradedb/paradedb | 9645 | AGPL-3.0 | Full-text and vector search inside Postgres.
+rag | postgresml/postgresml | 6833 | MIT | Runs machine learning models inside Postgres.
+rag | HelixDB/helix-db | 6416 | Apache-2.0 | Graph database with vector and text search built in.
+rag | ruvnet/RuVector | 4766 | MIT | Vector database that adds graph learning and agent memory.
+rag | activeloopai/deeplake | 9293 | Apache-2.0 | Stores multimodal data for agents and training.
+rag | lance-format/lance | 7498 | Apache-2.0 | File format for AI datasets with fast random access.
+rag | Eventual-Inc/Daft | 5919 | Apache-2.0 | Data engine for images, audio, video and tables.
+rag | databendlabs/databend | 9546 | Apache-2.0 | Analytics warehouse with search built in.
+rag | apache/pinot | 6190 | Apache-2.0 | Real-time analytics database with vector search.
+rag | crate/crate | 4459 | Apache-2.0 | Distributed SQL database for near real-time analysis.
+rag | KevinMusgrave/pytorch-metric-learning | 6340 | MIT | Trains embeddings that place similar items close together.
+docs | PaddlePaddle/PaddleOCR | 95186 | Apache-2.0 | Reads text and tables from scans and PDFs in many languages.
+docs | opendatalab/MinerU | 89200 | see repo | Converts PDFs and Office files to clean Markdown or JSON.
+docs | docling-project/docling | 72591 | MIT | Parses many document formats into data a model can use.
+docs | datalab-to/marker | 41376 | Apache-2.0 | Converts PDF to Markdown and JSON quickly.
+docs | datalab-to/surya | 21706 | Apache-2.0 | OCR with layout and table recognition in 90+ languages.
+docs | datalab-to/chandra | 12909 | Apache-2.0 | OCR model for handwriting, forms and complex tables.
+docs | tesseract-ocr/tesseract | 78162 | Apache-2.0 | The classic open-source OCR engine.
+docs | naptha/tesseract.js | 38923 | Apache-2.0 | Tesseract OCR running in the browser or Node.
+docs | JaidedAI/EasyOCR | 30259 | Apache-2.0 | Ready-made OCR for more than 80 languages.
+docs | RapidAI/RapidOCR | 8963 | Apache-2.0 | OCR toolkit that runs on several inference engines.
+docs | mindee/doctr | 6483 | Apache-2.0 | Python library for finding and reading text in documents.
+docs | zai-org/GLM-OCR | 7647 | Apache-2.0 | OCR model from the GLM team, focused on speed and accuracy.
+docs | bytedance/Dolphin | 9068 | see repo | Parses page images into structured text, from an ACL 2025 paper.
+docs | clovaai/donut | 6929 | MIT | Understands document images without a separate OCR step.
+docs | lukas-blecher/LaTeX-OCR | 16656 | MIT | Turns a picture of an equation into LaTeX code.
+docs | ocrmypdf/OCRmyPDF | 35640 | MPL-2.0 | Adds a searchable text layer to scanned PDFs.
+docs | paperless-ngx/paperless-ngx | 50089 | GPL-3.0 | Scans, tags and archives your paper documents.
+docs | clusterzx/paperless-ai | 6351 | MIT | Adds automatic titles and tags to Paperless-ngx.
+docs | Unstructured-IO/unstructured | 16055 | Apache-2.0 | Prepares mixed document types for language models.
+docs | xberg-io/xberg | 9754 | MIT | Extracts text, tables and metadata from many file formats.
+docs | getomni-ai/zerox | 12250 | MIT | Uses vision models to read and extract documents.
+docs | opendataloader-project/opendataloader-pdf | 30819 | Apache-2.0 | PDF parser that outputs data ready for AI.
+docs | run-llama/liteparse | 13816 | Apache-2.0 | Fast document parser from the LlamaIndex team.
+docs | firecrawl/pdf-inspector | 20524 | MIT | Rust library that tells scanned PDFs from text ones and extracts text.
+docs | pymupdf/PyMuPDF | 11411 | AGPL-3.0 | Python toolkit for reading, rendering and editing PDFs.
+docs | ARahim3/DigUp | 7223 | MIT | Searches your computer by what is inside your files.
+docs | op7418/guizang-ppt-skill | 31890 | AGPL-3.0 | Skill that makes magazine-style HTML slides.
+voice | ggml-org/whisper.cpp | 56582 | MIT | Whisper speech recognition in C++, runs on ordinary computers.
+voice | SYSTRAN/faster-whisper | 27953 | MIT | Faster Whisper transcription with lower memory use.
+voice | m-bain/whisperX | 27282 | BSD-2-Clause | Transcription with word timings and speaker labels.
+voice | MahmoudAshraf97/whisper-diarization | 5675 | BSD-2-Clause | Whisper transcription that marks who said what.
+voice | QuentinFuxa/WhisperLiveKit | 11506 | Apache-2.0 | Live local transcription with speaker labels and translation.
+voice | modelscope/FunASR | 21517 | MIT | Speech recognition toolkit for files and live audio.
+voice | QwenAudio/SenseVoice | 10031 | MIT | Recognizes speech, language and emotion for five languages.
+voice | alphacep/vosk-api | 15346 | Apache-2.0 | Offline speech recognition for phones, Raspberry Pi and servers.
+voice | Uberi/speech_recognition | 9015 | BSD-3-Clause | Python wrapper around many speech recognition engines.
+voice | kaldi-asr/kaldi | 15522 | see repo | Long-standing toolkit for speech recognition research.
+voice | wenet-e2e/wenet | 5266 | Apache-2.0 | Speech recognition toolkit designed for production.
+voice | speechbrain/speechbrain | 12012 | Apache-2.0 | PyTorch toolkit for a wide range of speech tasks.
+voice | espnet/espnet | 10039 | Apache-2.0 | Research toolkit for recognition, synthesis and translation of speech.
+voice | NVIDIA-NeMo/Speech | 18885 | Apache-2.0 | NVIDIA's toolkit for building speech models.
+voice | k2-fsa/sherpa-onnx | 17021 | Apache-2.0 | Speech recognition and synthesis that runs offline on many devices.
+voice | argmaxinc/argmax-oss-swift | 6509 | MIT | On-device speech recognition for Apple hardware.
+voice | anomalyco/hex | 12504 | MIT | Local voice dictation for Mac, Windows and Linux.
+voice | 2noise/ChatTTS | 40232 | AGPL-3.0 | Text-to-speech tuned for natural conversation.
+voice | nari-labs/dia | 19448 | Apache-2.0 | Generates two-person dialogue from a script in one pass.
+voice | index-tts/index-tts | 25735 | see repo | Clones a voice from a short sample, with control over delivery.
+voice | myshell-ai/MeloTTS | 7761 | MIT | Text-to-speech in several languages, light enough for a CPU.
+voice | remsky/Kokoro-FastAPI | 5844 | Apache-2.0 | Kokoro text-to-speech behind an OpenAI-style API.
+voice | netease-youdao/EmotiVoice | 8550 | Apache-2.0 | Text-to-speech where a prompt sets the emotion.
+voice | snakers4/silero-models | 6298 | see repo | Small ready-to-use text-to-speech models.
+voice | mozilla/TTS | 10184 | MPL-2.0 | Mozilla's text-to-speech research project.
+voice | rany2/edge-tts | 13029 | see repo | Uses Microsoft Edge voices from Python, no key needed.
+voice | open-mmlab/Amphion | 10368 | MIT | Toolkit for generating speech, music and other audio.
+voice | Neywa-Labs/mlx-audio | 8559 | MIT | Speech recognition and synthesis for Apple silicon.
+voice | denizsafak/abogen | 6370 | MIT | Turns ebooks and PDFs into audiobooks with captions.
+voice | jianchang512/pyvideotrans | 20271 | GPL-3.0 | Translates a video and adds dubbing and subtitles.
+voice | modelscope/FunClip | 6748 | MIT | Transcribes a video and cuts clips from the text.
+voice | umlx5h/LLPlayer | 4931 | GPL-3.0 | Video player for language learners with AI subtitles.
+voice | deezer/spleeter | 28592 | MIT | Splits a song into vocals and instruments.
+voice | spotify/pedalboard | 6617 | GPL-3.0 | Spotify's library for applying audio effects in Python.
+voice | AhmadHassan-BTed/AhSilence | 4882 | Apache-2.0 | Experimental noise cancelling for Android.
+images | AUTOMATIC1111/stable-diffusion-webui | 165536 | AGPL-3.0 | The web interface that made Stable Diffusion popular.
+images | invoke-ai/InvokeAI | 29523 | Apache-2.0 | Creative studio for image generation with a full canvas.
+images | mcmonkeyprojects/SwarmUI | 4935 | MIT | Web interface for image generation, from quick to advanced use.
+images | Stability-AI/StableSwarmUI | 4940 | MIT | Older version of SwarmUI, kept by Stability AI.
+images | beautifulrem/forge-neo-remi | 5852 | AGPL-3.0 | Image workbench based on Forge Neo with wider model support.
+images | LykosAI/StabilityMatrix | 9197 | AGPL-3.0 | Installs and updates Stable Diffusion apps for you.
+images | divamgupta/diffusionbee-stable-diffusion-ui | 13590 | AGPL-3.0 | One-click Stable Diffusion app for Mac.
+images | Stability-AI/StableStudio | 9024 | MIT | Stability AI's community web interface.
+images | huggingface/diffusers | 35214 | Apache-2.0 | Python library for running diffusion models.
+images | leejet/stable-diffusion.cpp | 8554 | MIT | Image and video generation in plain C++, works on modest GPUs.
+images | Acly/krita-ai-diffusion | 11146 | GPL-3.0 | Generate and inpaint directly inside Krita.
+images | carson-katri/dream-textures | 8344 | GPL-3.0 | Stable Diffusion inside Blender.
+images | camenduru/stable-diffusion-webui-colab | 15868 | Unlicense | Notebooks for running Stable Diffusion in Google Colab.
+images | TheLastBen/fast-stable-diffusion | 7909 | see repo | Colab notebooks for Stable Diffusion and DreamBooth.
+images | pkuliyi2015/multidiffusion-upscaler-for-automatic1111 | 4977 | see repo | Makes very large images on a small GPU by working in tiles.
+images | Fanghua-Yu/SUPIR | 5717 | see repo | Restores and upscales damaged or low-quality photos.
+images | imgly/background-removal-js | 7413 | AGPL-3.0 | Removes image backgrounds right in the browser.
+images | rgthree/rgthree-comfy | 3789 | MIT | Quality-of-life nodes for ComfyUI.
+images | ATH-MaaS/ComfyUI-Copilot | 5632 | MIT | Assistant that helps you build ComfyUI workflows.
+images | MrForExample/ComfyUI-3D-Pack | 3963 | MIT | Lets ComfyUI work with 3D models.
+images | anhao/ai-pose-gallery-zh | 13176 | MIT | Gallery of character poses and references with a ComfyUI plugin.
+images | 11cafe/jaaz | 6794 | see repo | Creative canvas that generates images and video.
+images | HisMax/RedInk | 5848 | see repo | Makes Xiaohongshu posts with images from one sentence.
+images | pollinations/pollinations | 5419 | MIT | Open platform for generating images, text and audio.
+images | nunchux-ai/nunchaku | 3978 | Apache-2.0 | Runs large image models in 4-bit to save memory.
+images | Hunyuan-PromptEnhancer/PromptEnhancer | 3824 | see repo | Rewrites a short prompt into a clearer one for image models.
+images | FoundationVision/VAR | 8784 | MIT | Image generation that predicts from coarse to fine, a NeurIPS 2024 best paper.
+images | lucidrains/DALLE2-pytorch | 11296 | MIT | PyTorch version of DALL-E 2.
+images | lucidrains/imagen-pytorch | 8433 | MIT | PyTorch version of Google's Imagen.
+images | lucidrains/DALLE-pytorch | 5628 | MIT | PyTorch version of the first DALL-E.
+images | cloneofsimo/lora | 7555 | Apache-2.0 | Early LoRA code for fine-tuning image models.
+images | PaddlePaddle/PaddleGAN | 8041 | Apache-2.0 | Collection of GAN models for faces, motion and restoration.
+images | RunanywhereAI/runanywhere-sdks | 10362 | see repo | Toolkit for running AI models on the device itself.
+video | kajisho5/ffmpeg-skill | 19216 | see repo | Edit video by telling an agent what to change, using FFmpeg.
+video | latent-spaces/brag | 25241 | MIT | Makes a short launch video for the project you just built.
+video | HKUDS/ViMax | 13809 | MIT | Agents act as director, writer and producer for one video.
+video | ATH-MaaS/Pixelle-Video | 31175 | Apache-2.0 | Produces short videos automatically from a topic.
+video | waooAI/waoowaoo | 15150 | see repo | Film production platform run by agents.
+video | scenario-labs/skills | 6211 | MIT | Skills for making images, video, audio and 3D through Scenario.
+video | Wan-Video/Wan2.2 | 21527 | Apache-2.0 | Open video generation model from the Wan team.
+video | Tencent-Hunyuan/HunyuanVideo | 13013 | see repo | Tencent's large video generation model.
+video | Tencent-Hunyuan/HunyuanVideo-1.5 | 4659 | see repo | A lighter HunyuanVideo that is easier to run.
+video | Lightricks/LTX-Video | 11908 | Apache-2.0 | Lightricks' open video generation model.
+video | zai-org/CogVideo | 13443 | Apache-2.0 | Text-to-video and image-to-video models.
+video | AILab-CVC/VideoCrafter | 5124 | see repo | Video generation model trained to do well on limited data.
+video | FlashML-org/FreeVideo | 6782 | Apache-2.0 | Makes AI video on a home computer with a modest GPU.
+video | hao-ai-lab/FastVideo | 4933 | Apache-2.0 | Speeds up video generation and tuning.
+video | thu-ml/TurboDiffusion | 3882 | Apache-2.0 | Cuts the number of steps video models need.
+video | Robbyant/lingbot-world | 4621 | Apache-2.0 | Generates explorable video worlds.
+3d | Tencent-Hunyuan/Hunyuan3D-2 | 16249 | see repo | Creates textured 3D models from images.
+3d | VAST-AI-Research/TripoSR | 7863 | MIT | Rebuilds a 3D object from a single photo.
+3d | ashawkey/stable-dreamfusion | 8892 | Apache-2.0 | Makes 3D objects from text or an image.
+3d | graphdeco-inria/gaussian-splatting | 24852 | see repo | The original code for 3D Gaussian Splatting.
+3d | nerfstudio-project/gsplat | 6151 | Apache-2.0 | Fast library for rendering Gaussian splats.
+3d | MrNeRF/LichtFeld-Studio | 4300 | GPL-3.0 | Desktop app for training and editing Gaussian splats.
+3d | playcanvas/supersplat | 10905 | MIT | Browser editor for Gaussian splats.
+3d | hustvl/4DGaussians | 4084 | Apache-2.0 | Gaussian splatting for moving scenes.
+3d | nerfstudio-project/nerfstudio | 12426 | Apache-2.0 | Friendly toolkit for building 3D scenes from photos.
+3d | NVlabs/instant-ngp | 17652 | see repo | NVIDIA's very fast way to train 3D scenes.
+3d | NVlabs/neuralangelo | 4629 | see repo | Rebuilds detailed surfaces from ordinary video.
+3d | colmap/colmap | 13576 | see repo | Works out camera positions and 3D shape from photos.
+3d | alicevision/Meshroom | 13257 | see repo | Photo-to-3D software with a node editor.
+3d | openMVG/openMVG | 6638 | MPL-2.0 | Library for recovering camera positions from photos.
+3d | cdcseacave/openMVS | 4380 | AGPL-3.0 | Turns posed photos into dense 3D meshes.
+3d | facebookresearch/map-anything | 4360 | Apache-2.0 | One model for several kinds of 3D reconstruction.
+3d | Robbyant/lingbot-map | 19751 | Apache-2.0 | Builds a 3D map from video as it streams in.
+3d | hku-mars/FAST-LIVO2 | 5017 | GPL-2.0 | Maps surroundings from LiDAR, motion and camera together.
+3d | cnr-isti-vclab/meshlab | 6049 | GPL-3.0 | Cleans, repairs and edits 3D meshes.
+3d | NVIDIAGameWorks/kaolin | 5208 | Apache-2.0 | NVIDIA's PyTorch library for 3D research.
+3d | DLR-RM/BlenderProc | 3898 | GPL-3.0 | Renders realistic training images with Blender.
+vision | opencv/opencv | 92306 | Apache-2.0 | The standard library for working with images and camera feeds.
+vision | ultralytics/ultralytics | 64644 | AGPL-3.0 | YOLO models for detecting, segmenting and tracking objects.
+vision | ultralytics/yolov5 | 58400 | AGPL-3.0 | The widely used YOLOv5 detector.
+vision | ultralytics/yolov3 | 10660 | AGPL-3.0 | YOLOv3 in PyTorch.
+vision | Megvii-BaseDetection/YOLOX | 10771 | Apache-2.0 | Anchor-free YOLO that exports to many formats.
+vision | meituan/YOLOv6 | 5892 | GPL-3.0 | YOLO variant built for industrial use.
+vision | roboflow/rf-detr | 10459 | Apache-2.0 | Real-time detector from Roboflow.
+vision | IDEA-Research/GroundingDINO | 10825 | Apache-2.0 | Finds objects you describe in words.
+vision | RangiLyu/nanodet | 6294 | Apache-2.0 | Very small detector that runs on phones.
+vision | open-mmlab/mmdetection | 33076 | Apache-2.0 | Large toolbox of object detection models.
+vision | open-mmlab/mmdetection3d | 6596 | Apache-2.0 | Toolbox for detecting objects in 3D.
+vision | PaddlePaddle/PaddleDetection | 14511 | Apache-2.0 | Detection toolkit for PaddlePaddle.
+vision | matterport/Mask_RCNN | 25576 | see repo | Classic model that outlines each object in a photo.
+vision | thtrieu/darkflow | 6140 | GPL-3.0 | Runs Darknet YOLO models in TensorFlow.
+vision | mikel-brostrom/boxmot | 8357 | see repo | Adds object tracking to any detector.
+vision | roboflow/supervision | 52366 | MIT | Helpers for drawing, counting and tracking detections.
+vision | google-ai-edge/mediapipe | 38446 | Apache-2.0 | Google's ready-made face, hand and pose tracking.
+vision | CMU-Perceptual-Computing-Lab/openpose | 34684 | see repo | Tracks body, hand and face points for several people.
+vision | open-mmlab/mmsegmentation | 9998 | Apache-2.0 | Toolbox of segmentation models.
+vision | PaddlePaddle/PaddleSeg | 9420 | Apache-2.0 | Segmentation toolkit for PaddlePaddle.
+vision | qubvel-org/segmentation_models.pytorch | 11851 | MIT | Segmentation models with pretrained parts for PyTorch.
+vision | qubvel/segmentation_models | 4922 | MIT | The same idea for Keras and TensorFlow.
+vision | xuebinqin/U-2-Net | 9920 | Apache-2.0 | Cuts the main subject out of a photo.
+vision | ZhengPeng7/BiRefNet | 4582 | MIT | High-resolution background removal.
+vision | royshil/obs-backgroundremoval | 4784 | GPL-3.0 | Removes your webcam background in OBS, no green screen.
+vision | huggingface/pytorch-image-models | 37369 | Apache-2.0 | Big collection of pretrained image models.
+vision | lucidrains/vit-pytorch | 25614 | MIT | Simple Vision Transformer code to learn from.
+vision | pytorch/vision | 18093 | BSD-3-Clause | PyTorch's official image datasets and models.
+vision | mlfoundations/open_clip | 14349 | see repo | Open version of CLIP, which links images and text.
+vision | jacobgil/pytorch-grad-cam | 13028 | MIT | Shows which parts of an image drove a model's answer.
+vision | cvat-ai/cvat | 17387 | MIT | Labels images, video and 3D data in the browser.
+vision | wkentaro/labelme | 16385 | GPL-3.0 | Desktop tool for drawing labels on images.
+vision | CVHub520/X-AnyLabeling | 11238 | GPL-3.0 | Desktop labelling tool with AI assistance.
+vision | voxel51/fiftyone | 11451 | Apache-2.0 | Explore image datasets and find mistakes in them.
+vision | OlafenwaMoses/ImageAI | 8884 | MIT | Adds object detection to Python with a few lines.
+vision | davisking/dlib | 14493 | BSL-1.0 | C++ machine learning toolkit, known for face recognition.
+vision | hybridgroup/gocv | 7526 | see repo | OpenCV for the Go language.
+vision | PaddlePaddle/PaddleX | 6325 | Apache-2.0 | Ready-made PaddlePaddle models in one package.
+vision | carla-simulator/carla | 14921 | MIT | Driving simulator for self-driving research.
+vision | microsoft/AirSim | 18726 | see repo | Microsoft's simulator for drones and cars.
+vision | hoya012/deep_learning_object_detection | 11373 | none stated | Reading list of object detection papers.
+devops | BerriAI/litellm | 66394 | see repo | One API for more than a hundred model providers.
+devops | Portkey-AI/gateway | 13581 | MIT | Gateway that routes requests and applies safety checks.
+devops | katanemo/plano | 7164 | Apache-2.0 | Proxy that routes, guards and logs agent traffic.
+devops | algorithmicsuperintelligence/optillm | 4377 | Apache-2.0 | Proxy that improves answers with extra reasoning steps.
+devops | langfuse/langfuse | 39212 | see repo | Tracks every model call, with evals and prompt versions.
+devops | comet-ml/opik | 23744 | Apache-2.0 | Traces and scores AI apps while you build them.
+devops | Arize-ai/phoenix | 12880 | see repo | Shows what your AI app did and how well it answered.
+devops | Helicone/helicone | 6337 | Apache-2.0 | Logs model calls after a one-line setup.
+devops | mlflow/mlflow | 30898 | Apache-2.0 | Tracks experiments, models and agents.
+devops | confident-ai/deepeval | 20550 | Apache-2.0 | Unit-test style checks for model output.
+devops | vibrantlabsai/ragas | 16729 | Apache-2.0 | Scores document-answering apps.
+devops | truera/trulens | 3738 | MIT | Measures and tracks the quality of AI apps.
+devops | future-agi/future-agi | 7966 | Apache-2.0 | Evaluates and monitors agents end to end.
+devops | raga-ai-hub/RagaAI-Catalyst | 16200 | Apache-2.0 | Traces and evaluates agents from Python.
+devops | ifixai-ai/iFixAi | 47306 | Apache-2.0 | Audits how an AI agent behaves.
+devops | EvolvingLMMs-Lab/lmms-eval | 4545 | see repo | Benchmarks models on text, image, video and audio.
+game-studio | Unity-Technologies/ml-agents | 19990 | see repo | Trains game characters inside Unity.
+learn-ai | rasbt/LLMs-from-scratch | 110763 | see repo | Build a ChatGPT-like model step by step, from the book.
+learn-ai | mlabonne/llm-course | 86053 | Apache-2.0 | Roadmap and notebooks for learning language models.
+learn-ai | microsoft/generative-ai-for-beginners | 126253 | MIT | Microsoft's beginner course on generative AI.
+learn-ai | microsoft/ai-agents-for-beginners | 84412 | MIT | Microsoft's beginner course on AI agents.
+learn-ai | microsoft/AI-For-Beginners | 72335 | MIT | Microsoft's 12-week introduction to AI.
+learn-ai | microsoft/ML-For-Beginners | 93119 | MIT | Microsoft's 12-week course on classic machine learning.
+learn-ai | rohitg00/ai-engineering-from-scratch | 84678 | MIT | Learn AI engineering by building each part yourself.
+learn-ai | FareedKhan-dev/train-llm-from-scratch | 13952 | MIT | Short path to training your own language model.
+learn-ai | dair-ai/Prompt-Engineering-Guide | 81095 | MIT | Guides and papers on prompting and agents.
+learn-ai | openai/openai-cookbook | 78840 | MIT | OpenAI's official examples.
+learn-ai | HandsOnLLM/Hands-On-Large-Language-Models | 30813 | Apache-2.0 | Code for the O'Reilly book on language models.
+learn-ai | PacktPublishing/LLM-Engineers-Handbook | 5495 | MIT | Code for a handbook on taking language models to production.
+learn-ai | NirDiamant/RAG_Techniques | 30934 | see repo | Notebooks on better document retrieval.
+learn-ai | NirDiamant/GenAI_Agents | 25441 | see repo | Tutorials for building many kinds of agents.
+learn-ai | patchy631/ai-engineering-hub | 42554 | MIT | Hands-on projects with language models and agents.
+learn-ai | humanlayer/12-factor-agents | 27841 | see repo | Twelve principles for reliable apps on language models.
+learn-ai | aishwaryanr/awesome-generative-ai-guide | 30808 | MIT | Research updates, notebooks and interview preparation.
+learn-ai | hemansnation/AI-Engineer-Headquarters | 3783 | none stated | Study materials for becoming an AI engineer.
+learn-ai | d2l-ai/d2l-en | 30225 | see repo | Interactive deep learning textbook with code.
+learn-ai | labmlai/annotated_deep_learning_paper_implementations | 67868 | MIT | Famous papers explained line by line in code.
+learn-ai | NVIDIA/DeepLearningExamples | 14903 | none stated | NVIDIA's ready-to-train example models.
+learn-ai | GokuMohandas/Made-With-ML | 50519 | MIT | Course on building and shipping machine learning.
+learn-ai | DataTalksClub/mlops-zoomcamp | 15703 | none stated | Free course on running models in production.
+learn-ai | stas00/ml-engineering | 19916 | CC-BY-SA-4.0 | Practical book on training at scale.
+learn-ai | eugeneyan/applied-ml | 31105 | MIT | How real companies use machine learning.
+learn-ai | MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning | 18972 | none stated | Free book on the maths of reinforcement learning.
+learn-ai | Avik-Jain/100-Days-Of-ML-Code | 52091 | MIT | A 100-day machine learning plan.
+learn-ai | virgili0/Virgilio | 15024 | see repo | Learning path for data science.
+learn-ai | kmario23/deep-learning-drizzle | 13014 | none stated | Huge list of recorded AI lectures.
+learn-ai | ritchieng/the-incredible-pytorch | 12670 | MIT | Curated PyTorch tutorials and papers.
+learn-ai | instillai/TensorFlow-Course | 16233 | MIT | Simple TensorFlow tutorials.
+learn-ai | CreatCodeBuild/TensorFlow-and-DeepLearning-Tutorial | 2297 | none stated | A TensorFlow and deep learning course from 2016.
+learn-ai | spmallick/learnopencv | 23297 | none stated | Code for the LearnOpenCV tutorials.
+learn-ai | roboflow/notebooks | 9788 | none stated | Notebooks for current computer vision models.
+learn-ai | WZMIAOMIAO/deep-learning-for-image-processing | 26484 | GPL-3.0 | Image classification and detection lessons with code.
+learn-ai | ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code | 38223 | none stated | Links to hundreds of AI projects with code.
+learn-ai | timzhang642/3D-Machine-Learning | 10246 | none stated | Reading list for 3D machine learning.

@@ -912,12 +912,35 @@ INDEX.update({
 })
 INDEX["alirezarezvani/claude-skills"] = open(__file__.replace("build.py", "data/alirezarezvani.txt")).read().strip()
 
+# Open-source tools (not skills). Data: data/tools.txt, one line per repo.
+# Niches 0-19 get them as an extra block, niches from TOOLS_FROM on hold only tools.
+TOOL_NICHES = [
+    ("local-ai", "💾", "Local AI", "Run AI on your own computer or server", "Private chat apps, and engines that run and serve open models."),
+    ("rag", "📎", "Search & RAG", "Search and answers from your own documents", "Document assistants, vector databases and search engines."),
+    ("voice", "🎙️", "Voice", "Speech, voice and audio", "Transcription, text-to-speech, dubbing and sound."),
+    ("images", "🖼️", "Images", "Image generation and editing", "Stable Diffusion apps, ComfyUI add-ons and image models."),
+    ("3d", "🧊", "3D", "3D models and scenes", "Text, photo or video to 3D, Gaussian splats, mesh tools."),
+    ("vision", "👁️", "Vision", "Computer vision", "Detect, track, segment and label what is in a picture."),
+    ("training", "🏋️", "Training", "Training and language models", "Frameworks, fine-tuning, datasets and text processing."),
+    ("learn-ai", "🎓", "Learn AI", "Courses, books and guides", "Free ways to learn AI, from first steps to production."),
+]
+TOOLS_FROM = len(SECTIONS)
+SECTIONS += [(n[3], n[4], []) for n in TOOL_NICHES]
+TOOL_KEYS = {"dev-workflow": 1, "dev-stacks": 2, "video": 10, "docs": 11, "research": 14, "ai-agents": 15, "devops": 16, "game-studio": 17}
+TOOL_KEYS.update({n[0]: TOOLS_FROM + k for k, n in enumerate(TOOL_NICHES)})
+TOOL_META, SECTION_TOOLS = {}, {}
+for line in open(__file__.replace("build.py", "data/tools.txt")):
+    if line.strip() and not line.startswith("#"):
+        key, repo, st, lic, desc = line.strip().split(" | ", 4)
+        TOOL_META[repo] = (int(st), lic)
+        SECTION_TOOLS.setdefault(TOOL_KEYS[key], []).append((repo.split("/")[1], repo, "", desc))
+
 def stars(r):
-    s = REPOS.get(r, (0,))[0]
+    s = (REPOS.get(r) or TOOL_META.get(r) or (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","🎮","💬","🎌"]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","Game studio","ChatGPT","Manga"]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","🎮","💬","🎌"] + [n[1] for n in TOOL_NICHES]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","Game studio","ChatGPT","Manga"] + [n[2] for n in TOOL_NICHES]
 SHOW = 3
 # sections from this index on are the ChatGPT / Codex part of the catalog
 CHATGPT_FROM = 18
@@ -938,6 +961,8 @@ INSTALL = {
 
 # README anchors: DevOps and Game studio were added later, so ChatGPT and Manga keep their old s16 / s17 links
 def sid(i):
+    if i >= TOOLS_FROM:
+        return TOOL_NICHES[i - TOOLS_FROM][0]
     return {16: "devops", 17: "game-studio", 18: "s16", 19: "s17"}.get(i, f"s{i}")
 
 def row(sk, repo, path, desc):
@@ -945,23 +970,28 @@ def row(sk, repo, path, desc):
         return f"| [**{sk}**]({path}) | {desc} | this repo |"
     return f"| [**{sk}**]({L(repo, path)}) | {desc} | [{repo}]({GH}{repo}) |"
 
+def tool_table(rows):
+    return ["| Tool | What it does | ⭐ | License |\n|---|---|---|---|"] + [
+        f"| [**{n}**]({GH}{r}) | {d} | {stars(r)} | {TOOL_META[r][1]} |" for n, r, _, d in rows]
+
 def main():
     total = sum(len([x for x in v.replace("; extensions:", ",").replace("; blocks:", ",").split(",") if x.strip()]) for v in INDEX.values())
     CLAUDE = "https://f0rgent.github.io/claude"
-    nrepos = len(open(__file__.replace('build.py','data/repos.txt')).read().split())
+    nrepos = len(open(__file__.replace('build.py','data/repos.txt')).read().split()) + len(TOOL_META)
     out = []
     w = out.append
     w('<p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>\n')
     w('<p align="center">')
-    for lab, val, col in [("skills", str(total), "1d7f86"), ("repos", str(nrepos), "1d7f86"), ("niches", str(len(SECTIONS)-1), "1d7f86"), ("updated", "nov 2026", "e8b04a"), ("license", "MIT", "3c7d3c")]:
+    for lab, val, col in [("skills", str(total), "1d7f86"), ("repos", str(nrepos), "1d7f86"), ("niches", str(len(SECTIONS)-1), "1d7f86"), ("updated", "dec 2026", "e8b04a"), ("license", "MIT", "3c7d3c")]:
         w(f'  <img src="https://img.shields.io/badge/{lab}-{val.replace(" ", "%20")}-{col}?style=flat-square" alt="{lab}">')
     w('  <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>')
     w('</p>\n')
     w('<p align="center"><b>🟠 Claude Code:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(1, CHATGPT_FROM)) + '</p>')
-    w('<p align="center"><b>🟢 ChatGPT and Codex:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(CHATGPT_FROM, len(SECTIONS))) + '</p>\n')
+    w('<p align="center"><b>🟢 ChatGPT and Codex:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(CHATGPT_FROM, TOOLS_FROM)) + '</p>')
+    w('<p align="center"><b>🔧 AI tools:</b> ' + " · ".join(f'<a href="#{sid(i)}">{SHORT[i]}</a>' for i in range(TOOLS_FROM, len(SECTIONS))) + '</p>\n')
     w('<p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>\n')
     w("## ⚡ Install in 10 seconds\n")
-    w("```bash\n# one skill\nnpx skills@latest add coreyhaines31/marketingskills --skill copywriting\n\n# everything in this catalog (pulls each repo from its author)\ngit clone --recursive https://github.com/f0rgent/claude-skills-catalog\n```\n")
+    w("```bash\n# one skill\nnpx skills@latest add coreyhaines31/marketingskills --skill copywriting\n\n# every skill repo in this catalog (tools are links only)\ngit clone --recursive https://github.com/f0rgent/claude-skills-catalog\n```\n")
     w("Using ChatGPT's Codex? Add `-a codex` to install into Codex, for example `npx skills@latest add openai/skills --skill transcribe -a codex`.\n")
     name, intro, rows = SECTIONS[0]
     w(f'<a id="s0"></a>\n## {EMO[0]} Start here: top 10\n\n{intro}\n')
@@ -969,13 +999,13 @@ def main():
     for k, (sk, repo, path, desc) in enumerate(rows, 1):
         w(f"| {k} | [**{sk}**]({L(repo, path)}) | {desc} | [{repo}]({GH}{repo}) | {stars(repo)} |")
     w("\n## 🗂 Browse by niche\n")
-    for label, cells in [("🟠 Claude Code skills", list(range(1, CHATGPT_FROM))), ("🟢 ChatGPT and Codex skills", list(range(CHATGPT_FROM, len(SECTIONS))))]:
+    for label, cells in [("🟠 Claude Code skills", list(range(1, CHATGPT_FROM))), ("🟢 ChatGPT and Codex skills", list(range(CHATGPT_FROM, TOOLS_FROM))), ("🔧 AI tools (apps, models and libraries)", list(range(TOOLS_FROM, len(SECTIONS))))]:
         w(f"### {label}\n")
         w("<table>")
         for r0 in range(0, len(cells), 4):
             w("<tr>")
             for i in cells[r0:r0+4]:
-                w(f'<td align="center" width="25%"><a href="#{sid(i)}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2])} picks</sub></td>')
+                w(f'<td align="center" width="25%"><a href="#{sid(i)}"><h1>{EMO[i]}</h1><b>{SHORT[i]}</b></a><br><sub>{len(SECTIONS[i][2]) + len(SECTION_TOOLS.get(i, []))} picks</sub></td>')
             w("</tr>")
         w("</table>\n")
     for i in range(1, len(SECTIONS)):
@@ -984,7 +1014,17 @@ def main():
             w('<a id="claude"></a>\n# 🟠 Claude Code skills\n\nSkills made for Claude Code. Many also run in other agents.\n')
         if i == CHATGPT_FROM:
             w('<a id="chatgpt"></a>\n# 🟢 ChatGPT and Codex skills\n\nSkills for ChatGPT\'s Codex agent (GPT-6.3 Astra), including OpenAI\'s own skill and plugin repos. Install with `-a codex`.\n')
+        if i == TOOLS_FROM:
+            w('<a id="tools"></a>\n# 🔧 AI tools\n\nOpen-source apps, models and libraries. These are not skills: open the repo and follow its own setup. Check the license before commercial use.\n')
         w(f'<a id="{sid(i)}"></a>\n## {EMO[i]} {name}\n\n{intro}\n')
+        tools = SECTION_TOOLS.get(i, [])
+        if i >= TOOLS_FROM:
+            out.extend(tool_table(tools[:SHOW]))
+            w(f"\n<details><summary><b>Show all {len(tools)} {SHORT[i]} tools</b></summary>\n")
+            out.extend(tool_table(tools[SHOW:]))
+            w("\n</details>")
+            w('\n<p align="right"><a href="#s0">↑ top</a></p>\n')
+            continue
         w("| Skill | What it does | Repo |\n|---|---|---|")
         for r in rows[:SHOW]:
             w(row(*r))
@@ -993,6 +1033,10 @@ def main():
             w("| Skill | What it does | Repo |\n|---|---|---|")
             for r in rows[SHOW:]:
                 w(row(*r))
+            w("\n</details>")
+        if tools:
+            w(f"\n<details><summary><b>🔧 Plus {len(tools)} open-source tool{"s" if len(tools) > 1 else ""} for this niche</b></summary>\n")
+            out.extend(tool_table(tools))
             w("\n</details>")
         w('\n<p align="right"><a href="#s0">↑ top</a></p>\n')
     w("> [!TIP]")
@@ -1008,8 +1052,9 @@ def main():
     w("\n</details>\n")
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
+    w(f"- The {len(TOOL_META)} open-source tools were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
-    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_ on X.\n")
+    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>'.replace('{CLAUDE}', CLAUDE))
     open(__file__.replace("build.py", "README.md"), "w").write("\n".join(out))
     print("skills in index:", total)

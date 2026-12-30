@@ -2,15 +2,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/skills-5134-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-198-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-19-1d7f86?style=flat-square" alt="niches">
-  <img src="https://img.shields.io/badge/updated-nov%202026-e8b04a?style=flat-square" alt="updated">
+  <img src="https://img.shields.io/badge/repos-682-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-27-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
 <p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a> · <a href="#game-studio">Game studio</a></p>
 <p align="center"><b>🟢 ChatGPT and Codex:</b> <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
+<p align="center"><b>🔧 AI tools:</b> <a href="#local-ai">Local AI</a> · <a href="#rag">Search & RAG</a> · <a href="#voice">Voice</a> · <a href="#images">Images</a> · <a href="#3d">3D</a> · <a href="#vision">Vision</a> · <a href="#training">Training</a> · <a href="#learn-ai">Learn AI</a></p>
 
 <p align="center"><b>The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do.</b><br>Every skill links to its original author, so you always get the latest version.<br>The list keeps growing. ⭐ Star the repo to get updates.<br><br><a href="https://f0rgent.github.io/claude-skills-catalog/"><b>🌐 Open the catalog as a website, with search</b></a></p>
 
@@ -20,7 +21,7 @@
 # one skill
 npx skills@latest add coreyhaines31/marketingskills --skill copywriting
 
-# everything in this catalog (pulls each repo from its author)
+# every skill repo in this catalog (tools are links only)
 git clone --recursive https://github.com/f0rgent/claude-skills-catalog
 ```
 
@@ -50,8 +51,8 @@ If you install nothing else, install these.
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>46 picks</sub></td>
-<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>38 picks</sub></td>
+<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>90 picks</sub></td>
+<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>43 picks</sub></td>
 <td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>10 picks</sub></td>
 <td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
 </tr>
@@ -63,18 +64,18 @@ If you install nothing else, install these.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>14 picks</sub></td>
-<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>48 picks</sub></td>
-<td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>8 picks</sub></td>
+<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>64 picks</sub></td>
+<td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>35 picks</sub></td>
 <td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>26 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>7 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>21 picks</sub></td>
-<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>30 picks</sub></td>
-<td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>21 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>25 picks</sub></td>
+<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>87 picks</sub></td>
+<td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>37 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#game-studio"><h1>🎮</h1><b>Game studio</b></a><br><sub>22 picks</sub></td>
+<td align="center" width="25%"><a href="#game-studio"><h1>🎮</h1><b>Game studio</b></a><br><sub>23 picks</sub></td>
 </tr>
 </table>
 
@@ -84,6 +85,23 @@ If you install nothing else, install these.
 <tr>
 <td align="center" width="25%"><a href="#s16"><h1>💬</h1><b>ChatGPT</b></a><br><sub>35 picks</sub></td>
 <td align="center" width="25%"><a href="#s17"><h1>🎌</h1><b>Manga</b></a><br><sub>20 picks</sub></td>
+</tr>
+</table>
+
+### 🔧 AI tools (apps, models and libraries)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#local-ai"><h1>💾</h1><b>Local AI</b></a><br><sub>50 picks</sub></td>
+<td align="center" width="25%"><a href="#rag"><h1>📎</h1><b>Search & RAG</b></a><br><sub>51 picks</sub></td>
+<td align="center" width="25%"><a href="#voice"><h1>🎙️</h1><b>Voice</b></a><br><sub>35 picks</sub></td>
+<td align="center" width="25%"><a href="#images"><h1>🖼️</h1><b>Images</b></a><br><sub>33 picks</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#3d"><h1>🧊</h1><b>3D</b></a><br><sub>21 picks</sub></td>
+<td align="center" width="25%"><a href="#vision"><h1>👁️</h1><b>Vision</b></a><br><sub>41 picks</sub></td>
+<td align="center" width="25%"><a href="#training"><h1>🏋️</h1><b>Training</b></a><br><sub>46 picks</sub></td>
+<td align="center" width="25%"><a href="#learn-ai"><h1>🎓</h1><b>Learn AI</b></a><br><sub>37 picks</sub></td>
 </tr>
 </table>
 
@@ -153,6 +171,57 @@ How the agent plans, codes, reviews and ships.
 
 </details>
 
+<details><summary><b>🔧 Plus 44 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**OpenHands**](https://github.com/OpenHands/OpenHands) | Agent that writes code, runs commands and fixes issues in a repo. | 97k | MIT |
+| [**gemini-cli**](https://github.com/google-gemini/gemini-cli) | Google's Gemini agent in the terminal. | 110k | Apache-2.0 |
+| [**qwen-code**](https://github.com/QwenLM/qwen-code) | Alibaba's Qwen coding agent for terminal, editor and desktop. | 32k | Apache-2.0 |
+| [**kilocode**](https://github.com/Kilo-Org/kilocode) | Coding agent that covers building, testing and shipping. | 28k | MIT |
+| [**oh-my-pi**](https://github.com/can1357/oh-my-pi) | Coding agent with editor features wired straight in. | 42k | MIT |
+| [**jcode**](https://github.com/1jehuang/jcode) | Fast coding agent harness in Rust, made for several agents at once. | 24k | MIT |
+| [**plandex**](https://github.com/plandex-ai/plandex) | Terminal agent aimed at large projects and multi-file tasks. | 16k | MIT |
+| [**gpt-pilot**](https://github.com/Pythagora-io/gpt-pilot) | Agent that builds an app step by step and asks you along the way. | 34k | see repo |
+| [**twinny**](https://github.com/twinnydotdev/twinny) | Code completion and chat for VS Code, with local model support. | 4k | MIT |
+| [**CopilotForXcode**](https://github.com/intitni/CopilotForXcode) | Brings Copilot, Codeium and ChatGPT into Xcode. | 8k | MIT |
+| [**PI-Desktop**](https://github.com/vastsa/PI-Desktop) | Local-first desktop app for a coding agent with plugins. | 9k | LGPL-3.0 |
+| [**Paradev**](https://github.com/ParadevAI/Paradev) | Runs many coding agents side by side, each on its own task. | 18k | MIT |
+| [**agent-orchestrator**](https://github.com/OrchestratorInc/agent-orchestrator) | Plans and supervises a group of agents from task to merged PR. | 16k | Apache-2.0 |
+| [**t3code**](https://github.com/pingdotgg/t3code) | Control Claude Code or Codex from another computer or your phone. | 118k | MIT |
+| [**herdr**](https://github.com/herdrdev/herdr) | A runtime for keeping your coding agents alive and organized. | 57k | Apache-2.0 |
+| [**yao**](https://github.com/YaoApp/yao) | Task board that keeps all your agents and workspaces in one place. | 8k | see repo |
+| [**atlas**](https://github.com/tryatlas/atlas) | Tracks what each coding agent changed, like source control for agents. | 9k | Apache-2.0 |
+| [**cc-switch**](https://github.com/farion1231/cc-switch) | Desktop switcher for Claude Code, Codex and other coding tools. | 165k | MIT |
+| [**pr-agent**](https://github.com/The-PR-Agent/pr-agent) | Reviews pull requests and leaves comments automatically. | 17k | MIT |
+| [**CodeGeeX2**](https://github.com/zai-org/CodeGeeX2) | Open multilingual code model, second generation. | 7k | Apache-2.0 |
+| [**CodeGeeX**](https://github.com/zai-org/CodeGeeX) | The original CodeGeeX model for generating code in many languages. | 9k | Apache-2.0 |
+| [**openevolve**](https://github.com/algorithmicsuperintelligence/openevolve) | Evolves code with a language model until it scores better on your test. | 8k | Apache-2.0 |
+| [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | Collected practices for getting more out of Claude Code. | 77k | MIT |
+| [**learn-claude-code**](https://github.com/shareAI-lab/learn-claude-code) | Builds a tiny Claude Code-style agent from zero so you see how it works. | 82k | MIT |
+| [**gstack**](https://github.com/garrytan/gstack) | Review, QA and command-guard skills for shipping agent-written code. | 146k | MIT |
+| [**Archon**](https://github.com/coleam00/Archon) | Turns AI coding into a repeatable process you define yourself. | 24k | MIT |
+| [**loop-engineering**](https://github.com/cobusgreyling/loop-engineering) | Patterns and starters for running agents in checked loops. | 12k | MIT |
+| [**oh-my-openagent**](https://github.com/code-yeongyu/oh-my-openagent) | Orchestration layer that splits a prompt across several agents. | 72k | see repo |
+| [**FreeHand**](https://github.com/microsoft/FreeHand) | Microsoft research on agent harnesses with fewer preset workflows. | 15k | MIT |
+| [**ponytail**](https://github.com/DietrichGebert/ponytail) | Pushes your agent to write less code and pick the simplest fix. | 222k | MIT |
+| [**caveman**](https://github.com/JuliusBrussee/caveman) | Makes agents answer in fewer words to save tokens. | 130k | Apache-2.0 |
+| [**rtk**](https://github.com/rtk-ai/rtk) | Shrinks command output before the agent reads it, so it costs less. | 92k | Apache-2.0 |
+| [**headroom**](https://github.com/headroomlabs-ai/headroom) | Compresses logs, files and tool output before they reach the model. | 83k | Apache-2.0 |
+| [**TokenEconomizer**](https://github.com/microsoft/TokenEconomizer) | Microsoft project for controlling what coding agents spend. | 10k | MIT |
+| [**context7**](https://github.com/upstash/context7) | Feeds agents current library docs instead of outdated ones. | 67k | MIT |
+| [**serena**](https://github.com/oraios/serena) | Gives an agent symbol-level search and editing across your code. | 33k | see repo |
+| [**code-review-graph**](https://github.com/tirth8205/code-review-graph) | Maps your codebase so an agent reads only the files that matter. | 33k | MIT |
+| [**claude-context**](https://github.com/zilliztech/claude-context) | Lets Claude Code search the whole codebase by meaning. | 13k | MIT |
+| [**semble**](https://github.com/MinishLab/semble) | Code search for agents that returns short, relevant snippets. | 7k | MIT |
+| [**claude-mem**](https://github.com/thedotmack/claude-mem) | Remembers what your agent did in earlier sessions. | 125k | Apache-2.0 |
+| [**LongMemory**](https://github.com/CaviraOSS/LongMemory) | Local memory store shared by Claude Desktop, Copilot, Codex and others. | 5k | Apache-2.0 |
+| [**archify**](https://github.com/tt-a1i/archify) | Draws architecture and flow diagrams from an idea or a codebase. | 116k | Apache-2.0 |
+| [**PocketFlow-Tutorial-Codebase-Knowledge**](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | Reads a repository and writes a beginner tutorial for it. | 13k | MIT |
+| [**book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | Turns a book or document into a skill your agent can use. | 41k | MIT |
+
+</details>
+
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="s2"></a>
@@ -205,6 +274,18 @@ Specialist skills per stack.
 | [**accelerated-computing-cudf**](https://github.com/NVIDIA/skills/tree/main/skills/accelerated-computing-cudf) | Official NVIDIA: GPU DataFrames, pandas on GPU, joins and Parquet ETL (500+ NVIDIA skills) | [NVIDIA/skills](https://github.com/NVIDIA/skills) |
 | [**cloud-solution-architect / kql**](https://github.com/microsoft/skills/tree/main/.github/skills) | Official Microsoft: Azure architecture, KQL queries, Azure SDKs for 6 languages (213 skills) | [microsoft/skills](https://github.com/microsoft/skills) |
 | [**huggingface-gradio / spaces**](https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio) | Official Hugging Face: build Gradio demos and ship them to Spaces | [huggingface/skills](https://github.com/huggingface/skills) |
+
+</details>
+
+<details><summary><b>🔧 Plus 5 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**InsForge**](https://github.com/InsForge/InsForge) | Database, auth and other backend parts an agent can set up itself. | 13k | Apache-2.0 |
+| [**taipy**](https://github.com/Avaiga/taipy) | Turns Python data scripts into web apps. | 19k | Apache-2.0 |
+| [**hey-api**](https://github.com/hey-api/hey-api) | Generates typed API clients from an API description. | 6k | MIT |
+| [**easyjson**](https://github.com/mailru/easyjson) | Fast JSON encoding for Go. | 5k | MIT |
+| [**asmjit**](https://github.com/asmjit/asmjit) | Generates machine code at run time in C++. | 5k | Zlib |
 
 </details>
 
@@ -565,6 +646,29 @@ Videos and animation written as code.
 
 </details>
 
+<details><summary><b>🔧 Plus 16 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) | Edit video by telling an agent what to change, using FFmpeg. | 19k | see repo |
+| [**brag**](https://github.com/latent-spaces/brag) | Makes a short launch video for the project you just built. | 25k | MIT |
+| [**ViMax**](https://github.com/HKUDS/ViMax) | Agents act as director, writer and producer for one video. | 14k | MIT |
+| [**Pixelle-Video**](https://github.com/ATH-MaaS/Pixelle-Video) | Produces short videos automatically from a topic. | 31k | Apache-2.0 |
+| [**waoowaoo**](https://github.com/waooAI/waoowaoo) | Film production platform run by agents. | 15k | see repo |
+| [**skills**](https://github.com/scenario-labs/skills) | Skills for making images, video, audio and 3D through Scenario. | 6k | MIT |
+| [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Open video generation model from the Wan team. | 22k | Apache-2.0 |
+| [**HunyuanVideo**](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Tencent's large video generation model. | 13k | see repo |
+| [**HunyuanVideo-1.5**](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | A lighter HunyuanVideo that is easier to run. | 5k | see repo |
+| [**LTX-Video**](https://github.com/Lightricks/LTX-Video) | Lightricks' open video generation model. | 12k | Apache-2.0 |
+| [**CogVideo**](https://github.com/zai-org/CogVideo) | Text-to-video and image-to-video models. | 13k | Apache-2.0 |
+| [**VideoCrafter**](https://github.com/AILab-CVC/VideoCrafter) | Video generation model trained to do well on limited data. | 5k | see repo |
+| [**FreeVideo**](https://github.com/FlashML-org/FreeVideo) | Makes AI video on a home computer with a modest GPU. | 7k | Apache-2.0 |
+| [**FastVideo**](https://github.com/hao-ai-lab/FastVideo) | Speeds up video generation and tuning. | 5k | Apache-2.0 |
+| [**TurboDiffusion**](https://github.com/thu-ml/TurboDiffusion) | Cuts the number of steps video models need. | 4k | Apache-2.0 |
+| [**lingbot-world**](https://github.com/Robbyant/lingbot-world) | Generates explorable video worlds. | 5k | Apache-2.0 |
+
+</details>
+
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="s11"></a>
@@ -587,6 +691,40 @@ Office files from plain language.
 | [**xlsx-author / pptx-author**](https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/xlsx-author) | Banker-grade Excel models and decks with live formulas | [anthropics/financial-services](https://github.com/anthropics/financial-services) |
 | [**build-dashboard**](https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/build-dashboard) | Interactive HTML dashboard with charts, filters and tables | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
 | [**wiki-architect / wiki-onboarding**](https://github.com/microsoft/skills/tree/main/.github/plugins/deep-wiki/skills) | Deep Wiki: writes a full docs wiki, onboarding guide and llms.txt for any repo | [microsoft/skills](https://github.com/microsoft/skills) |
+
+</details>
+
+<details><summary><b>🔧 Plus 27 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**PaddleOCR**](https://github.com/PaddlePaddle/PaddleOCR) | Reads text and tables from scans and PDFs in many languages. | 95k | Apache-2.0 |
+| [**MinerU**](https://github.com/opendatalab/MinerU) | Converts PDFs and Office files to clean Markdown or JSON. | 89k | see repo |
+| [**docling**](https://github.com/docling-project/docling) | Parses many document formats into data a model can use. | 73k | MIT |
+| [**marker**](https://github.com/datalab-to/marker) | Converts PDF to Markdown and JSON quickly. | 41k | Apache-2.0 |
+| [**surya**](https://github.com/datalab-to/surya) | OCR with layout and table recognition in 90+ languages. | 22k | Apache-2.0 |
+| [**chandra**](https://github.com/datalab-to/chandra) | OCR model for handwriting, forms and complex tables. | 13k | Apache-2.0 |
+| [**tesseract**](https://github.com/tesseract-ocr/tesseract) | The classic open-source OCR engine. | 78k | Apache-2.0 |
+| [**tesseract.js**](https://github.com/naptha/tesseract.js) | Tesseract OCR running in the browser or Node. | 39k | Apache-2.0 |
+| [**EasyOCR**](https://github.com/JaidedAI/EasyOCR) | Ready-made OCR for more than 80 languages. | 30k | Apache-2.0 |
+| [**RapidOCR**](https://github.com/RapidAI/RapidOCR) | OCR toolkit that runs on several inference engines. | 9k | Apache-2.0 |
+| [**doctr**](https://github.com/mindee/doctr) | Python library for finding and reading text in documents. | 6k | Apache-2.0 |
+| [**GLM-OCR**](https://github.com/zai-org/GLM-OCR) | OCR model from the GLM team, focused on speed and accuracy. | 8k | Apache-2.0 |
+| [**Dolphin**](https://github.com/bytedance/Dolphin) | Parses page images into structured text, from an ACL 2025 paper. | 9k | see repo |
+| [**donut**](https://github.com/clovaai/donut) | Understands document images without a separate OCR step. | 7k | MIT |
+| [**LaTeX-OCR**](https://github.com/lukas-blecher/LaTeX-OCR) | Turns a picture of an equation into LaTeX code. | 17k | MIT |
+| [**OCRmyPDF**](https://github.com/ocrmypdf/OCRmyPDF) | Adds a searchable text layer to scanned PDFs. | 36k | MPL-2.0 |
+| [**paperless-ngx**](https://github.com/paperless-ngx/paperless-ngx) | Scans, tags and archives your paper documents. | 50k | GPL-3.0 |
+| [**paperless-ai**](https://github.com/clusterzx/paperless-ai) | Adds automatic titles and tags to Paperless-ngx. | 6k | MIT |
+| [**unstructured**](https://github.com/Unstructured-IO/unstructured) | Prepares mixed document types for language models. | 16k | Apache-2.0 |
+| [**xberg**](https://github.com/xberg-io/xberg) | Extracts text, tables and metadata from many file formats. | 10k | MIT |
+| [**zerox**](https://github.com/getomni-ai/zerox) | Uses vision models to read and extract documents. | 12k | MIT |
+| [**opendataloader-pdf**](https://github.com/opendataloader-project/opendataloader-pdf) | PDF parser that outputs data ready for AI. | 31k | Apache-2.0 |
+| [**liteparse**](https://github.com/run-llama/liteparse) | Fast document parser from the LlamaIndex team. | 14k | Apache-2.0 |
+| [**pdf-inspector**](https://github.com/firecrawl/pdf-inspector) | Rust library that tells scanned PDFs from text ones and extracts text. | 21k | MIT |
+| [**PyMuPDF**](https://github.com/pymupdf/PyMuPDF) | Python toolkit for reading, rendering and editing PDFs. | 11k | AGPL-3.0 |
+| [**DigUp**](https://github.com/ARahim3/DigUp) | Searches your computer by what is inside your files. | 7k | MIT |
+| [**guizang-ppt-skill**](https://github.com/op7418/guizang-ppt-skill) | Skill that makes magazine-style HTML slides. | 32k | AGPL-3.0 |
 
 </details>
 
@@ -695,6 +833,17 @@ Second brain, notes, deep research.
 
 </details>
 
+<details><summary><b>🔧 Plus 4 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) | Skills for research papers, from sources to final revision. | 62k | see repo |
+| [**AutoResearchClaw**](https://github.com/aiming-lab/AutoResearchClaw) | Takes a research idea and drafts a full paper. | 15k | MIT |
+| [**DeepTutor**](https://github.com/HKUDS/DeepTutor) | Tutor that adapts lessons to one learner over time. | 70k | Apache-2.0 |
+| [**storm**](https://github.com/stanford-oval/storm) | Researches a topic and writes a cited article. | 32k | MIT |
+
+</details>
+
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="s15"></a>
@@ -742,6 +891,70 @@ For people building agents.
 
 </details>
 
+<details><summary><b>🔧 Plus 57 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**langchain**](https://github.com/langchain-ai/langchain) | The best-known toolkit for building apps and agents on language models. | 151k | MIT |
+| [**langgraph**](https://github.com/langchain-ai/langgraph) | Builds agents as graphs, so long tasks can pause and recover. | 47k | MIT |
+| [**crewAI**](https://github.com/crewAIInc/crewAI) | Gives each agent a role and lets the crew work on one task. | 62k | MIT |
+| [**AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | One of the first autonomous agents, now a platform for building them. | 189k | see repo |
+| [**MetaGPT**](https://github.com/FoundationAgents/MetaGPT) | Simulates a software company made of agents. | 72k | MIT |
+| [**pydantic-ai**](https://github.com/pydantic/pydantic-ai) | Typed Python framework for agents, from the Pydantic team. | 22k | MIT |
+| [**adk-python**](https://github.com/google/adk-python) | Google's Python kit for building and testing agents. | 23k | Apache-2.0 |
+| [**adk-go**](https://github.com/google/adk-go) | The same Google agent kit for Go. | 9k | Apache-2.0 |
+| [**harness-sdk**](https://github.com/strands-agents/harness-sdk) | SDK for building an agent harness in Python or TypeScript. | 10k | Apache-2.0 |
+| [**haystack**](https://github.com/deepset-ai/haystack) | Pipelines for search, question answering and agent apps. | 27k | Apache-2.0 |
+| [**agentscope**](https://github.com/agentscope-ai/agentscope) | Framework for agents whose steps you can see and inspect. | 38k | Apache-2.0 |
+| [**camel**](https://github.com/camel-ai/camel) | Research framework for many agents working together. | 18k | Apache-2.0 |
+| [**owl**](https://github.com/camel-ai/owl) | Agent team for everyday computer tasks, built on CAMEL. | 20k | none stated |
+| [**PocketFlow**](https://github.com/The-Pocket/PocketFlow) | A tiny agent framework of about 100 lines, easy to read in full. | 11k | MIT |
+| [**conductor**](https://github.com/conductor-oss/conductor) | Runs long workflows that survive crashes and restarts. | 33k | Apache-2.0 |
+| [**openinterpreter**](https://github.com/openinterpreter/openinterpreter) | Agent that works on your desktop and in your terminal. | 69k | Apache-2.0 |
+| [**goose**](https://github.com/aaif-goose/goose) | Extensible local agent that installs, runs, edits and tests. | 58k | Apache-2.0 |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | Personal agent that learns from use and keeps its skills. | 278k | see repo |
+| [**hermes-desktop**](https://github.com/fathah/hermes-desktop) | Desktop app for the Hermes agent. | 15k | MIT |
+| [**hermes-agent-self-evolution**](https://github.com/NousResearch/hermes-agent-self-evolution) | Experiments in improving Hermes prompts and skills automatically. | 6k | MIT |
+| [**nanobot**](https://github.com/HKUDS/nanobot) | Lightweight personal agent you can host yourself. | 51k | MIT |
+| [**QwenPaw**](https://github.com/agentscope-ai/QwenPaw) | Personal assistant that connects to several chat apps. | 39k | Apache-2.0 |
+| [**deer-flow**](https://github.com/bytedance/deer-flow) | Runs long research, coding and writing tasks in sandboxes. | 88k | MIT |
+| [**agenticSeek**](https://github.com/Fosowl/agenticSeek) | Fully local agent that browses, plans and writes code. | 28k | GPL-3.0 |
+| [**eigent**](https://github.com/eigent-ai/eigent) | Desktop agent team, an open alternative to Claude Cowork. | 16k | Apache-2.0 |
+| [**rakazo**](https://github.com/elie222/rakazo) | Open alternative to Grok Bot with your own choice of model. | 13k | Apache-2.0 |
+| [**Agent-S**](https://github.com/simular-ai/Agent-S) | Agent that operates a computer through its screen. | 13k | Apache-2.0 |
+| [**self-operating-computer**](https://github.com/OthersideAI/self-operating-computer) | Early framework for letting a model control mouse and keyboard. | 10k | MIT |
+| [**nanobrowser**](https://github.com/nanobrowser/nanobrowser) | Browser agent that works inside your own logged-in browser. | 15k | Apache-2.0 |
+| [**ruflo**](https://github.com/ruvnet/ruflo) | Coordinates swarms of agents on shared workflows. | 86k | MIT |
+| [**hive**](https://github.com/aden-hive/hive) | Harness for running several agents in production. | 11k | Apache-2.0 |
+| [**SuperAGI**](https://github.com/TransformerOptimus/SuperAGI) | Framework for building and managing autonomous agents. | 18k | MIT |
+| [**OpenAgents**](https://github.com/xlang-ai/OpenAgents) | Research platform for language agents, from a COLM 2024 paper. | 5k | Apache-2.0 |
+| [**brigade**](https://github.com/spinabot/brigade) | Self-hosted personal assistant built for company use. | 11k | MIT |
+| [**Bindu**](https://github.com/GetBindu/Bindu) | Identity, messaging and payments between agents. | 10k | see repo |
+| [**reef**](https://github.com/Human-Agent-Society/reef) | Infrastructure for agents that keep improving themselves. | 8k | Apache-2.0 |
+| [**evolver**](https://github.com/EvoMap/evolver) | Lets agents record and reuse what worked. | 9k | GPL-3.0 |
+| [**Olares**](https://github.com/beclab/Olares) | Personal cloud system for keeping agents running at home. | 5k | AGPL-3.0 |
+| [**rocketride-server**](https://github.com/rocketride-org/rocketride-server) | Runtime with a C++ core for building and testing agent pipelines. | 20k | MIT |
+| [**agents-towards-production**](https://github.com/NirDiamant/agents-towards-production) | Step-by-step tutorials for taking an agent to production. | 22k | see repo |
+| [**dify**](https://github.com/langgenius/dify) | Visual builder for AI apps, agents and document search. | 164k | Apache-2.0 |
+| [**langflow**](https://github.com/langflow-ai/langflow) | Drag-and-drop builder for agents and AI workflows. | 158k | MIT |
+| [**sim**](https://github.com/simstudioai/sim) | Turns company processes into background agents with many integrations. | 30k | Apache-2.0 |
+| [**bisheng**](https://github.com/dataelement/bisheng) | Platform for building and managing AI apps inside a company. | 13k | Apache-2.0 |
+| [**composio**](https://github.com/ComposioHQ/composio) | Connects agents to thousands of outside apps and handles sign-in. | 32k | MIT |
+| [**unstract**](https://github.com/Zipstack/unstract) | Pulls structured data out of messy documents through an API. | 8k | AGPL-3.0 |
+| [**prompts.chat**](https://github.com/f/prompts.chat) | Large community collection of prompts. | 182k | see repo |
+| [**prompt-optimizer**](https://github.com/linshenkx/prompt-optimizer) | Rewrites your prompt and lets you compare the results. | 44k | see repo |
+| [**OpenAgentsControl**](https://github.com/darrenhinde/OpenAgentsControl) | Agents propose a plan first and wait for approval. | 5k | MIT |
+| [**ekko-studio**](https://github.com/EKKOLearnAI/ekko-studio) | Local workspace for multi-agent chat, coding and visual flows. | 12k | MIT |
+| [**deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek's agent harness, where every part is a plugin. | 303k | MIT |
+| [**graphiti**](https://github.com/getzep/graphiti) | Knowledge graph that tracks how facts change over time. | 34k | Apache-2.0 |
+| [**cognee**](https://github.com/topoteretes/cognee) | Memory layer that links what an agent has learned. | 34k | Apache-2.0 |
+| [**OpenViking**](https://github.com/volcengine/OpenViking) | One store for an agent's memory, documents and skills. | 44k | AGPL-3.0 |
+| [**memvid**](https://github.com/memvid/memvid) | Keeps an agent's memory in a single portable file. | 18k | Apache-2.0 |
+| [**MineContext**](https://github.com/volcengine/MineContext) | Watches your work context and offers help at the right time. | 6k | Apache-2.0 |
+| [**GPTCache**](https://github.com/zilliztech/GPTCache) | Caches model answers to similar questions so you pay less. | 8k | MIT |
+
+</details>
+
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="devops"></a>
@@ -777,6 +990,29 @@ Watch your servers and ship safely. The skills teach the agent, the entries mark
 | [**Argo CD (app)**](https://github.com/argoproj/argo-cd) | Keeps Kubernetes deploys in sync with Git, so you can roll back to a known version | [argoproj/argo-cd](https://github.com/argoproj/argo-cd) |
 | [**Ansible (app)**](https://github.com/ansible/ansible) | Server patching, restarts and setup from playbooks over SSH | [ansible/ansible](https://github.com/ansible/ansible) |
 | [**n8n (app)**](https://github.com/n8n-io/n8n) | Connects alerts, checks and Slack messages into one workflow. Fair-code license | [n8n-io/n8n](https://github.com/n8n-io/n8n) |
+
+</details>
+
+<details><summary><b>🔧 Plus 16 open-source tools for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**litellm**](https://github.com/BerriAI/litellm) | One API for more than a hundred model providers. | 66k | see repo |
+| [**gateway**](https://github.com/Portkey-AI/gateway) | Gateway that routes requests and applies safety checks. | 14k | MIT |
+| [**plano**](https://github.com/katanemo/plano) | Proxy that routes, guards and logs agent traffic. | 7k | Apache-2.0 |
+| [**optillm**](https://github.com/algorithmicsuperintelligence/optillm) | Proxy that improves answers with extra reasoning steps. | 4k | Apache-2.0 |
+| [**langfuse**](https://github.com/langfuse/langfuse) | Tracks every model call, with evals and prompt versions. | 39k | see repo |
+| [**opik**](https://github.com/comet-ml/opik) | Traces and scores AI apps while you build them. | 24k | Apache-2.0 |
+| [**phoenix**](https://github.com/Arize-ai/phoenix) | Shows what your AI app did and how well it answered. | 13k | see repo |
+| [**helicone**](https://github.com/Helicone/helicone) | Logs model calls after a one-line setup. | 6k | Apache-2.0 |
+| [**mlflow**](https://github.com/mlflow/mlflow) | Tracks experiments, models and agents. | 31k | Apache-2.0 |
+| [**deepeval**](https://github.com/confident-ai/deepeval) | Unit-test style checks for model output. | 21k | Apache-2.0 |
+| [**ragas**](https://github.com/vibrantlabsai/ragas) | Scores document-answering apps. | 17k | Apache-2.0 |
+| [**trulens**](https://github.com/truera/trulens) | Measures and tracks the quality of AI apps. | 4k | MIT |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Evaluates and monitors agents end to end. | 8k | Apache-2.0 |
+| [**RagaAI-Catalyst**](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Traces and evaluates agents from Python. | 16k | Apache-2.0 |
+| [**iFixAi**](https://github.com/ifixai-ai/iFixAi) | Audits how an AI agent behaves. | 47k | Apache-2.0 |
+| [**lmms-eval**](https://github.com/EvolvingLMMs-Lab/lmms-eval) | Benchmarks models on text, image, video and audio. | 5k | see repo |
 
 </details>
 
@@ -816,6 +1052,14 @@ A whole game team for your agent: director, designer, engine devs, artists, anim
 | [**three.quarks (app)**](https://github.com/Alchemist0823/three.quarks) | Explosions and sparks: particle effects for Three.js, with a visual editor | [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) |
 | [**postprocessing (app)**](https://github.com/pmndrs/postprocessing) | Cinematic look: bloom, depth of field and color effects for Three.js | [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) |
 | [**howler.js (app)**](https://github.com/goldfire/howler.js) | Game audio in the browser: music, sound sprites and 3D sound | [goldfire/howler.js](https://github.com/goldfire/howler.js) |
+
+</details>
+
+<details><summary><b>🔧 Plus 1 open-source tool for this niche</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**ml-agents**](https://github.com/Unity-Technologies/ml-agents) | Trains game characters inside Unity. | 20k | see repo |
 
 </details>
 
@@ -910,6 +1154,461 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 | [**Mihon**](https://github.com/mihonapp/mihon) | Open-source manga reader for Android | [mihonapp/mihon](https://github.com/mihonapp/mihon) |
 | [**Kavita**](https://github.com/Kareadita/Kavita) | Self-hosted reader server for manga and comics | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) |
 | [**Komga**](https://github.com/gotson/komga) | Media server for your comic and manga library | [gotson/komga](https://github.com/gotson/komga) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="tools"></a>
+# 🔧 AI tools
+
+Open-source apps, models and libraries. These are not skills: open the repo and follow its own setup. Check the license before commercial use.
+
+<a id="local-ai"></a>
+## 💾 Run AI on your own computer or server
+
+Private chat apps, and engines that run and serve open models.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**ollama**](https://github.com/ollama/ollama) | Download and run open models on your own machine with one command. | 192k | MIT |
+| [**open-webui**](https://github.com/open-webui/open-webui) | Self-hosted chat interface that works with Ollama and any OpenAI-style API. | 163k | see repo |
+| [**LibreChat**](https://github.com/LibreChat-AI/LibreChat) | One self-hosted chat window for OpenAI, Claude, Gemini and local models. | 49k | MIT |
+
+<details><summary><b>Show all 50 Local AI tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**gpt4all**](https://github.com/nomic-ai/gpt4all) | Desktop app for chatting with local models, no cloud account needed. | 77k | MIT |
+| [**LocalAI**](https://github.com/mudler/LocalAI) | Self-hosted engine that runs text, voice, image and video models on your hardware. | 51k | MIT |
+| [**anything-llm**](https://github.com/Mintplex-Labs/anything-llm) | Local-first workspace for chatting with your documents and running agents. | 70k | MIT |
+| [**khoj**](https://github.com/khoj-ai/khoj) | Personal assistant that answers from the web and your own notes. | 39k | AGPL-3.0 |
+| [**private-gpt**](https://github.com/zylon-ai/private-gpt) | API layer for building private apps on top of local models. | 58k | Apache-2.0 |
+| [**llamafile**](https://github.com/mozilla-ai/llamafile) | Packs a whole language model into one file you can just run. | 27k | see repo |
+| [**Langchain-Chatchat**](https://github.com/chatchat-space/Langchain-Chatchat) | Question answering over local documents, popular with Chinese open models. | 39k | Apache-2.0 |
+| [**rasa**](https://github.com/RasaHQ/rasa) | Framework for building text and voice chatbots with your own dialogue logic. | 21k | Apache-2.0 |
+| [**openwork**](https://github.com/different-ai/openwork) | Open-source take on Claude Cowork for office-style work. | 25k | see repo |
+| [**openclaude**](https://github.com/Twigpine/openclaude) | Terminal assistant that lets you plug in the model you prefer. | 35k | see repo |
+| [**Codewhale**](https://github.com/codewhale-hq/Codewhale) | One open agent for the terminal, the browser and the desktop. | 41k | MIT |
+| [**FreeToken**](https://github.com/FlashML-org/FreeToken) | Runs large models on a desktop computer. | 18k | Apache-2.0 |
+| [**shimmy**](https://github.com/Michael-A-Kuykendall/shimmy) | Small Rust server for GGUF models with an OpenAI-compatible API. | 6k | Apache-2.0 |
+| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | React components for adding a chat interface to your product. | 14k | MIT |
+| [**Atomic-Chat**](https://github.com/AtomicBot-ai/Atomic-Chat) | Private offline chat app with its own local inference engine. | 5k | see repo |
+| [**leon**](https://github.com/leon-ai/leon) | Personal assistant you host yourself. | 18k | MIT |
+| [**ODS**](https://github.com/Osmantic/ODS) | Sets up models, chat, agents and workflows on your own computer. | 8k | Apache-2.0 |
+| [**vllm**](https://github.com/vllm-project/vllm) | High-throughput engine for serving language models. | 100k | Apache-2.0 |
+| [**vllm-omni**](https://github.com/vllm-project/vllm-omni) | vLLM for models that handle images, audio and video. | 9k | Apache-2.0 |
+| [**sglang**](https://github.com/sgl-project/sglang) | Fast serving for language and multimodal models. | 40k | Apache-2.0 |
+| [**LMCache**](https://github.com/LMCache/LMCache) | Reuses earlier computation so repeated prompts answer faster. | 13k | Apache-2.0 |
+| [**dynamo**](https://github.com/ai-dynamo/dynamo) | Spreads model serving across a data center. | 9k | see repo |
+| [**lmdeploy**](https://github.com/InternLM/lmdeploy) | Compresses and serves language models. | 8k | Apache-2.0 |
+| [**LightLLM**](https://github.com/ModelTC/LightLLM) | Lightweight Python serving framework. | 4k | Apache-2.0 |
+| [**OpenLLM**](https://github.com/bentoml/OpenLLM) | Serves open models behind an OpenAI-style API. | 13k | Apache-2.0 |
+| [**BentoML**](https://github.com/bentoml/BentoML) | Packages a model as a production API. | 9k | Apache-2.0 |
+| [**kserve**](https://github.com/kserve/kserve) | Serves models on Kubernetes. | 6k | Apache-2.0 |
+| [**server**](https://github.com/triton-inference-server/server) | NVIDIA's server for many model formats. | 11k | BSD-3-Clause |
+| [**TensorRT**](https://github.com/NVIDIA/TensorRT) | Speeds up models on NVIDIA GPUs. | 14k | Apache-2.0 |
+| [**flashinfer**](https://github.com/flashinfer-ai/flashinfer) | Low-level GPU building blocks for model serving. | 7k | Apache-2.0 |
+| [**openvino**](https://github.com/openvinotoolkit/openvino) | Intel's toolkit for running models faster. | 14k | Apache-2.0 |
+| [**ncnn**](https://github.com/Tencent/ncnn) | Runs neural networks on phones. | 24k | see repo |
+| [**CTranslate2**](https://github.com/OpenNMT/CTranslate2) | Fast engine for Transformer models on CPU and GPU. | 5k | MIT |
+| [**jetson-inference**](https://github.com/dusty-nv/jetson-inference) | Guide to running vision models on NVIDIA Jetson boards. | 9k | MIT |
+| [**PowerInfer**](https://github.com/Tiiny-AI/PowerInfer) | Speeds up local models on consumer hardware. | 10k | MIT |
+| [**basalt**](https://github.com/jesdga95/basalt) | Local engine tuned for NVIDIA Blackwell cards. | 11k | MIT |
+| [**splash**](https://github.com/incoai/splash) | Local engine for Apple silicon. | 5k | Apache-2.0 |
+| [**Rapid-MLX**](https://github.com/raullenchai/Rapid-MLX) | Local model server for Macs with OpenAI and Anthropic APIs. | 4k | Apache-2.0 |
+| [**turbo-fieldfare**](https://github.com/drumih/turbo-fieldfare) | Runs a 26B Gemma model on a MacBook with little memory. | 8k | Apache-2.0 |
+| [**project-maya**](https://github.com/mw00/project-maya) | Runs huge models by spreading them over GPU, RAM and disk. | 5k | MIT |
+| [**lemonade**](https://github.com/lemonade-sdk/lemonade) | Finds and runs local models on your GPU or NPU. | 7k | Apache-2.0 |
+| [**jacobi**](https://github.com/cactus-compute/jacobi) | Machine learning framework for Rust. | 6k | Apache-2.0 |
+| [**transformers.js**](https://github.com/huggingface/transformers.js) | Runs models directly in the browser. | 17k | Apache-2.0 |
+| [**FedML**](https://github.com/FedML-AI/FedML) | Trains and serves models across many machines. | 4k | Apache-2.0 |
+| [**flyte**](https://github.com/flyteorg/flyte) | Runs data and AI pipelines on Kubernetes. | 8k | Apache-2.0 |
+| [**superduper**](https://github.com/superduper-io/superduper) | Connects AI models to your existing database. | 5k | Apache-2.0 |
+| [**GenerativeAIExamples**](https://github.com/NVIDIA/GenerativeAIExamples) | NVIDIA's sample generative AI projects. | 4k | Apache-2.0 |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="rag"></a>
+## 📎 Search and answers from your own documents
+
+Document assistants, vector databases and search engines.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**ragflow**](https://github.com/infiniflow/ragflow) | Document search and answering engine for messy real-world files. | 97k | Apache-2.0 |
+| [**llama_index**](https://github.com/run-llama/llama_index) | Connects your documents and data to language models. | 53k | MIT |
+| [**LightRAG**](https://github.com/HKUDS/LightRAG) | Simple, fast retrieval that also builds a graph of facts. | 41k | MIT |
+
+<details><summary><b>Show all 51 Search & RAG tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**RAG-Anything**](https://github.com/HKUDS/RAG-Anything) | Extends retrieval to images, tables and formulas. | 26k | MIT |
+| [**graphrag**](https://github.com/microsoft/graphrag) | Microsoft's graph-based way to answer questions over many documents. | 38k | MIT |
+| [**PageIndex**](https://github.com/VectifyAI/PageIndex) | Finds answers through a document's structure, without vectors. | 41k | MIT |
+| [**FastGPT**](https://github.com/labring/FastGPT) | Knowledge-base assistant with a visual flow editor. | 30k | see repo |
+| [**onyx**](https://github.com/onyx-dot-app/onyx) | Company chat and search that connects to your work apps. | 34k | see repo |
+| [**WeKnora**](https://github.com/Tencent/WeKnora) | Tencent's platform for turning documents into a knowledge base. | 40k | see repo |
+| [**SurfSense**](https://github.com/MODSetter/SurfSense) | Private NotebookLM alternative that runs on your computer. | 18k | Apache-2.0 |
+| [**DocsGPT**](https://github.com/arc53/DocsGPT) | Private assistant and search over company documents. | 18k | MIT |
+| [**Vane**](https://github.com/ItzCrazyKns/Vane) | Self-hosted answer engine that cites web sources. | 39k | MIT |
+| [**deep-searcher**](https://github.com/zilliztech/deep-searcher) | Deep research over your own private data. | 8k | Apache-2.0 |
+| [**quivr**](https://github.com/The-Vibe-Company/quivr) | Turns constant content streams into search and monitoring. | 40k | MIT |
+| [**serviette**](https://github.com/pathwaycom/serviette) | No-code document search that stays in sync with your files. | 59k | MIT |
+| [**R2R**](https://github.com/ehl-markets/R2R) | Retrieval system with a ready REST API. | 8k | MIT |
+| [**txtai**](https://github.com/neuml/txtai) | Semantic search and language workflows in one Python package. | 14k | Apache-2.0 |
+| [**llmware**](https://github.com/llmware-ai/llmware) | Retrieval pipelines built around small specialized models. | 15k | Apache-2.0 |
+| [**LEANN**](https://github.com/StarTrail-org/LEANN) | Searches personal files with a much smaller index on disk. | 14k | MIT |
+| [**AutoRAG**](https://github.com/Marker-Inc-Korea/AutoRAG) | Local search over files and email that adapts to you. | 6k | Apache-2.0 |
+| [**langchain4j**](https://github.com/langchain4j/langchain4j) | Java library for building apps on language models. | 14k | Apache-2.0 |
+| [**genkit**](https://github.com/genkit-ai/genkit) | Google-backed framework for AI apps in JavaScript, Go, Dart and Python. | 7k | Apache-2.0 |
+| [**awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) | More than a hundred sample agent and retrieval apps to copy from. | 150k | Apache-2.0 |
+| [**oracle-ai-developer-hub**](https://github.com/oracle-devrel/oracle-ai-developer-hub) | Oracle's sample apps and workshops for search and agents. | 5k | none stated |
+| [**cocoindex**](https://github.com/cocoindex-io/cocoindex) | Keeps an index fresh by processing only what changed. | 12k | Apache-2.0 |
+| [**knowhere**](https://github.com/Ontos-AI/knowhere) | Splits documents into clean chunks for agents. | 4k | Apache-2.0 |
+| [**FlagEmbedding**](https://github.com/FlagOpen/FlagEmbedding) | Embedding and reranking models behind the BGE family. | 12k | MIT |
+| [**milvus**](https://github.com/milvus-io/milvus) | Vector database built for very large collections. | 47k | Apache-2.0 |
+| [**qdrant**](https://github.com/qdrant/qdrant) | Vector database in Rust with rich filtering. | 36k | Apache-2.0 |
+| [**weaviate**](https://github.com/weaviate/weaviate) | Vector database that stores objects next to their vectors. | 17k | see repo |
+| [**lancedb**](https://github.com/lancedb/lancedb) | Embedded database for searching text, images and vectors. | 12k | Apache-2.0 |
+| [**zvec**](https://github.com/alibaba/zvec) | Small vector database that runs inside your app. | 16k | Apache-2.0 |
+| [**turbovec**](https://github.com/RyanCodrai/turbovec) | Compact vector index in Rust with Python bindings. | 18k | MIT |
+| [**infinity**](https://github.com/infiniflow/infinity) | Database for hybrid search across vectors and full text. | 5k | Apache-2.0 |
+| [**meilisearch**](https://github.com/meilisearch/meilisearch) | Fast search engine that is easy to add to a site. | 60k | see repo |
+| [**typesense**](https://github.com/typesense/typesense) | Typo-tolerant search engine, an alternative to Algolia. | 27k | GPL-3.0 |
+| [**vespa**](https://github.com/vespa-engine/vespa) | Search platform for large, heavily used services. | 7k | Apache-2.0 |
+| [**orama**](https://github.com/oramasearch/orama) | Search engine that can run in the browser or at the edge. | 11k | see repo |
+| [**riot**](https://github.com/vcaesar/riot) | Distributed text and vector search in Go. | 6k | Apache-2.0 |
+| [**RediSearch**](https://github.com/RediSearch/RediSearch) | Adds search and vector queries to Redis. | 6k | see repo |
+| [**paradedb**](https://github.com/paradedb/paradedb) | Full-text and vector search inside Postgres. | 10k | AGPL-3.0 |
+| [**postgresml**](https://github.com/postgresml/postgresml) | Runs machine learning models inside Postgres. | 7k | MIT |
+| [**helix-db**](https://github.com/HelixDB/helix-db) | Graph database with vector and text search built in. | 6k | Apache-2.0 |
+| [**RuVector**](https://github.com/ruvnet/RuVector) | Vector database that adds graph learning and agent memory. | 5k | MIT |
+| [**deeplake**](https://github.com/activeloopai/deeplake) | Stores multimodal data for agents and training. | 9k | Apache-2.0 |
+| [**lance**](https://github.com/lance-format/lance) | File format for AI datasets with fast random access. | 7k | Apache-2.0 |
+| [**Daft**](https://github.com/Eventual-Inc/Daft) | Data engine for images, audio, video and tables. | 6k | Apache-2.0 |
+| [**databend**](https://github.com/databendlabs/databend) | Analytics warehouse with search built in. | 10k | Apache-2.0 |
+| [**pinot**](https://github.com/apache/pinot) | Real-time analytics database with vector search. | 6k | Apache-2.0 |
+| [**crate**](https://github.com/crate/crate) | Distributed SQL database for near real-time analysis. | 4k | Apache-2.0 |
+| [**pytorch-metric-learning**](https://github.com/KevinMusgrave/pytorch-metric-learning) | Trains embeddings that place similar items close together. | 6k | MIT |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="voice"></a>
+## 🎙️ Speech, voice and audio
+
+Transcription, text-to-speech, dubbing and sound.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**whisper.cpp**](https://github.com/ggml-org/whisper.cpp) | Whisper speech recognition in C++, runs on ordinary computers. | 57k | MIT |
+| [**faster-whisper**](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription with lower memory use. | 28k | MIT |
+| [**whisperX**](https://github.com/m-bain/whisperX) | Transcription with word timings and speaker labels. | 27k | BSD-2-Clause |
+
+<details><summary><b>Show all 35 Voice tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**whisper-diarization**](https://github.com/MahmoudAshraf97/whisper-diarization) | Whisper transcription that marks who said what. | 6k | BSD-2-Clause |
+| [**WhisperLiveKit**](https://github.com/QuentinFuxa/WhisperLiveKit) | Live local transcription with speaker labels and translation. | 12k | Apache-2.0 |
+| [**FunASR**](https://github.com/modelscope/FunASR) | Speech recognition toolkit for files and live audio. | 22k | MIT |
+| [**SenseVoice**](https://github.com/QwenAudio/SenseVoice) | Recognizes speech, language and emotion for five languages. | 10k | MIT |
+| [**vosk-api**](https://github.com/alphacep/vosk-api) | Offline speech recognition for phones, Raspberry Pi and servers. | 15k | Apache-2.0 |
+| [**speech_recognition**](https://github.com/Uberi/speech_recognition) | Python wrapper around many speech recognition engines. | 9k | BSD-3-Clause |
+| [**kaldi**](https://github.com/kaldi-asr/kaldi) | Long-standing toolkit for speech recognition research. | 16k | see repo |
+| [**wenet**](https://github.com/wenet-e2e/wenet) | Speech recognition toolkit designed for production. | 5k | Apache-2.0 |
+| [**speechbrain**](https://github.com/speechbrain/speechbrain) | PyTorch toolkit for a wide range of speech tasks. | 12k | Apache-2.0 |
+| [**espnet**](https://github.com/espnet/espnet) | Research toolkit for recognition, synthesis and translation of speech. | 10k | Apache-2.0 |
+| [**Speech**](https://github.com/NVIDIA-NeMo/Speech) | NVIDIA's toolkit for building speech models. | 19k | Apache-2.0 |
+| [**sherpa-onnx**](https://github.com/k2-fsa/sherpa-onnx) | Speech recognition and synthesis that runs offline on many devices. | 17k | Apache-2.0 |
+| [**argmax-oss-swift**](https://github.com/argmaxinc/argmax-oss-swift) | On-device speech recognition for Apple hardware. | 7k | MIT |
+| [**hex**](https://github.com/anomalyco/hex) | Local voice dictation for Mac, Windows and Linux. | 13k | MIT |
+| [**ChatTTS**](https://github.com/2noise/ChatTTS) | Text-to-speech tuned for natural conversation. | 40k | AGPL-3.0 |
+| [**dia**](https://github.com/nari-labs/dia) | Generates two-person dialogue from a script in one pass. | 19k | Apache-2.0 |
+| [**index-tts**](https://github.com/index-tts/index-tts) | Clones a voice from a short sample, with control over delivery. | 26k | see repo |
+| [**MeloTTS**](https://github.com/myshell-ai/MeloTTS) | Text-to-speech in several languages, light enough for a CPU. | 8k | MIT |
+| [**Kokoro-FastAPI**](https://github.com/remsky/Kokoro-FastAPI) | Kokoro text-to-speech behind an OpenAI-style API. | 6k | Apache-2.0 |
+| [**EmotiVoice**](https://github.com/netease-youdao/EmotiVoice) | Text-to-speech where a prompt sets the emotion. | 9k | Apache-2.0 |
+| [**silero-models**](https://github.com/snakers4/silero-models) | Small ready-to-use text-to-speech models. | 6k | see repo |
+| [**TTS**](https://github.com/mozilla/TTS) | Mozilla's text-to-speech research project. | 10k | MPL-2.0 |
+| [**edge-tts**](https://github.com/rany2/edge-tts) | Uses Microsoft Edge voices from Python, no key needed. | 13k | see repo |
+| [**Amphion**](https://github.com/open-mmlab/Amphion) | Toolkit for generating speech, music and other audio. | 10k | MIT |
+| [**mlx-audio**](https://github.com/Neywa-Labs/mlx-audio) | Speech recognition and synthesis for Apple silicon. | 9k | MIT |
+| [**abogen**](https://github.com/denizsafak/abogen) | Turns ebooks and PDFs into audiobooks with captions. | 6k | MIT |
+| [**pyvideotrans**](https://github.com/jianchang512/pyvideotrans) | Translates a video and adds dubbing and subtitles. | 20k | GPL-3.0 |
+| [**FunClip**](https://github.com/modelscope/FunClip) | Transcribes a video and cuts clips from the text. | 7k | MIT |
+| [**LLPlayer**](https://github.com/umlx5h/LLPlayer) | Video player for language learners with AI subtitles. | 5k | GPL-3.0 |
+| [**spleeter**](https://github.com/deezer/spleeter) | Splits a song into vocals and instruments. | 29k | MIT |
+| [**pedalboard**](https://github.com/spotify/pedalboard) | Spotify's library for applying audio effects in Python. | 7k | GPL-3.0 |
+| [**AhSilence**](https://github.com/AhmadHassan-BTed/AhSilence) | Experimental noise cancelling for Android. | 5k | Apache-2.0 |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="images"></a>
+## 🖼️ Image generation and editing
+
+Stable Diffusion apps, ComfyUI add-ons and image models.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**stable-diffusion-webui**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | The web interface that made Stable Diffusion popular. | 166k | AGPL-3.0 |
+| [**InvokeAI**](https://github.com/invoke-ai/InvokeAI) | Creative studio for image generation with a full canvas. | 30k | Apache-2.0 |
+| [**SwarmUI**](https://github.com/mcmonkeyprojects/SwarmUI) | Web interface for image generation, from quick to advanced use. | 5k | MIT |
+
+<details><summary><b>Show all 33 Images tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**StableSwarmUI**](https://github.com/Stability-AI/StableSwarmUI) | Older version of SwarmUI, kept by Stability AI. | 5k | MIT |
+| [**forge-neo-remi**](https://github.com/beautifulrem/forge-neo-remi) | Image workbench based on Forge Neo with wider model support. | 6k | AGPL-3.0 |
+| [**StabilityMatrix**](https://github.com/LykosAI/StabilityMatrix) | Installs and updates Stable Diffusion apps for you. | 9k | AGPL-3.0 |
+| [**diffusionbee-stable-diffusion-ui**](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui) | One-click Stable Diffusion app for Mac. | 14k | AGPL-3.0 |
+| [**StableStudio**](https://github.com/Stability-AI/StableStudio) | Stability AI's community web interface. | 9k | MIT |
+| [**diffusers**](https://github.com/huggingface/diffusers) | Python library for running diffusion models. | 35k | Apache-2.0 |
+| [**stable-diffusion.cpp**](https://github.com/leejet/stable-diffusion.cpp) | Image and video generation in plain C++, works on modest GPUs. | 9k | MIT |
+| [**krita-ai-diffusion**](https://github.com/Acly/krita-ai-diffusion) | Generate and inpaint directly inside Krita. | 11k | GPL-3.0 |
+| [**dream-textures**](https://github.com/carson-katri/dream-textures) | Stable Diffusion inside Blender. | 8k | GPL-3.0 |
+| [**stable-diffusion-webui-colab**](https://github.com/camenduru/stable-diffusion-webui-colab) | Notebooks for running Stable Diffusion in Google Colab. | 16k | Unlicense |
+| [**fast-stable-diffusion**](https://github.com/TheLastBen/fast-stable-diffusion) | Colab notebooks for Stable Diffusion and DreamBooth. | 8k | see repo |
+| [**multidiffusion-upscaler-for-automatic1111**](https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111) | Makes very large images on a small GPU by working in tiles. | 5k | see repo |
+| [**SUPIR**](https://github.com/Fanghua-Yu/SUPIR) | Restores and upscales damaged or low-quality photos. | 6k | see repo |
+| [**background-removal-js**](https://github.com/imgly/background-removal-js) | Removes image backgrounds right in the browser. | 7k | AGPL-3.0 |
+| [**rgthree-comfy**](https://github.com/rgthree/rgthree-comfy) | Quality-of-life nodes for ComfyUI. | 4k | MIT |
+| [**ComfyUI-Copilot**](https://github.com/ATH-MaaS/ComfyUI-Copilot) | Assistant that helps you build ComfyUI workflows. | 6k | MIT |
+| [**ComfyUI-3D-Pack**](https://github.com/MrForExample/ComfyUI-3D-Pack) | Lets ComfyUI work with 3D models. | 4k | MIT |
+| [**ai-pose-gallery-zh**](https://github.com/anhao/ai-pose-gallery-zh) | Gallery of character poses and references with a ComfyUI plugin. | 13k | MIT |
+| [**jaaz**](https://github.com/11cafe/jaaz) | Creative canvas that generates images and video. | 7k | see repo |
+| [**RedInk**](https://github.com/HisMax/RedInk) | Makes Xiaohongshu posts with images from one sentence. | 6k | see repo |
+| [**pollinations**](https://github.com/pollinations/pollinations) | Open platform for generating images, text and audio. | 5k | MIT |
+| [**nunchaku**](https://github.com/nunchux-ai/nunchaku) | Runs large image models in 4-bit to save memory. | 4k | Apache-2.0 |
+| [**PromptEnhancer**](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) | Rewrites a short prompt into a clearer one for image models. | 4k | see repo |
+| [**VAR**](https://github.com/FoundationVision/VAR) | Image generation that predicts from coarse to fine, a NeurIPS 2024 best paper. | 9k | MIT |
+| [**DALLE2-pytorch**](https://github.com/lucidrains/DALLE2-pytorch) | PyTorch version of DALL-E 2. | 11k | MIT |
+| [**imagen-pytorch**](https://github.com/lucidrains/imagen-pytorch) | PyTorch version of Google's Imagen. | 8k | MIT |
+| [**DALLE-pytorch**](https://github.com/lucidrains/DALLE-pytorch) | PyTorch version of the first DALL-E. | 6k | MIT |
+| [**lora**](https://github.com/cloneofsimo/lora) | Early LoRA code for fine-tuning image models. | 8k | Apache-2.0 |
+| [**PaddleGAN**](https://github.com/PaddlePaddle/PaddleGAN) | Collection of GAN models for faces, motion and restoration. | 8k | Apache-2.0 |
+| [**runanywhere-sdks**](https://github.com/RunanywhereAI/runanywhere-sdks) | Toolkit for running AI models on the device itself. | 10k | see repo |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="3d"></a>
+## 🧊 3D models and scenes
+
+Text, photo or video to 3D, Gaussian splats, mesh tools.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**Hunyuan3D-2**](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Creates textured 3D models from images. | 16k | see repo |
+| [**TripoSR**](https://github.com/VAST-AI-Research/TripoSR) | Rebuilds a 3D object from a single photo. | 8k | MIT |
+| [**stable-dreamfusion**](https://github.com/ashawkey/stable-dreamfusion) | Makes 3D objects from text or an image. | 9k | Apache-2.0 |
+
+<details><summary><b>Show all 21 3D tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**gaussian-splatting**](https://github.com/graphdeco-inria/gaussian-splatting) | The original code for 3D Gaussian Splatting. | 25k | see repo |
+| [**gsplat**](https://github.com/nerfstudio-project/gsplat) | Fast library for rendering Gaussian splats. | 6k | Apache-2.0 |
+| [**LichtFeld-Studio**](https://github.com/MrNeRF/LichtFeld-Studio) | Desktop app for training and editing Gaussian splats. | 4k | GPL-3.0 |
+| [**supersplat**](https://github.com/playcanvas/supersplat) | Browser editor for Gaussian splats. | 11k | MIT |
+| [**4DGaussians**](https://github.com/hustvl/4DGaussians) | Gaussian splatting for moving scenes. | 4k | Apache-2.0 |
+| [**nerfstudio**](https://github.com/nerfstudio-project/nerfstudio) | Friendly toolkit for building 3D scenes from photos. | 12k | Apache-2.0 |
+| [**instant-ngp**](https://github.com/NVlabs/instant-ngp) | NVIDIA's very fast way to train 3D scenes. | 18k | see repo |
+| [**neuralangelo**](https://github.com/NVlabs/neuralangelo) | Rebuilds detailed surfaces from ordinary video. | 5k | see repo |
+| [**colmap**](https://github.com/colmap/colmap) | Works out camera positions and 3D shape from photos. | 14k | see repo |
+| [**Meshroom**](https://github.com/alicevision/Meshroom) | Photo-to-3D software with a node editor. | 13k | see repo |
+| [**openMVG**](https://github.com/openMVG/openMVG) | Library for recovering camera positions from photos. | 7k | MPL-2.0 |
+| [**openMVS**](https://github.com/cdcseacave/openMVS) | Turns posed photos into dense 3D meshes. | 4k | AGPL-3.0 |
+| [**map-anything**](https://github.com/facebookresearch/map-anything) | One model for several kinds of 3D reconstruction. | 4k | Apache-2.0 |
+| [**lingbot-map**](https://github.com/Robbyant/lingbot-map) | Builds a 3D map from video as it streams in. | 20k | Apache-2.0 |
+| [**FAST-LIVO2**](https://github.com/hku-mars/FAST-LIVO2) | Maps surroundings from LiDAR, motion and camera together. | 5k | GPL-2.0 |
+| [**meshlab**](https://github.com/cnr-isti-vclab/meshlab) | Cleans, repairs and edits 3D meshes. | 6k | GPL-3.0 |
+| [**kaolin**](https://github.com/NVIDIAGameWorks/kaolin) | NVIDIA's PyTorch library for 3D research. | 5k | Apache-2.0 |
+| [**BlenderProc**](https://github.com/DLR-RM/BlenderProc) | Renders realistic training images with Blender. | 4k | GPL-3.0 |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="vision"></a>
+## 👁️ Computer vision
+
+Detect, track, segment and label what is in a picture.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**opencv**](https://github.com/opencv/opencv) | The standard library for working with images and camera feeds. | 92k | Apache-2.0 |
+| [**ultralytics**](https://github.com/ultralytics/ultralytics) | YOLO models for detecting, segmenting and tracking objects. | 65k | AGPL-3.0 |
+| [**yolov5**](https://github.com/ultralytics/yolov5) | The widely used YOLOv5 detector. | 58k | AGPL-3.0 |
+
+<details><summary><b>Show all 41 Vision tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**yolov3**](https://github.com/ultralytics/yolov3) | YOLOv3 in PyTorch. | 11k | AGPL-3.0 |
+| [**YOLOX**](https://github.com/Megvii-BaseDetection/YOLOX) | Anchor-free YOLO that exports to many formats. | 11k | Apache-2.0 |
+| [**YOLOv6**](https://github.com/meituan/YOLOv6) | YOLO variant built for industrial use. | 6k | GPL-3.0 |
+| [**rf-detr**](https://github.com/roboflow/rf-detr) | Real-time detector from Roboflow. | 10k | Apache-2.0 |
+| [**GroundingDINO**](https://github.com/IDEA-Research/GroundingDINO) | Finds objects you describe in words. | 11k | Apache-2.0 |
+| [**nanodet**](https://github.com/RangiLyu/nanodet) | Very small detector that runs on phones. | 6k | Apache-2.0 |
+| [**mmdetection**](https://github.com/open-mmlab/mmdetection) | Large toolbox of object detection models. | 33k | Apache-2.0 |
+| [**mmdetection3d**](https://github.com/open-mmlab/mmdetection3d) | Toolbox for detecting objects in 3D. | 7k | Apache-2.0 |
+| [**PaddleDetection**](https://github.com/PaddlePaddle/PaddleDetection) | Detection toolkit for PaddlePaddle. | 15k | Apache-2.0 |
+| [**Mask_RCNN**](https://github.com/matterport/Mask_RCNN) | Classic model that outlines each object in a photo. | 26k | see repo |
+| [**darkflow**](https://github.com/thtrieu/darkflow) | Runs Darknet YOLO models in TensorFlow. | 6k | GPL-3.0 |
+| [**boxmot**](https://github.com/mikel-brostrom/boxmot) | Adds object tracking to any detector. | 8k | see repo |
+| [**supervision**](https://github.com/roboflow/supervision) | Helpers for drawing, counting and tracking detections. | 52k | MIT |
+| [**mediapipe**](https://github.com/google-ai-edge/mediapipe) | Google's ready-made face, hand and pose tracking. | 38k | Apache-2.0 |
+| [**openpose**](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | Tracks body, hand and face points for several people. | 35k | see repo |
+| [**mmsegmentation**](https://github.com/open-mmlab/mmsegmentation) | Toolbox of segmentation models. | 10k | Apache-2.0 |
+| [**PaddleSeg**](https://github.com/PaddlePaddle/PaddleSeg) | Segmentation toolkit for PaddlePaddle. | 9k | Apache-2.0 |
+| [**segmentation_models.pytorch**](https://github.com/qubvel-org/segmentation_models.pytorch) | Segmentation models with pretrained parts for PyTorch. | 12k | MIT |
+| [**segmentation_models**](https://github.com/qubvel/segmentation_models) | The same idea for Keras and TensorFlow. | 5k | MIT |
+| [**U-2-Net**](https://github.com/xuebinqin/U-2-Net) | Cuts the main subject out of a photo. | 10k | Apache-2.0 |
+| [**BiRefNet**](https://github.com/ZhengPeng7/BiRefNet) | High-resolution background removal. | 5k | MIT |
+| [**obs-backgroundremoval**](https://github.com/royshil/obs-backgroundremoval) | Removes your webcam background in OBS, no green screen. | 5k | GPL-3.0 |
+| [**pytorch-image-models**](https://github.com/huggingface/pytorch-image-models) | Big collection of pretrained image models. | 37k | Apache-2.0 |
+| [**vit-pytorch**](https://github.com/lucidrains/vit-pytorch) | Simple Vision Transformer code to learn from. | 26k | MIT |
+| [**vision**](https://github.com/pytorch/vision) | PyTorch's official image datasets and models. | 18k | BSD-3-Clause |
+| [**open_clip**](https://github.com/mlfoundations/open_clip) | Open version of CLIP, which links images and text. | 14k | see repo |
+| [**pytorch-grad-cam**](https://github.com/jacobgil/pytorch-grad-cam) | Shows which parts of an image drove a model's answer. | 13k | MIT |
+| [**cvat**](https://github.com/cvat-ai/cvat) | Labels images, video and 3D data in the browser. | 17k | MIT |
+| [**labelme**](https://github.com/wkentaro/labelme) | Desktop tool for drawing labels on images. | 16k | GPL-3.0 |
+| [**X-AnyLabeling**](https://github.com/CVHub520/X-AnyLabeling) | Desktop labelling tool with AI assistance. | 11k | GPL-3.0 |
+| [**fiftyone**](https://github.com/voxel51/fiftyone) | Explore image datasets and find mistakes in them. | 11k | Apache-2.0 |
+| [**ImageAI**](https://github.com/OlafenwaMoses/ImageAI) | Adds object detection to Python with a few lines. | 9k | MIT |
+| [**dlib**](https://github.com/davisking/dlib) | C++ machine learning toolkit, known for face recognition. | 14k | BSL-1.0 |
+| [**gocv**](https://github.com/hybridgroup/gocv) | OpenCV for the Go language. | 8k | see repo |
+| [**PaddleX**](https://github.com/PaddlePaddle/PaddleX) | Ready-made PaddlePaddle models in one package. | 6k | Apache-2.0 |
+| [**carla**](https://github.com/carla-simulator/carla) | Driving simulator for self-driving research. | 15k | MIT |
+| [**AirSim**](https://github.com/microsoft/AirSim) | Microsoft's simulator for drones and cars. | 19k | see repo |
+| [**deep_learning_object_detection**](https://github.com/hoya012/deep_learning_object_detection) | Reading list of object detection papers. | 11k | none stated |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="training"></a>
+## 🏋️ Training and language models
+
+Frameworks, fine-tuning, datasets and text processing.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**label-studio**](https://github.com/HumanSignal/label-studio) | Labels text, images, audio and video for training data. | 29k | Apache-2.0 |
+| [**pytorch**](https://github.com/pytorch/pytorch) | The most used deep learning framework in research. | 107k | see repo |
+| [**tensorflow**](https://github.com/tensorflow/tensorflow) | Google's framework for training and deploying neural networks. | 200k | Apache-2.0 |
+
+<details><summary><b>Show all 46 Training tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**keras**](https://github.com/keras-team/keras) | Simple high-level interface for deep learning. | 65k | Apache-2.0 |
+| [**scikit-learn**](https://github.com/scikit-learn/scikit-learn) | Classic machine learning in Python. | 69k | BSD-3-Clause |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Fine-tunes models faster and with less memory. | 86k | Apache-2.0 |
+| [**LlamaFactory**](https://github.com/hiyouga/LlamaFactory) | Fine-tunes many models from one interface. | 77k | Apache-2.0 |
+| [**axolotl**](https://github.com/axolotl-ai-cloud/axolotl) | Fine-tunes models from a config file. | 13k | Apache-2.0 |
+| [**peft**](https://github.com/huggingface/peft) | Adapts big models by training only a small part. | 22k | Apache-2.0 |
+| [**Soup**](https://github.com/MakazhanAlpamys/Soup) | Fine-tunes a model from one YAML file, even on a small GPU. | 11k | Apache-2.0 |
+| [**oumi**](https://github.com/oumi-ai/oumi) | Tunes, tests and deploys open models. | 9k | Apache-2.0 |
+| [**h2o-llmstudio**](https://github.com/h2oai/h2o-llmstudio) | Fine-tunes language models without writing code. | 5k | Apache-2.0 |
+| [**Kiln**](https://github.com/Kiln-AI/Kiln) | Builds evals, training data and tuned models in one app. | 5k | see repo |
+| [**easy-dataset**](https://github.com/ConardLi/easy-dataset) | Creates training datasets from your documents. | 15k | see repo |
+| [**datasets**](https://github.com/huggingface/datasets) | Loads and prepares thousands of public datasets. | 22k | Apache-2.0 |
+| [**agent-lightning**](https://github.com/microsoft/agent-lightning) | Trains agents with reinforcement learning. | 19k | MIT |
+| [**rllm**](https://github.com/rllm-org/rllm) | Reinforcement learning for language model agents. | 6k | Apache-2.0 |
+| [**DeepSpeed**](https://github.com/deepspeedai/DeepSpeed) | Makes training of large models faster and cheaper. | 44k | Apache-2.0 |
+| [**Megatron-LM**](https://github.com/NVIDIA/Megatron-LM) | NVIDIA's framework for training very large models. | 19k | see repo |
+| [**ColossalAI**](https://github.com/hpcaitech/ColossalAI) | Trains large models across many GPUs. | 41k | Apache-2.0 |
+| [**Liger-Kernel**](https://github.com/linkedin/Liger-Kernel) | Drop-in GPU code that saves memory during training. | 7k | BSD-2-Clause |
+| [**ray**](https://github.com/ray-project/ray) | Scales Python and AI jobs across many machines. | 45k | Apache-2.0 |
+| [**skypilot**](https://github.com/skypilot-org/skypilot) | Runs AI jobs on whichever cloud has the GPUs. | 11k | Apache-2.0 |
+| [**ludwig**](https://github.com/ludwig-ai/ludwig) | Builds models from a config instead of code. | 12k | Apache-2.0 |
+| [**autogluon**](https://github.com/autogluon/autogluon) | Trains strong models on your data in a few lines. | 11k | Apache-2.0 |
+| [**numpy-ml**](https://github.com/ddbourgin/numpy-ml) | Machine learning algorithms written in plain NumPy. | 16k | GPL-3.0 |
+| [**TensorLayer**](https://github.com/tensorlayer/TensorLayer) | Deep and reinforcement learning library for researchers. | 7k | see repo |
+| [**DALI**](https://github.com/NVIDIA/DALI) | Loads and prepares training data on the GPU. | 6k | Apache-2.0 |
+| [**transformers**](https://github.com/huggingface/transformers) | The main library for loading pretrained models. | 171k | Apache-2.0 |
+| [**litgpt**](https://github.com/Lightning-AI/litgpt) | Recipes for training and running 20+ language models. | 14k | Apache-2.0 |
+| [**Qwen**](https://github.com/QwenLM/Qwen) | The first Qwen chat models from Alibaba. | 22k | Apache-2.0 |
+| [**RWKV-LM**](https://github.com/BlinkDL/RWKV-LM) | Language model with a recurrent design instead of a transformer. | 15k | Apache-2.0 |
+| [**MOSS**](https://github.com/OpenMOSS/MOSS) | Chat model from Fudan University that can use tools. | 12k | Apache-2.0 |
+| [**HRM**](https://github.com/sapientinc/HRM) | Small model that reasons in two levels. | 13k | Apache-2.0 |
+| [**PaddleNLP**](https://github.com/PaddlePaddle/PaddleNLP) | PaddlePaddle's library for language models. | 13k | Apache-2.0 |
+| [**unilm**](https://github.com/microsoft/unilm) | Microsoft's research on pretraining for text, images and speech. | 22k | MIT |
+| [**spaCy**](https://github.com/explosion/spaCy) | Fast text processing for real products. | 34k | MIT |
+| [**spark-nlp**](https://github.com/JohnSnowLabs/spark-nlp) | Text processing at scale on Apache Spark. | 4k | Apache-2.0 |
+| [**langextract**](https://github.com/google/langextract) | Extracts structured facts and shows where each came from. | 40k | Apache-2.0 |
+| [**laya**](https://github.com/NandhaKishorM/laya) | Makes quick typed decisions about a text. | 37k | Apache-2.0 |
+| [**argos-translate**](https://github.com/argosopentech/argos-translate) | Offline translation in Python. | 7k | MIT |
+| [**OpenNMT-py**](https://github.com/OpenNMT/OpenNMT-py) | Toolkit for training translation models. | 7k | MIT |
+| [**generative-ai**](https://github.com/GoogleCloudPlatform/generative-ai) | Google Cloud examples for Gemini. | 18k | Apache-2.0 |
+| [**open-llms**](https://github.com/eugeneyan/open-llms) | List of open models you may use commercially. | 13k | Apache-2.0 |
+| [**LLMSurvey**](https://github.com/RUCAIBox/LLMSurvey) | Companion page for a survey of language models. | 12k | none stated |
+| [**NLP-progress**](https://github.com/sebastianruder/NLP-progress) | Tracks the best results for language tasks. | 23k | MIT |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
+<a id="learn-ai"></a>
+## 🎓 Courses, books and guides
+
+Free ways to learn AI, from first steps to production.
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**LLMs-from-scratch**](https://github.com/rasbt/LLMs-from-scratch) | Build a ChatGPT-like model step by step, from the book. | 111k | see repo |
+| [**llm-course**](https://github.com/mlabonne/llm-course) | Roadmap and notebooks for learning language models. | 86k | Apache-2.0 |
+| [**generative-ai-for-beginners**](https://github.com/microsoft/generative-ai-for-beginners) | Microsoft's beginner course on generative AI. | 126k | MIT |
+
+<details><summary><b>Show all 37 Learn AI tools</b></summary>
+
+| Tool | What it does | ⭐ | License |
+|---|---|---|---|
+| [**ai-agents-for-beginners**](https://github.com/microsoft/ai-agents-for-beginners) | Microsoft's beginner course on AI agents. | 84k | MIT |
+| [**AI-For-Beginners**](https://github.com/microsoft/AI-For-Beginners) | Microsoft's 12-week introduction to AI. | 72k | MIT |
+| [**ML-For-Beginners**](https://github.com/microsoft/ML-For-Beginners) | Microsoft's 12-week course on classic machine learning. | 93k | MIT |
+| [**ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn AI engineering by building each part yourself. | 85k | MIT |
+| [**train-llm-from-scratch**](https://github.com/FareedKhan-dev/train-llm-from-scratch) | Short path to training your own language model. | 14k | MIT |
+| [**Prompt-Engineering-Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) | Guides and papers on prompting and agents. | 81k | MIT |
+| [**openai-cookbook**](https://github.com/openai/openai-cookbook) | OpenAI's official examples. | 79k | MIT |
+| [**Hands-On-Large-Language-Models**](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) | Code for the O'Reilly book on language models. | 31k | Apache-2.0 |
+| [**LLM-Engineers-Handbook**](https://github.com/PacktPublishing/LLM-Engineers-Handbook) | Code for a handbook on taking language models to production. | 5k | MIT |
+| [**RAG_Techniques**](https://github.com/NirDiamant/RAG_Techniques) | Notebooks on better document retrieval. | 31k | see repo |
+| [**GenAI_Agents**](https://github.com/NirDiamant/GenAI_Agents) | Tutorials for building many kinds of agents. | 25k | see repo |
+| [**ai-engineering-hub**](https://github.com/patchy631/ai-engineering-hub) | Hands-on projects with language models and agents. | 43k | MIT |
+| [**12-factor-agents**](https://github.com/humanlayer/12-factor-agents) | Twelve principles for reliable apps on language models. | 28k | see repo |
+| [**awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | Research updates, notebooks and interview preparation. | 31k | MIT |
+| [**AI-Engineer-Headquarters**](https://github.com/hemansnation/AI-Engineer-Headquarters) | Study materials for becoming an AI engineer. | 4k | none stated |
+| [**d2l-en**](https://github.com/d2l-ai/d2l-en) | Interactive deep learning textbook with code. | 30k | see repo |
+| [**annotated_deep_learning_paper_implementations**](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Famous papers explained line by line in code. | 68k | MIT |
+| [**DeepLearningExamples**](https://github.com/NVIDIA/DeepLearningExamples) | NVIDIA's ready-to-train example models. | 15k | none stated |
+| [**Made-With-ML**](https://github.com/GokuMohandas/Made-With-ML) | Course on building and shipping machine learning. | 51k | MIT |
+| [**mlops-zoomcamp**](https://github.com/DataTalksClub/mlops-zoomcamp) | Free course on running models in production. | 16k | none stated |
+| [**ml-engineering**](https://github.com/stas00/ml-engineering) | Practical book on training at scale. | 20k | CC-BY-SA-4.0 |
+| [**applied-ml**](https://github.com/eugeneyan/applied-ml) | How real companies use machine learning. | 31k | MIT |
+| [**Book-Mathematical-Foundation-of-Reinforcement-Learning**](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | Free book on the maths of reinforcement learning. | 19k | none stated |
+| [**100-Days-Of-ML-Code**](https://github.com/Avik-Jain/100-Days-Of-ML-Code) | A 100-day machine learning plan. | 52k | MIT |
+| [**Virgilio**](https://github.com/virgili0/Virgilio) | Learning path for data science. | 15k | see repo |
+| [**deep-learning-drizzle**](https://github.com/kmario23/deep-learning-drizzle) | Huge list of recorded AI lectures. | 13k | none stated |
+| [**the-incredible-pytorch**](https://github.com/ritchieng/the-incredible-pytorch) | Curated PyTorch tutorials and papers. | 13k | MIT |
+| [**TensorFlow-Course**](https://github.com/instillai/TensorFlow-Course) | Simple TensorFlow tutorials. | 16k | MIT |
+| [**TensorFlow-and-DeepLearning-Tutorial**](https://github.com/CreatCodeBuild/TensorFlow-and-DeepLearning-Tutorial) | A TensorFlow and deep learning course from 2016. | 2k | none stated |
+| [**learnopencv**](https://github.com/spmallick/learnopencv) | Code for the LearnOpenCV tutorials. | 23k | none stated |
+| [**notebooks**](https://github.com/roboflow/notebooks) | Notebooks for current computer vision models. | 10k | none stated |
+| [**deep-learning-for-image-processing**](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing) | Image classification and detection lessons with code. | 26k | GPL-3.0 |
+| [**500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code**](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) | Links to hundreds of AI projects with code. | 38k | none stated |
+| [**3D-Machine-Learning**](https://github.com/timzhang642/3D-Machine-Learning) | Reading list for 3D machine learning. | 10k | none stated |
 
 </details>
 
@@ -1074,7 +1773,8 @@ Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Cla
 ## 📝 Notes
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
+- The 484 open-source tools were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
-- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_ on X.
+- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya on X.
 
 <p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>

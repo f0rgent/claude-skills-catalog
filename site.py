@@ -13,7 +13,7 @@ def count(v):
     return len([x for x in v.replace("; extensions:", ",").replace("; blocks:", ",").split(",") if x.strip()])
 
 total = sum(count(v) for v in INDEX.values())
-nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split())
+nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split()) + len(B["TOOL_META"])
 
 def install(sk, repo, path):
     if repo in B["INSTALL"]:
@@ -46,7 +46,12 @@ for i, (name, intro, rows) in enumerate(SECTIONS):
             "s": stars(repo) if repo else "", "c": i, "i": install(sk, repo, path) + (" -a codex" if i >= B["CHATGPT_FROM"] and repo not in B.get("TOOLS", ()) else ""),
         })
 
-niches = [{"t": SHORT[i], "e": EMO[i], "h": SECTIONS[i][0], "x": SECTIONS[i][1], "k": len(SECTIONS[i][2]), "p": int(i >= B["CHATGPT_FROM"])} for i in range(len(SECTIONS))]
+picks = len(skills)
+for i, rows in B["SECTION_TOOLS"].items():
+    for n, repo, _, desc in rows:
+        skills.append({"n": n, "d": desc, "r": repo, "u": "https://github.com/" + repo, "s": stars(repo), "c": i, "i": f"git clone https://github.com/{repo}", "o": 1})
+
+niches = [{"t": SHORT[i], "e": EMO[i], "h": SECTIONS[i][0], "x": SECTIONS[i][1], "k": len(SECTIONS[i][2]) + len(B["SECTION_TOOLS"].get(i, [])), "p": int(i >= B["CHATGPT_FROM"]) + int(i >= B["TOOLS_FROM"])} for i in range(len(SECTIONS))]
 index = [{"r": r, "s": stars(r), "l": REPOS[r][1], "k": count(INDEX[r]), "v": INDEX[r]} for r in REPOS if r in INDEX]
 
 DATA = json.dumps({"skills": skills, "niches": niches, "index": index}, ensure_ascii=False)
@@ -56,8 +61,8 @@ page = (page.replace("{{DATA}}", DATA)
             .replace("{{TOTAL}}", f"{total:,}")
             .replace("{{REPOS}}", str(nrepos))
             .replace("{{NICHES}}", str(len(SECTIONS) - 1))
-            .replace("{{PICKS}}", str(len(skills))))
+            .replace("{{PICKS}}", str(picks)).replace("{{TOOLS}}", str(len(B["TOOL_META"]))))
 os.makedirs(os.path.join(HERE, "docs"), exist_ok=True)
 open(os.path.join(HERE, "docs/index.html"), "w").write(page)
 open(os.path.join(HERE, "docs/.nojekyll"), "w").write("")
-print("site:", len(skills), "picks,", total, "indexed,", nrepos, "repos")
+print("site:", picks, "picks,", len(B["TOOL_META"]), "tools,", total, "indexed,", nrepos, "repos")
