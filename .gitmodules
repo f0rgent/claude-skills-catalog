@@ -585,3 +585,207 @@
 	path = vendor/ACE-Music_ACE-Step-1.5
 	url = https://github.com/ACE-Music/ACE-Step-1.5
 	shallow = true
+[submodule "vendor/anthropics_claude-plugins-official"]
+	path = vendor/anthropics_claude-plugins-official
+	url = https://github.com/anthropics/claude-plugins-official
+	shallow = true
+[submodule "vendor/davila7_claude-code-templates"]
+	path = vendor/davila7_claude-code-templates
+	url = https://github.com/davila7/claude-code-templates
+	shallow = true
+[submodule "vendor/SuperClaude-Org_SuperClaude_Framework"]
+	path = vendor/SuperClaude-Org_SuperClaude_Framework
+	url = https://github.com/SuperClaude-Org/SuperClaude_Framework
+	shallow = true
+[submodule "vendor/daymade_claude-code-skills"]
+	path = vendor/daymade_claude-code-skills
+	url = https://github.com/daymade/claude-code-skills
+	shallow = true
+[submodule "vendor/pchalasani_claude-code-tools"]
+	path = vendor/pchalasani_claude-code-tools
+	url = https://github.com/pchalasani/claude-code-tools
+	shallow = true
+[submodule "vendor/mhattingpete_claude-skills-marketplace"]
+	path = vendor/mhattingpete_claude-skills-marketplace
+	url = https://github.com/mhattingpete/claude-skills-marketplace
+	shallow = true
+[submodule "vendor/blader_Claudeception"]
+	path = vendor/blader_Claudeception
+	url = https://github.com/blader/Claudeception
+	shallow = true
+[submodule "vendor/skills-directory_skill-codex"]
+	path = vendor/skills-directory_skill-codex
+	url = https://github.com/skills-directory/skill-codex
+	shallow = true
+[submodule "vendor/antonbabenko_terraform-skill"]
+	path = vendor/antonbabenko_terraform-skill
+	url = https://github.com/antonbabenko/terraform-skill
+	shallow = true
+[submodule "vendor/conorluddy_ios-simulator-skill"]
+	path = vendor/conorluddy_ios-simulator-skill
+	url = https://github.com/conorluddy/ios-simulator-skill
+	shallow = true
+[submodule "vendor/mukul975_Anthropic-Cybersecurity-Skills"]
+	path = vendor/mukul975_Anthropic-Cybersecurity-Skills
+	url = https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+	shallow = true
+[submodule "vendor/NVIDIA_SkillSpector"]
+	path = vendor/NVIDIA_SkillSpector
+	url = https://github.com/NVIDIA/SkillSpector
+	shallow = true
+[submodule "vendor/getshipready_ship-ready-skills"]
+	path = vendor/getshipready_ship-ready-skills
+	url = https://github.com/getshipready/ship-ready-skills
+	shallow = true
+[submodule "vendor/email-marketing-skills-hub_email-marketing-skills"]
+	path = vendor/email-marketing-skills-hub_email-marketing-skills
+	url = https://github.com/email-marketing-skills-hub/email-marketing-skills
+	shallow = true
+[submodule "vendor/voyager67_LinkedIn-Skills-360"]
+	path = vendor/voyager67_LinkedIn-Skills-360
+	url = https://github.com/voyager67/LinkedIn-Skills-360
+	shallow = true
+[submodule "vendor/mrpaidsocial_arcads-claude-code-mrpaidsocial"]
+	path = vendor/mrpaidsocial_arcads-claude-code-mrpaidsocial
+	url = https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial
+	shallow = true
+[submodule "vendor/mromidev_claude-animated-shorts"]
+	path = vendor/mromidev_claude-animated-shorts
+	url = https://github.com/mromidev/claude-animated-shorts
+	shallow = true
+[submodule "vendor/SamurAIGPT_Generative-Media-Skills"]
+	path = vendor/SamurAIGPT_Generative-Media-Skills
+	url = https://github.com/SamurAIGPT/Generative-Media-Skills
+	shallow = true
+[submodule "vendor/coffeefuelbump_csv-data-summarizer-claude-skill"]
+	path = vendor/coffeefuelbump_csv-data-summarizer-claude-skill
+	url = https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill
+	shallow = true
+[submodule "vendor/zubair-trabzada_ai-recruiter-claude"]
+	path = vendor/zubair-trabzada_ai-recruiter-claude
+	url = https://github.com/zubair-trabzada/ai-recruiter-claude
+	shallow = true
+[submodule "vendor/AugustusW_audio-tldr-skill"]
+	path = vendor/AugustusW_audio-tldr-skill
+	url = https://github.com/AugustusW/audio-tldr-skill
+	shallow = true
+[submodule "vendor/HeartWise-AI_ai-writing-skills"]
+	path = vendor/HeartWise-AI_ai-writing-skills
+	url = https://github.com/HeartWise-AI/ai-writing-skills
+	shallow = true
+[submodule "vendor/yarikleto_claude-teacher-plugin"]
+	path = vendor/yarikleto_claude-teacher-plugin
+	url = https://github.com/yarikleto/claude-teacher-plugin
+	shallow = true
+[submodule "vendor/microsoft_SkillOpt"]
+	path = vendor/microsoft_SkillOpt
+	url = https://github.com/microsoft/SkillOpt
+	shallow = true
+[submodule "vendor/sybil-solutions_inference-optimisation-skill"]
+	path = vendor/sybil-solutions_inference-optimisation-skill
+	url = https://github.com/sybil-solutions/inference-optimisation-skill
+	shallow = true
+[submodule "vendor/EpicGames_unreal-engine-skills-for-claude-code-plugin"]
+	path = vendor/EpicGames_unreal-engine-skills-for-claude-code-plugin
+	url = https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin
+	shallow = true
+[submodule "vendor/soundza_soundza-mcp"]
+	path = vendor/soundza_soundza-mcp
+	url = https://github.com/soundza/soundza-mcp
+	shallow = true
+[submodule "vendor/anthropics_claude-for-legal"]
+	path = vendor/anthropics_claude-for-legal
+	url = https://github.com/anthropics/claude-for-legal
+	shallow = true
+[submodule "vendor/lawve-ai_awesome-legal-skills"]
+	path = vendor/lawve-ai_awesome-legal-skills
+	url = https://github.com/lawve-ai/awesome-legal-skills
+	shallow = true
+[submodule "vendor/rohasnagpal_legal-ai-skills"]
+	path = vendor/rohasnagpal_legal-ai-skills
+	url = https://github.com/rohasnagpal/legal-ai-skills
+	shallow = true
+[submodule "vendor/evolsb_claude-legal-skill"]
+	path = vendor/evolsb_claude-legal-skill
+	url = https://github.com/evolsb/claude-legal-skill
+	shallow = true
+[submodule "vendor/zubair-trabzada_ai-legal-claude"]
+	path = vendor/zubair-trabzada_ai-legal-claude
+	url = https://github.com/zubair-trabzada/ai-legal-claude
+	shallow = true
+[submodule "vendor/RobThePCGuy_Claude-Patent-Creator"]
+	path = vendor/RobThePCGuy_Claude-Patent-Creator
+	url = https://github.com/RobThePCGuy/Claude-Patent-Creator
+	shallow = true
+[submodule "vendor/fedec65_bettercallclaude"]
+	path = vendor/fedec65_bettercallclaude
+	url = https://github.com/fedec65/bettercallclaude
+	shallow = true
+[submodule "vendor/Klotzkette_claude-fuer-deutsches-recht"]
+	path = vendor/Klotzkette_claude-fuer-deutsches-recht
+	url = https://github.com/Klotzkette/claude-fuer-deutsches-recht
+	shallow = true
+[submodule "vendor/haowjy_creative-writing-skills"]
+	path = vendor/haowjy_creative-writing-skills
+	url = https://github.com/haowjy/creative-writing-skills
+	shallow = true
+[submodule "vendor/danjdewhurst_story-skills"]
+	path = vendor/danjdewhurst_story-skills
+	url = https://github.com/danjdewhurst/story-skills
+	shallow = true
+[submodule "vendor/jtydhr88_screenwriting-skills"]
+	path = vendor/jtydhr88_screenwriting-skills
+	url = https://github.com/jtydhr88/screenwriting-skills
+	shallow = true
+[submodule "vendor/leynos_visual-storytelling-skills"]
+	path = vendor/leynos_visual-storytelling-skills
+	url = https://github.com/leynos/visual-storytelling-skills
+	shallow = true
+[submodule "vendor/zenstory-ai_drama-skills"]
+	path = vendor/zenstory-ai_drama-skills
+	url = https://github.com/zenstory-ai/drama-skills
+	shallow = true
+[submodule "vendor/eternityspring_shuohao-skills"]
+	path = vendor/eternityspring_shuohao-skills
+	url = https://github.com/eternityspring/shuohao-skills
+	shallow = true
+[submodule "vendor/AminAlam_meddev-agent-skills"]
+	path = vendor/AminAlam_meddev-agent-skills
+	url = https://github.com/AminAlam/meddev-agent-skills
+	shallow = true
+[submodule "vendor/aizech_clinical-skills"]
+	path = vendor/aizech_clinical-skills
+	url = https://github.com/aizech/clinical-skills
+	shallow = true
+[submodule "vendor/huifer_drug-discovery-skills"]
+	path = vendor/huifer_drug-discovery-skills
+	url = https://github.com/huifer/drug-discovery-skills
+	shallow = true
+[submodule "vendor/datadrivenconstruction_DDC_Skills_for_AI_Agents_in_Construction"]
+	path = vendor/datadrivenconstruction_DDC_Skills_for_AI_Agents_in_Construction
+	url = https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction
+	shallow = true
+[submodule "vendor/constructelligence-lab_construction-agent-skills"]
+	path = vendor/constructelligence-lab_construction-agent-skills
+	url = https://github.com/constructelligence-lab/construction-agent-skills
+	shallow = true
+[submodule "vendor/FreekHeijting_Speckle-Claude-Skill-Package"]
+	path = vendor/FreekHeijting_Speckle-Claude-Skill-Package
+	url = https://github.com/FreekHeijting/Speckle-Claude-Skill-Package
+	shallow = true
+[submodule "vendor/FreekHeijting_ThatOpen-Claude-Skill-Package"]
+	path = vendor/FreekHeijting_ThatOpen-Claude-Skill-Package
+	url = https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package
+	shallow = true
+[submodule "vendor/Yeachan-Heo_oh-my-codex"]
+	path = vendor/Yeachan-Heo_oh-my-codex
+	url = https://github.com/Yeachan-Heo/oh-my-codex
+	shallow = true
+[submodule "vendor/composio-community_awesome-codex-skills"]
+	path = vendor/composio-community_awesome-codex-skills
+	url = https://github.com/composio-community/awesome-codex-skills
+	shallow = true
+[submodule "vendor/proflead_codex-skills-library"]
+	path = vendor/proflead_codex-skills-library
+	url = https://github.com/proflead/codex-skills-library
+	shallow = true
