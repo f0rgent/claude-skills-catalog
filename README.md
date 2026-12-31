@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-7798-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-741-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-7824-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-747-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-32-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -52,7 +52,7 @@ If you install nothing else, install these.
 <table>
 <tr>
 <td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>98 picks</sub></td>
-<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>45 picks</sub></td>
+<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>46 picks</sub></td>
 <td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>13 picks</sub></td>
 <td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
 </tr>
@@ -66,11 +66,11 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>15 picks</sub></td>
 <td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>69 picks</sub></td>
 <td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>36 picks</sub></td>
-<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>26 picks</sub></td>
+<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>30 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>8 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>28 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>29 picks</sub></td>
 <td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>89 picks</sub></td>
 <td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>37 picks</sub></td>
 </tr>
@@ -250,7 +250,7 @@ Specialist skills per stack.
 | [**vendure-cli / vendure-troubleshooting**](https://github.com/vendurehq/vendure/tree/master/skills/vendure-cli) | Vendure headless store: scaffold, migrate, build and debug it from the agent (4 skills) | [vendurehq/vendure](https://github.com/vendurehq/vendure) |
 | [**universal-modder (13 skills)**](https://github.com/rehan-remade/universal-modder/tree/main/skills) | Research, decompile and mod existing games | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) |
 
-<details><summary><b>Show all 40 dev stacks skills</b></summary>
+<details><summary><b>Show all 41 dev stacks skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -291,6 +291,7 @@ Specialist skills per stack.
 | [**huggingface-gradio / spaces**](https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio) | Official Hugging Face: build Gradio demos and ship them to Spaces | [huggingface/skills](https://github.com/huggingface/skills) |
 | [**terraform-skill**](https://github.com/antonbabenko/terraform-skill/tree/master/skills/terraform-skill) | Terraform and OpenTofu: modules, tests, CI and state problems | [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) |
 | [**ios-simulator-skill**](https://github.com/conorluddy/ios-simulator-skill/tree/main/ios-simulator-skill/skills/ios-simulator-skill) | Builds, taps through and tests iOS apps in the Simulator (macOS and Xcode only) | [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) |
+| [**fastapi**](https://github.com/fastapi/fastapi/tree/master/fastapi/.agents/skills/fastapi) | Official FastAPI: write new apps and upgrade old ones the way its authors recommend | [fastapi/fastapi](https://github.com/fastapi/fastapi) |
 
 </details>
 
@@ -770,7 +771,7 @@ PRDs, strategy, C-level thinking.
 | [**grill-with-docs**](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) | Stress-tests a plan and writes ADRs | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [**prd / product-manager / roadmap-communicator**](https://github.com/alirezarezvani/claude-skills) | Product management pack | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) |
 
-<details><summary><b>Show all 26 product skills</b></summary>
+<details><summary><b>Show all 30 product skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -797,6 +798,10 @@ PRDs, strategy, C-level thinking.
 | [**creating-financial-models / analyzing-financial-statements**](https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/creating-financial-models) | Anthropic cookbook skills: DCF, sensitivity, Monte Carlo and scenario models, plus ratio analysis of statements (3 skills with brand guidelines) | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) |
 | [**ic-memo / initiating-coverage**](https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/private-equity/skills/ic-memo) | Investment memos and equity research notes | [anthropics/financial-services](https://github.com/anthropics/financial-services) |
 | [**prd**](https://github.com/snarktank/ralph/tree/main/skills/prd) | PRD for a new feature, ready to hand to the Ralph loop | [snarktank/ralph](https://github.com/snarktank/ralph) |
+| [**metabase-agent-skills (16 skills)**](https://github.com/metabase/agent-skills/tree/main/skills) | Official Metabase: explore data, build dashboards and models, embed charts, learn the tool step by step | [metabase/agent-skills](https://github.com/metabase/agent-skills) |
+| [**twenty-crm (5 skills)**](https://github.com/twentyhq/twenty/tree/agent-skills/skills) | Official Twenty, the open-source CRM: read your records in plain tables, build and publish CRM apps | [twentyhq/twenty](https://github.com/twentyhq/twenty) |
+| [**erpnext-print-formats**](https://github.com/frappe/erpnext/tree/develop/skills/erpnext-print-formats) | Official ERPNext: invoices, orders and receipts whose totals and taxes add up (use with print-formats) | [frappe/erpnext](https://github.com/frappe/erpnext) |
+| [**print-formats**](https://github.com/frappe/frappe/tree/develop/skills/print-formats) | Official Frappe: design a printed document or PDF layout and check it by rendering | [frappe/frappe](https://github.com/frappe/frappe) |
 
 </details>
 
@@ -838,7 +843,7 @@ Second brain, notes, deep research.
 | [**defuddle**](https://github.com/kepano/obsidian-skills) | Any web page to clean Markdown | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) |
 | [**notebooklm**](https://github.com/pleaseprompto/notebooklm-skill) | Query your NotebookLM notebooks from Claude Code | [pleaseprompto/notebooklm-skill](https://github.com/pleaseprompto/notebooklm-skill) |
 
-<details><summary><b>Show all 24 research skills</b></summary>
+<details><summary><b>Show all 25 research skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -863,6 +868,7 @@ Second brain, notes, deep research.
 | [**audio-tldr**](https://github.com/AugustusW/audio-tldr-skill/tree/main/skills/audio-tldr) | Summarizes a YouTube video, podcast or audio file from its captions or a local transcript | [AugustusW/audio-tldr-skill](https://github.com/AugustusW/audio-tldr-skill) |
 | [**ai-writing-skills (7 skills)**](https://github.com/HeartWise-AI/ai-writing-skills) | Medical research papers, protocols and grant applications | [HeartWise-AI/ai-writing-skills](https://github.com/HeartWise-AI/ai-writing-skills) |
 | [**claude-teacher (17 skills)**](https://github.com/yarikleto/claude-teacher-plugin/tree/main/skills) | A tutor that explains, quizzes, makes flashcards and remembers your progress | [yarikleto/claude-teacher-plugin](https://github.com/yarikleto/claude-teacher-plugin) |
+| [**EdgarTools**](https://github.com/dgunning/edgartools/tree/main/edgar/ai/skills/core) | Reads US company filings from the SEC: 10-K, 8-K, financials, insider trades, fund holdings | [dgunning/edgartools](https://github.com/dgunning/edgartools) |
 
 </details>
 
@@ -1765,7 +1771,7 @@ Free ways to learn AI, from first steps to production.
 
 ## 📚 Full index
 
-<details><summary><b>All 7798 skills, grouped by repo</b></summary>
+<details><summary><b>All 7824 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -1963,6 +1969,12 @@ Free ways to learn AI, from first steps to production.
 | [neilberget/fitness-skill](https://github.com/neilberget/fitness-skill) (1) | 7 | MIT | fitness-coach |
 | [rainbrot/claude-cook](https://github.com/rainbrot/claude-cook) (7) | 1 | MIT | chef, cook, fridge, meal-plan, nutrition-label, nutritionist, rescue |
 | [SandAI-org/magi-skills](https://github.com/SandAI-org/magi-skills) (1) | 31 | none stated | magi2-prompt-guide-skill |
+| [fastapi/fastapi](https://github.com/fastapi/fastapi) (1) | 106k | MIT | fastapi |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) (5) | 63k | AGPL-3.0 | create-app, develop-app, manage-app, publish-app, use-twenty-mcp |
+| [frappe/erpnext](https://github.com/frappe/erpnext) (1) | 43k | GPL-3.0 | erpnext-print-formats |
+| [frappe/frappe](https://github.com/frappe/frappe) (2) | 11k | MIT | print-formats, studio-app-building |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) (1) | 3k | MIT | EdgarTools |
+| [metabase/agent-skills](https://github.com/metabase/agent-skills) (16) | 65 | MIT | ai-governance-checklist, ai-readiness-checklist, metabase-cli, metabase-custom-viz, metabase-database-metadata, metabase-embedding-sso-implementation, metabase-full-app-to-modular-embedding-upgrade, metabase-learning, metabase-modular-embedding-to-modular-embedding-sdk-upgrade, metabase-modular-embedding-version-upgrade, metabase-rde, metabase-react-sdk-setup, metabase-representation-format, metabase-semantic-checker, metabase-static-embedding-to-guest-embedding-upgrade, metabase-whats-new |
 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) (29) | 34k | MIT | ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker |
 | [proflead/codex-skills-library](https://github.com/proflead/codex-skills-library) (61) | 175 | none stated | accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration |
 
@@ -1971,9 +1983,10 @@ Free ways to learn AI, from first steps to production.
 ## 📝 Notes
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
+- 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.
 - 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.
 - Of the 485 open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
-- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn on X.
+- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn, @ergodonx on X.
 
 <p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>

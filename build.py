@@ -257,6 +257,12 @@ REPOS = {
     "neilberget/fitness-skill": (7, "MIT", "main"),
     "rainbrot/claude-cook": (1, "MIT", "main"),
     "SandAI-org/magi-skills": (31, "none stated", "main"),
+    "fastapi/fastapi": (105972, "MIT", "master"),
+    "twentyhq/twenty": (62993, "AGPL-3.0", "agent-skills"),
+    "frappe/erpnext": (42686, "GPL-3.0", "develop"),
+    "frappe/frappe": (11333, "MIT", "develop"),
+    "dgunning/edgartools": (3177, "MIT", "main"),
+    "metabase/agent-skills": (65, "MIT", "main"),
     "Yeachan-Heo/oh-my-codex": (34019, "MIT", "main"),
     "composio-community/awesome-codex-skills": (17717, "none stated", "master"),
     "proflead/codex-skills-library": (175, "none stated", "master"),
@@ -383,6 +389,7 @@ SECTIONS = [
  ("huggingface-gradio / spaces", "huggingface/skills", "skills/huggingface-gradio", "Official Hugging Face: build Gradio demos and ship them to Spaces"),
  ("terraform-skill", "antonbabenko/terraform-skill", "skills/terraform-skill", "Terraform and OpenTofu: modules, tests, CI and state problems"),
  ("ios-simulator-skill", "conorluddy/ios-simulator-skill", "ios-simulator-skill/skills/ios-simulator-skill", "Builds, taps through and tests iOS apps in the Simulator (macOS and Xcode only)"),
+ ("fastapi", "fastapi/fastapi", "fastapi/.agents/skills/fastapi", "Official FastAPI: write new apps and upgrade old ones the way its authors recommend"),
 ]),
 ("Developers: security", "From Trail of Bits, one of the best-known security firms (97 skills).", [
  ("semgrep / codeql", "trailofbits/skills", "", "Static analysis with Semgrep and CodeQL"),
@@ -669,6 +676,10 @@ SECTIONS = [
  ("creating-financial-models / analyzing-financial-statements", "anthropics/claude-cookbooks", "skills/custom_skills/creating-financial-models", "Anthropic cookbook skills: DCF, sensitivity, Monte Carlo and scenario models, plus ratio analysis of statements (3 skills with brand guidelines)"),
  ("ic-memo / initiating-coverage", "anthropics/financial-services", "plugins/vertical-plugins/private-equity/skills/ic-memo", "Investment memos and equity research notes"),
  ("prd", "snarktank/ralph", "skills/prd", "PRD for a new feature, ready to hand to the Ralph loop"),
+ ("metabase-agent-skills (16 skills)", "metabase/agent-skills", "skills", "Official Metabase: explore data, build dashboards and models, embed charts, learn the tool step by step"),
+ ("twenty-crm (5 skills)", "twentyhq/twenty", "skills", "Official Twenty, the open-source CRM: read your records in plain tables, build and publish CRM apps"),
+ ("erpnext-print-formats", "frappe/erpnext", "skills/erpnext-print-formats", "Official ERPNext: invoices, orders and receipts whose totals and taxes add up (use with print-formats)"),
+ ("print-formats", "frappe/frappe", "skills/print-formats", "Official Frappe: design a printed document or PDF layout and check it by rendering"),
 ]),
 ("Job search and careers", "Agents that find jobs, score them against your CV and tailor every application. You still read it and press Submit.", [
  ("job-application-assistant / scrape / upskill", "ai-job-search-dev/ai-job-search", ".claude/skills/job-application-assistant", "A laid-off developer's own system: rates a posting, tailors your CV, writes the cover letter, preps the interview (3 skills)"),
@@ -705,6 +716,7 @@ SECTIONS = [
  ("audio-tldr", "AugustusW/audio-tldr-skill", "skills/audio-tldr", "Summarizes a YouTube video, podcast or audio file from its captions or a local transcript"),
  ("ai-writing-skills (7 skills)", "HeartWise-AI/ai-writing-skills", "", "Medical research papers, protocols and grant applications"),
  ("claude-teacher (17 skills)", "yarikleto/claude-teacher-plugin", "skills", "A tutor that explains, quizzes, makes flashcards and remembers your progress"),
+ ("EdgarTools", "dgunning/edgartools", "edgar/ai/skills/core", "Reads US company filings from the SEC: 10-K, 8-K, financials, insider trades, fund holdings"),
 ]),
 ("AI agents, context and evals", "For people building agents.", [
  ("repomix-explorer", "yamadashy/repomix", "skills/repomix-explorer", "Packs a whole repo into one file so the agent can read and search it"),
@@ -1089,6 +1101,12 @@ INDEX.update({
  "Donchitos/Claude-Code-Game-Studios": "adopt, architecture-decision, architecture-review, art-bible, asset-audit, asset-spec, balance-check, brainstorm, bug-report, bug-triage, changelog, code-review, consistency-check, content-audit, create-architecture, create-control-manifest, create-epics, create-stories, cut, day-one-patch, design-review, design-system, dev-story, estimate, gate-check, help, hotfix, launch-checklist, localize, map-systems, milestone-review, next-step, onboard, patch-notes, perf-profile, playtest-report, project-settings, project-stage-detect, propagate-design-change, prototype, qa-plan, quick-design, regression-suite, release-checklist, retrospective, reverse-document, review-all-gdds, scope-check, security-audit, settings, setup-engine, skill-improve, skill-test, smoke-check, soak-test, sprint-plan, sprint-status, start, story-done, story-readiness, team-audio, team-combat, team-level, team-live-ops, team-narrative, team-polish, team-qa, team-release, team-ui, tech-debt, test-evidence-review, test-flakiness, test-helpers, test-setup, ux-design, ux-review, vertical-slice, write-changelog",
  "ACE-Music/ACE-Step-1.5": "acestep, acestep-docs, acestep-lyrics-transcription, acestep-simplemv, acestep-songwriting, acestep-thumbnail",
  "jaisurya-dev-art/rigby2d": "rigby2d",
+ "fastapi/fastapi": "fastapi",
+ "twentyhq/twenty": "create-app, develop-app, manage-app, publish-app, use-twenty-mcp",
+ "frappe/erpnext": "erpnext-print-formats",
+ "frappe/frappe": "print-formats, studio-app-building",
+ "dgunning/edgartools": "EdgarTools",
+ "metabase/agent-skills": "ai-governance-checklist, ai-readiness-checklist, metabase-cli, metabase-custom-viz, metabase-database-metadata, metabase-embedding-sso-implementation, metabase-full-app-to-modular-embedding-upgrade, metabase-learning, metabase-modular-embedding-to-modular-embedding-sdk-upgrade, metabase-modular-embedding-version-upgrade, metabase-rde, metabase-react-sdk-setup, metabase-representation-format, metabase-semantic-checker, metabase-static-embedding-to-guest-embedding-upgrade, metabase-whats-new",
 })
 INDEX["alirezarezvani/claude-skills"] = open(__file__.replace("build.py", "data/alirezarezvani.txt")).read().strip()
 
@@ -1130,6 +1148,8 @@ TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Ske
 INSTALL = {
     "ahujasid/mcp-for-blender": "claude mcp add blender uvx mcp-for-blender",
     "chr15m/jsfxr": "npm install jsfxr",
+    # Twenty publishes its installable skills on a separate branch
+    "twentyhq/twenty": "npx skills@latest add https://github.com/twentyhq/twenty/tree/agent-skills",
     "hexgrad/kokoro": "pip install kokoro",
     "mrdoob/three.js": "npm install three",
     "dimforge/rapier": "npm install @dimforge/rapier3d-compat",
@@ -1232,10 +1252,11 @@ def main():
     w("\n</details>\n")
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
+    w("- 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.")
     w("- 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.")
     w(f"- Of the {len(TOOL_META)} open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
-    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn on X.\n")
+    w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn, @ergodonx on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>'.replace('{CLAUDE}', CLAUDE))
     open(__file__.replace("build.py", "README.md"), "w").write("\n".join(out))
     print("skills in index:", total)

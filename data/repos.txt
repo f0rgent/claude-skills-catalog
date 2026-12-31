@@ -254,3 +254,9 @@ Yeachan-Heo/oh-my-codex
 composio-community/awesome-codex-skills
 proflead/codex-skills-library
 SandAI-org/magi-skills
+fastapi/fastapi
+twentyhq/twenty
+frappe/erpnext
+frappe/frappe
+dgunning/edgartools
+metabase/agent-skills
