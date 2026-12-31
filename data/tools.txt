@@ -368,6 +368,7 @@ video | hao-ai-lab/FastVideo | 4933 | Apache-2.0 | Speeds up video generation an
 video | thu-ml/TurboDiffusion | 3882 | Apache-2.0 | Cuts the number of steps video models need.
 video | Robbyant/lingbot-world | 4621 | Apache-2.0 | Generates explorable video worlds.
 video | SandAI-org/MAGI-2 | 808 | non-commercial | Open-weight model that makes video with sound from text, images or clips. Needs 8 large server GPUs.
+3d | ahujasid/mcp-for-blender | 42845 | GPL-3.0 | Claude or any other AI builds and edits 3D scenes in your open Blender.
 3d | Tencent-Hunyuan/Hunyuan3D-2 | 16249 | see repo | Creates textured 3D models from images.
 3d | VAST-AI-Research/TripoSR | 7863 | MIT | Rebuilds a 3D object from a single photo.
 3d | ashawkey/stable-dreamfusion | 8892 | Apache-2.0 | Makes 3D objects from text or an image.

@@ -143,7 +143,7 @@ REPOS = {
     "ACE-Music/ACE-Step-1.5": (16791, "MIT", "main"),
     "ChiR24/Unreal_mcp": (1170, "MIT", "dev"),
     "genex-games/genex-desktop": (1014, "MIT", "dev"),
-    "ahujasid/mcp-for-blender": (41895, "GPL-3.0", "main"),
+    "ahujasid/mcp-for-blender": (42845, "GPL-3.0", "main"),
     "microsoft/TRELLIS.2": (14074, "MIT", "main"),
     "VAST-AI-Research/UniRig": (2934, "MIT", "main"),
     "Tencent-Hunyuan/HY-Motion-1.0": (2890, "Tencent community license (not for EU, UK, South Korea)", "master"),
@@ -1146,7 +1146,7 @@ CHATGPT_FROM = 23
 TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga", "Donchitos/Claude-Code-Game-Studios"}
 # tools with a shorter official install than git clone
 INSTALL = {
-    "ahujasid/mcp-for-blender": "claude mcp add blender uvx mcp-for-blender",
+    "ahujasid/mcp-for-blender": "uvx mcp-for-blender setup",
     "chr15m/jsfxr": "npm install jsfxr",
     # Twenty publishes its installable skills on a separate branch
     "twentyhq/twenty": "npx skills@latest add https://github.com/twentyhq/twenty/tree/agent-skills",
@@ -1177,7 +1177,7 @@ def tool_table(rows):
 def main():
     total = sum(len([x for x in v.replace("; extensions:", ",").replace("; blocks:", ",").split(",") if x.strip()]) for v in INDEX.values())
     CLAUDE = "https://f0rgent.github.io/claude"
-    nrepos = len(open(__file__.replace('build.py','data/repos.txt')).read().split()) + len(TOOL_META)
+    nrepos = len(set(open(__file__.replace('build.py','data/repos.txt')).read().split()) | set(TOOL_META))
     out = []
     w = out.append
     w('<p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>\n')
@@ -1254,7 +1254,7 @@ def main():
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
     w("- 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.")
     w("- 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.")
-    w(f"- Of the {len(TOOL_META)} open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
+    w(f"- Of the {len(TOOL_META)} open-source tools, all but MAGI-2 and MCP for Blender (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
     w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn, @ergodonx on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>'.replace('{CLAUDE}', CLAUDE))

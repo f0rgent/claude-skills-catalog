@@ -105,7 +105,7 @@ If you install nothing else, install these.
 <td align="center" width="25%"><a href="#images"><h1>🖼️</h1><b>Images</b></a><br><sub>33 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#3d"><h1>🧊</h1><b>3D</b></a><br><sub>21 picks</sub></td>
+<td align="center" width="25%"><a href="#3d"><h1>🧊</h1><b>3D</b></a><br><sub>22 picks</sub></td>
 <td align="center" width="25%"><a href="#vision"><h1>👁️</h1><b>Vision</b></a><br><sub>41 picks</sub></td>
 <td align="center" width="25%"><a href="#training"><h1>🏋️</h1><b>Training</b></a><br><sub>46 picks</sub></td>
 <td align="center" width="25%"><a href="#learn-ai"><h1>🎓</h1><b>Learn AI</b></a><br><sub>37 picks</sub></td>
@@ -1558,14 +1558,15 @@ Text, photo or video to 3D, Gaussian splats, mesh tools.
 
 | Tool | What it does | ⭐ | License |
 |---|---|---|---|
+| [**mcp-for-blender**](https://github.com/ahujasid/mcp-for-blender) | Claude or any other AI builds and edits 3D scenes in your open Blender. | 43k | GPL-3.0 |
 | [**Hunyuan3D-2**](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Creates textured 3D models from images. | 16k | see repo |
 | [**TripoSR**](https://github.com/VAST-AI-Research/TripoSR) | Rebuilds a 3D object from a single photo. | 8k | MIT |
-| [**stable-dreamfusion**](https://github.com/ashawkey/stable-dreamfusion) | Makes 3D objects from text or an image. | 9k | Apache-2.0 |
 
-<details><summary><b>Show all 21 3D tools</b></summary>
+<details><summary><b>Show all 22 3D tools</b></summary>
 
 | Tool | What it does | ⭐ | License |
 |---|---|---|---|
+| [**stable-dreamfusion**](https://github.com/ashawkey/stable-dreamfusion) | Makes 3D objects from text or an image. | 9k | Apache-2.0 |
 | [**gaussian-splatting**](https://github.com/graphdeco-inria/gaussian-splatting) | The original code for 3D Gaussian Splatting. | 25k | see repo |
 | [**gsplat**](https://github.com/nerfstudio-project/gsplat) | Fast library for rendering Gaussian splats. | 6k | Apache-2.0 |
 | [**LichtFeld-Studio**](https://github.com/MrNeRF/LichtFeld-Studio) | Desktop app for training and editing Gaussian splats. | 4k | GPL-3.0 |
@@ -1985,7 +1986,7 @@ Free ways to learn AI, from first steps to production.
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.
 - 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.
-- Of the 485 open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
+- Of the 486 open-source tools, all but MAGI-2 and MCP for Blender (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn, @ergodonx on X.
 

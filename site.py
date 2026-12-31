@@ -13,7 +13,7 @@ def count(v):
     return len([x for x in v.replace("; extensions:", ",").replace("; blocks:", ",").split(",") if x.strip()])
 
 total = sum(count(v) for v in INDEX.values())
-nrepos = len(open(os.path.join(HERE, "data/repos.txt")).read().split()) + len(B["TOOL_META"])
+nrepos = len(set(open(os.path.join(HERE, "data/repos.txt")).read().split()) | set(B["TOOL_META"]))
 
 def install(sk, repo, path):
     if repo in B["INSTALL"]:
@@ -49,7 +49,7 @@ for i, (name, intro, rows) in enumerate(SECTIONS):
 picks = len(skills)
 for i, rows in B["SECTION_TOOLS"].items():
     for n, repo, _, desc in rows:
-        skills.append({"n": n, "d": desc, "r": repo, "u": "https://github.com/" + repo, "s": stars(repo), "c": i, "i": f"git clone https://github.com/{repo}", "o": 1})
+        skills.append({"n": n, "d": desc, "r": repo, "u": "https://github.com/" + repo, "s": stars(repo), "c": i, "i": B["INSTALL"].get(repo, f"git clone https://github.com/{repo}"), "o": 1})
 
 niches = [{"t": SHORT[i], "e": EMO[i], "h": SECTIONS[i][0], "x": SECTIONS[i][1], "k": len(SECTIONS[i][2]) + len(B["SECTION_TOOLS"].get(i, [])), "p": int(i >= B["CHATGPT_FROM"]) + int(i >= B["TOOLS_FROM"])} for i in range(len(SECTIONS))]
 index = [{"r": r, "s": stars(r), "l": REPOS[r][1], "k": count(INDEX[r]), "v": INDEX[r]} for r in REPOS if r in INDEX]
