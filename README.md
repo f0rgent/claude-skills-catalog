@@ -1,15 +1,15 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-7785-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-733-1d7f86?style=flat-square" alt="repos">
-  <img src="https://img.shields.io/badge/niches-31-1d7f86?style=flat-square" alt="niches">
+  <img src="https://img.shields.io/badge/skills-7797-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-739-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/niches-32-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
   <a href="https://x.com/f0rgent"><img src="https://img.shields.io/badge/follow-@f0rgent-000000?style=flat-square&logo=x" alt="follow @f0rgent"></a>
 </p>
 
-<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a> · <a href="#game-studio">Game studio</a> · <a href="#legal">Legal</a> · <a href="#stories">Stories</a> · <a href="#healthcare">Healthcare</a> · <a href="#construction">Construction</a></p>
+<p align="center"><b>🟠 Claude Code:</b> <a href="#s1">Dev workflow</a> · <a href="#s2">Dev stacks</a> · <a href="#s3">Security</a> · <a href="#s4">Design</a> · <a href="#s5">SEO</a> · <a href="#s6">Marketing</a> · <a href="#s7">Copywriting</a> · <a href="#s8">SMM</a> · <a href="#s9">UGC & Ads</a> · <a href="#s10">Video</a> · <a href="#s11">Docs</a> · <a href="#s12">Product</a> · <a href="#s13">Jobs</a> · <a href="#s14">Research</a> · <a href="#s15">AI agents</a> · <a href="#devops">DevOps</a> · <a href="#game-studio">Game studio</a> · <a href="#legal">Legal</a> · <a href="#stories">Stories</a> · <a href="#healthcare">Healthcare</a> · <a href="#construction">Construction</a> · <a href="#everyday">Everyday</a></p>
 <p align="center"><b>🟢 ChatGPT and Codex:</b> <a href="#s16">ChatGPT</a> · <a href="#s17">Manga</a></p>
 <p align="center"><b>🔧 AI tools:</b> <a href="#local-ai">Local AI</a> · <a href="#rag">Search & RAG</a> · <a href="#voice">Voice</a> · <a href="#images">Images</a> · <a href="#3d">3D</a> · <a href="#vision">Vision</a> · <a href="#training">Training</a> · <a href="#learn-ai">Learn AI</a></p>
 
@@ -82,6 +82,7 @@ If you install nothing else, install these.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#construction"><h1>🏗️</h1><b>Construction</b></a><br><sub>4 picks</sub></td>
+<td align="center" width="25%"><a href="#everyday"><h1>🍳</h1><b>Everyday</b></a><br><sub>6 picks</sub></td>
 </tr>
 </table>
 
@@ -1180,6 +1181,29 @@ Estimates, site paperwork and building models.
 
 <p align="right"><a href="#s0">↑ top</a></p>
 
+<a id="everyday"></a>
+## 🍳 Everyday life
+
+Food, sport, study and home. For health questions ask a doctor; for walls, gas and electrics ask a licensed specialist.
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**claude-cook (7 skills)**](https://github.com/rainbrot/claude-cook/tree/main/skills) | Dinner from what is in the fridge, meal plans, rescuing a dish | [rainbrot/claude-cook](https://github.com/rainbrot/claude-cook) |
+| [**fitness-coach**](https://github.com/neilberget/fitness-skill/tree/main/fitness-coach) | Plans workouts around your goals, kit and history, and keeps a log | [neilberget/fitness-skill](https://github.com/neilberget/fitness-skill) |
+| [**lumi**](https://github.com/itsnyxdev/lumi-skill) | Turns textbooks and notes into flashcards, quizzes and a study plan | [itsnyxdev/lumi-skill](https://github.com/itsnyxdev/lumi-skill) |
+
+<details><summary><b>Show all 6 everyday skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**anything-to-course**](https://github.com/lowwwbank/anything-to-course) | Turns any material into a self-study course with practice | [lowwwbank/anything-to-course](https://github.com/lowwwbank/anything-to-course) |
+| [**blueprint**](https://github.com/Nyxera0x/blueprint) | A sketch or a floor plan becomes a 3D house in Blender | [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) |
+| [**floorplan-3d**](https://github.com/Shoebtamboli/floorplan-3d) | A floor plan becomes a flat you walk through in the browser | [Shoebtamboli/floorplan-3d](https://github.com/Shoebtamboli/floorplan-3d) |
+
+</details>
+
+<p align="right"><a href="#s0">↑ top</a></p>
+
 <a id="chatgpt"></a>
 # 🟢 ChatGPT and Codex skills
 
@@ -1739,7 +1763,7 @@ Free ways to learn AI, from first steps to production.
 
 ## 📚 Full index
 
-<details><summary><b>All 7785 skills, grouped by repo</b></summary>
+<details><summary><b>All 7797 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -1930,6 +1954,12 @@ Free ways to learn AI, from first steps to production.
 | [constructelligence-lab/construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) (46) | 66 | CC-BY-4.0 | bid-go-no-go, case-study-from-facts, change-order-pricing-narrative, closeout-and-om-checklist, code-and-accessibility-checklist, constructability-risk-review, construction-skill-finder, contract-risk-review, cost-to-complete-forecast, daily-report-from-notes, defect-and-warranty-claim-response, delay-time-impact-narrative, design-brief-from-conversation, design-review-agenda, drawing-revision-check, ifc-data-extraction-script, inspection-and-test-plan, interior-render-iteration, job-cost-analysis-in-python, jsha-from-task-description, load-path-sanity-check, lookahead-constraint-sweep, meeting-minutes-and-action-log, mep-coordination-clash-triage, method-statement-draft, notice-letter-draft, pay-application-check, photorealistic-exterior-render, productivity-assumption-stress-test, programme-and-sequencing-options, proposal-tailoring, punch-list-from-photos, render-critique-before-client, rfi-drafting, schedule-narrative-for-owner, site-safety-inspection-report, spec-to-submittal-register, specification-section-draft, subcontract-scope-gap-check, subcontractor-prequalification, submittal-review, takeoff-review-checklist, toolbox-talk-from-near-miss, unit-rate-sanity-check, value-engineering-options, weekly-progress-report |
 | [FreekHeijting/Speckle-Claude-Skill-Package](https://github.com/FreekHeijting/Speckle-Claude-Skill-Package) (25) | 20 | MIT | speckle-agents-data-validator, speckle-agents-model-coordinator, speckle-core-api, speckle-core-object-model, speckle-core-transport, speckle-errors-auth, speckle-errors-conversion, speckle-errors-transport, speckle-impl-autocad-civil3d, speckle-impl-automate-functions, speckle-impl-blender, speckle-impl-connectors-overview, speckle-impl-federation, speckle-impl-powerbi, speckle-impl-python-sdk, speckle-impl-revit, speckle-impl-rhino-grasshopper, speckle-impl-sharp-sdk, speckle-impl-tekla, speckle-impl-versioning, speckle-impl-viewer, speckle-syntax-automate, speckle-syntax-base-objects, speckle-syntax-graphql, speckle-syntax-webhooks |
 | [FreekHeijting/ThatOpen-Claude-Skill-Package](https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package) (18) | 19 | MIT | thatopen-agents-model-analyzer, thatopen-agents-viewer-builder, thatopen-core-architecture, thatopen-core-fragments, thatopen-core-web-ifc, thatopen-errors-loading, thatopen-errors-performance, thatopen-impl-bcf, thatopen-impl-clipping-plans, thatopen-impl-federation, thatopen-impl-highlighting, thatopen-impl-measurements, thatopen-impl-navigation, thatopen-impl-viewer, thatopen-syntax-components, thatopen-syntax-ifc-loading, thatopen-syntax-properties, thatopen-syntax-ui |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) (1) | 609 | MIT | blueprint |
+| [Shoebtamboli/floorplan-3d](https://github.com/Shoebtamboli/floorplan-3d) (1) | 1 | MIT | floorplan-3d |
+| [itsnyxdev/lumi-skill](https://github.com/itsnyxdev/lumi-skill) (1) | 20 | MIT | lumi |
+| [lowwwbank/anything-to-course](https://github.com/lowwwbank/anything-to-course) (1) | 47 | MIT | anything-to-course |
+| [neilberget/fitness-skill](https://github.com/neilberget/fitness-skill) (1) | 7 | MIT | fitness-coach |
+| [rainbrot/claude-cook](https://github.com/rainbrot/claude-cook) (7) | 1 | MIT | chef, cook, fridge, meal-plan, nutrition-label, nutritionist, rescue |
 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) (29) | 34k | MIT | ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker |
 | [proflead/codex-skills-library](https://github.com/proflead/codex-skills-library) (61) | 175 | none stated | accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration |
 

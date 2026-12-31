@@ -250,6 +250,12 @@ REPOS = {
     "constructelligence-lab/construction-agent-skills": (66, "CC-BY-4.0", "main"),
     "FreekHeijting/Speckle-Claude-Skill-Package": (20, "MIT", "master"),
     "FreekHeijting/ThatOpen-Claude-Skill-Package": (19, "MIT", "main"),
+    "Nyxera0x/blueprint": (609, "MIT", "main"),
+    "Shoebtamboli/floorplan-3d": (1, "MIT", "main"),
+    "itsnyxdev/lumi-skill": (20, "MIT", "main"),
+    "lowwwbank/anything-to-course": (47, "MIT", "main"),
+    "neilberget/fitness-skill": (7, "MIT", "main"),
+    "rainbrot/claude-cook": (1, "MIT", "main"),
     "Yeachan-Heo/oh-my-codex": (34019, "MIT", "main"),
     "composio-community/awesome-codex-skills": (17717, "none stated", "master"),
     "proflead/codex-skills-library": (175, "none stated", "master"),
@@ -809,6 +815,14 @@ SECTIONS = [
  ("speckle (25 skills)", "FreekHeijting/Speckle-Claude-Skill-Package", "skills/source", "Speckle data platform: Revit, Rhino, Blender and Power BI connectors"),
  ("thatopen (18 skills)", "FreekHeijting/ThatOpen-Claude-Skill-Package", "skills/source", "Web viewers for building models (IFC) with ThatOpen Engine"),
 ]),
+("Everyday life", "Food, sport, study and home. For health questions ask a doctor; for walls, gas and electrics ask a licensed specialist.", [
+ ("claude-cook (7 skills)", "rainbrot/claude-cook", "skills", "Dinner from what is in the fridge, meal plans, rescuing a dish"),
+ ("fitness-coach", "neilberget/fitness-skill", "fitness-coach", "Plans workouts around your goals, kit and history, and keeps a log"),
+ ("lumi", "itsnyxdev/lumi-skill", "", "Turns textbooks and notes into flashcards, quizzes and a study plan"),
+ ("anything-to-course", "lowwwbank/anything-to-course", "", "Turns any material into a self-study course with practice"),
+ ("blueprint", "Nyxera0x/blueprint", "", "A sketch or a floor plan becomes a 3D house in Blender"),
+ ("floorplan-3d", "Shoebtamboli/floorplan-3d", "", "A floor plan becomes a flat you walk through in the browser"),
+]),
 ("ChatGPT and Codex (GPT-6.3 Astra)", "Skills that run in ChatGPT's Codex agent on GPT-6.3 Astra. Most also work in Claude Code. Collected from @kobaHUB's list of 30, every link checked.", [
  ("blender-skills (28 skills)", "EL4CTEO/blender-skills", "skills", "28 pro Blender workflows: modeling, rigging, animation, lighting, asset QA"),
  ("blender-image-to-3d", "majidmanzarpour/blender-game-skills", "skills/blender-image-to-3d", "Concept art to a game-ready 3D asset in Blender"),
@@ -1059,6 +1073,12 @@ INDEX = {
     "constructelligence-lab/construction-agent-skills": "bid-go-no-go, case-study-from-facts, change-order-pricing-narrative, closeout-and-om-checklist, code-and-accessibility-checklist, constructability-risk-review, construction-skill-finder, contract-risk-review, cost-to-complete-forecast, daily-report-from-notes, defect-and-warranty-claim-response, delay-time-impact-narrative, design-brief-from-conversation, design-review-agenda, drawing-revision-check, ifc-data-extraction-script, inspection-and-test-plan, interior-render-iteration, job-cost-analysis-in-python, jsha-from-task-description, load-path-sanity-check, lookahead-constraint-sweep, meeting-minutes-and-action-log, mep-coordination-clash-triage, method-statement-draft, notice-letter-draft, pay-application-check, photorealistic-exterior-render, productivity-assumption-stress-test, programme-and-sequencing-options, proposal-tailoring, punch-list-from-photos, render-critique-before-client, rfi-drafting, schedule-narrative-for-owner, site-safety-inspection-report, spec-to-submittal-register, specification-section-draft, subcontract-scope-gap-check, subcontractor-prequalification, submittal-review, takeoff-review-checklist, toolbox-talk-from-near-miss, unit-rate-sanity-check, value-engineering-options, weekly-progress-report",
     "FreekHeijting/Speckle-Claude-Skill-Package": "speckle-agents-data-validator, speckle-agents-model-coordinator, speckle-core-api, speckle-core-object-model, speckle-core-transport, speckle-errors-auth, speckle-errors-conversion, speckle-errors-transport, speckle-impl-autocad-civil3d, speckle-impl-automate-functions, speckle-impl-blender, speckle-impl-connectors-overview, speckle-impl-federation, speckle-impl-powerbi, speckle-impl-python-sdk, speckle-impl-revit, speckle-impl-rhino-grasshopper, speckle-impl-sharp-sdk, speckle-impl-tekla, speckle-impl-versioning, speckle-impl-viewer, speckle-syntax-automate, speckle-syntax-base-objects, speckle-syntax-graphql, speckle-syntax-webhooks",
     "FreekHeijting/ThatOpen-Claude-Skill-Package": "thatopen-agents-model-analyzer, thatopen-agents-viewer-builder, thatopen-core-architecture, thatopen-core-fragments, thatopen-core-web-ifc, thatopen-errors-loading, thatopen-errors-performance, thatopen-impl-bcf, thatopen-impl-clipping-plans, thatopen-impl-federation, thatopen-impl-highlighting, thatopen-impl-measurements, thatopen-impl-navigation, thatopen-impl-viewer, thatopen-syntax-components, thatopen-syntax-ifc-loading, thatopen-syntax-properties, thatopen-syntax-ui",
+    "Nyxera0x/blueprint": "blueprint",
+    "Shoebtamboli/floorplan-3d": "floorplan-3d",
+    "itsnyxdev/lumi-skill": "lumi",
+    "lowwwbank/anything-to-course": "anything-to-course",
+    "neilberget/fitness-skill": "fitness-coach",
+    "rainbrot/claude-cook": "chef, cook, fridge, meal-plan, nutrition-label, nutritionist, rescue",
     "Yeachan-Heo/oh-my-codex": "ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker",
     "proflead/codex-skills-library": "accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration",
 }
@@ -1096,11 +1116,11 @@ def stars(r):
     s = (REPOS.get(r) or TOOL_META.get(r) or (0,))[0]
     return f"{s/1000:.0f}k" if s >= 1000 else (str(s) if s else "")
 
-EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","🎮","⚖️","📖","🩺","🏗️","💬","🎌"] + [n[1] for n in TOOL_NICHES]
-SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","Game studio","Legal","Stories","Healthcare","Construction","ChatGPT","Manga"] + [n[2] for n in TOOL_NICHES]
+EMO = ["🏆","💻","🧩","🛡️","🎨","🔎","📈","✍️","📱","🎯","🎬","📄","🚀","💼","🧠","🤖","🖥️","🎮","⚖️","📖","🩺","🏗️","🍳","💬","🎌"] + [n[1] for n in TOOL_NICHES]
+SHORT = ["Start here","Dev workflow","Dev stacks","Security","Design","SEO","Marketing","Copywriting","SMM","UGC & Ads","Video","Docs","Product","Jobs","Research","AI agents","DevOps","Game studio","Legal","Stories","Healthcare","Construction","Everyday","ChatGPT","Manga"] + [n[2] for n in TOOL_NICHES]
 SHOW = 3
 # sections from this index on are the ChatGPT / Codex part of the catalog
-CHATGPT_FROM = 22
+CHATGPT_FROM = 23
 # repos that are apps/models, not skills: install = git clone
 TOOLS = {"lllyasviel/style2paints", "lllyasviel/ControlNet", "Mukosame/Anime2Sketch", "ali-vilab/MangaNinjia", "lllyasviel/Paints-UNDO", "HVision-NKU/StoryDiffusion", "jianzongwu/DiffSensei", "TencentARC/PhotoMaker", "Comfy-Org/ComfyUI", "mypaint/mypaint", "zyddnys/manga-image-translator", "dmMaze/BallonsTranslator", "ogkalu2/comic-translate", "kha-white/manga-ocr", "advimman/lama", "bloc97/Anime4K", "bilibili/ailab", "mihonapp/mihon", "Kareadita/Kavita", "gotson/komga", "Donchitos/Claude-Code-Game-Studios"}
 # tools with a shorter official install than git clone
@@ -1120,7 +1140,7 @@ INSTALL = {
 def sid(i):
     if i >= TOOLS_FROM:
         return TOOL_NICHES[i - TOOLS_FROM][0]
-    return {16: "devops", 17: "game-studio", 18: "legal", 19: "stories", 20: "healthcare", 21: "construction", 22: "s16", 23: "s17"}.get(i, f"s{i}")
+    return {16: "devops", 17: "game-studio", 18: "legal", 19: "stories", 20: "healthcare", 21: "construction", 22: "everyday", 23: "s16", 24: "s17"}.get(i, f"s{i}")
 
 def row(sk, repo, path, desc):
     if not repo:

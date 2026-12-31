@@ -244,6 +244,12 @@ datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction
 constructelligence-lab/construction-agent-skills
 FreekHeijting/Speckle-Claude-Skill-Package
 FreekHeijting/ThatOpen-Claude-Skill-Package
+Nyxera0x/blueprint
+Shoebtamboli/floorplan-3d
+itsnyxdev/lumi-skill
+lowwwbank/anything-to-course
+neilberget/fitness-skill
+rainbrot/claude-cook
 Yeachan-Heo/oh-my-codex
 composio-community/awesome-codex-skills
 proflead/codex-skills-library
