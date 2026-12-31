@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-7824-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-747-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-8236-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-813-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-32-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -51,37 +51,37 @@ If you install nothing else, install these.
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>98 picks</sub></td>
-<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>46 picks</sub></td>
-<td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>13 picks</sub></td>
-<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>26 picks</sub></td>
+<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>107 picks</sub></td>
+<td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>55 picks</sub></td>
+<td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>15 picks</sub></td>
+<td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>28 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>40 picks</sub></td>
+<td align="center" width="25%"><a href="#s5"><h1>🔎</h1><b>SEO</b></a><br><sub>41 picks</sub></td>
 <td align="center" width="25%"><a href="#s6"><h1>📈</h1><b>Marketing</b></a><br><sub>33 picks</sub></td>
-<td align="center" width="25%"><a href="#s7"><h1>✍️</h1><b>Copywriting</b></a><br><sub>21 picks</sub></td>
+<td align="center" width="25%"><a href="#s7"><h1>✍️</h1><b>Copywriting</b></a><br><sub>26 picks</sub></td>
 <td align="center" width="25%"><a href="#s8"><h1>📱</h1><b>SMM</b></a><br><sub>31 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>15 picks</sub></td>
-<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>69 picks</sub></td>
+<td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>18 picks</sub></td>
+<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>74 picks</sub></td>
 <td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>36 picks</sub></td>
-<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>30 picks</sub></td>
+<td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>31 picks</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s13"><h1>💼</h1><b>Jobs</b></a><br><sub>8 picks</sub></td>
-<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>29 picks</sub></td>
-<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>89 picks</sub></td>
+<td align="center" width="25%"><a href="#s14"><h1>🧠</h1><b>Research</b></a><br><sub>35 picks</sub></td>
+<td align="center" width="25%"><a href="#s15"><h1>🤖</h1><b>AI agents</b></a><br><sub>94 picks</sub></td>
 <td align="center" width="25%"><a href="#devops"><h1>🖥️</h1><b>DevOps</b></a><br><sub>37 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#game-studio"><h1>🎮</h1><b>Game studio</b></a><br><sub>24 picks</sub></td>
-<td align="center" width="25%"><a href="#legal"><h1>⚖️</h1><b>Legal</b></a><br><sub>8 picks</sub></td>
-<td align="center" width="25%"><a href="#stories"><h1>📖</h1><b>Stories</b></a><br><sub>6 picks</sub></td>
-<td align="center" width="25%"><a href="#healthcare"><h1>🩺</h1><b>Healthcare</b></a><br><sub>3 picks</sub></td>
+<td align="center" width="25%"><a href="#game-studio"><h1>🎮</h1><b>Game studio</b></a><br><sub>29 picks</sub></td>
+<td align="center" width="25%"><a href="#legal"><h1>⚖️</h1><b>Legal</b></a><br><sub>9 picks</sub></td>
+<td align="center" width="25%"><a href="#stories"><h1>📖</h1><b>Stories</b></a><br><sub>10 picks</sub></td>
+<td align="center" width="25%"><a href="#healthcare"><h1>🩺</h1><b>Healthcare</b></a><br><sub>6 picks</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#construction"><h1>🏗️</h1><b>Construction</b></a><br><sub>4 picks</sub></td>
+<td align="center" width="25%"><a href="#construction"><h1>🏗️</h1><b>Construction</b></a><br><sub>9 picks</sub></td>
 <td align="center" width="25%"><a href="#everyday"><h1>🍳</h1><b>Everyday</b></a><br><sub>6 picks</sub></td>
 </tr>
 </table>
@@ -128,7 +128,7 @@ How the agent plans, codes, reviews and ships.
 | [**writing-plans**](https://github.com/obra/superpowers/tree/main/skills/writing-plans) | Turns a spec into a step-by-step implementation plan | [obra/superpowers](https://github.com/obra/superpowers) |
 | [**executing-plans**](https://github.com/obra/superpowers/tree/main/skills/executing-plans) | Works through a plan inline, step by step | [obra/superpowers](https://github.com/obra/superpowers) |
 
-<details><summary><b>Show all 54 dev workflow skills</b></summary>
+<details><summary><b>Show all 63 dev workflow skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -183,6 +183,15 @@ How the agent plans, codes, reviews and ships.
 | [**claude-skills-marketplace (18 skills)**](https://github.com/mhattingpete/claude-skills-marketplace) | Git pushing, test fixing, code audits, refactors, plus flowcharts and architecture diagrams | [mhattingpete/claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace) |
 | [**claudeception (1 skill)**](https://github.com/blader/Claudeception) | Turns what Claude learned in a session into a new reusable skill | [blader/Claudeception](https://github.com/blader/Claudeception) |
 | [**codex**](https://github.com/skills-directory/skill-codex/tree/main/plugins/skill-codex/skills/codex) | Lets Claude Code hand a task to the Codex CLI | [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) |
+| [**openspec (13 skills)**](https://github.com/Fission-AI/OpenSpec/tree/main/skills) | Agree on a written spec first, then build it change by change | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) |
+| [**graphify**](https://github.com/Graphify-Labs/graphify/tree/v8/skills/graphify) | Turns a codebase with its docs and schemas into a graph the agent can question | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
+| [**harness (2 skills)**](https://github.com/revfactory/harness/tree/main/skills) | Designs a team of agents and skills for your project, then improves it from feedback (instructions in Korean) | [revfactory/harness](https://github.com/revfactory/harness) |
+| [**visual-explainer**](https://github.com/nicobailon/visual-explainer/tree/main/plugins/visual-explainer) | Explains code, plans and data as a visual HTML page instead of a wall of text | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) |
+| [**agnix**](https://github.com/agent-sh/agnix/tree/main/skills/agnix) | Checks CLAUDE.md, skills, hooks and MCP configs for mistakes | [agent-sh/agnix](https://github.com/agent-sh/agnix) |
+| [**cost**](https://github.com/getagentseal/codeburn/tree/main/plugins/codeburn/skills/cost) | Shows what your AI coding tools cost today, by project and model | [getagentseal/codeburn](https://github.com/getagentseal/codeburn) |
+| [**codex**](https://github.com/cathrynlavery/codex-skill/tree/main/skills/codex) | Claude Code asks OpenAI Codex for a second opinion | [cathrynlavery/codex-skill](https://github.com/cathrynlavery/codex-skill) |
+| [**claude-codex-settings (144 skills)**](https://github.com/fcakyon/claude-codex-settings/tree/main/plugins) | Large plugin collection for Claude Code and Codex, partly gathered from other authors | [fcakyon/claude-codex-settings](https://github.com/fcakyon/claude-codex-settings) |
+| [**promptfoo-evals**](https://github.com/promptfoo/promptfoo/tree/main/.claude/skills/promptfoo-evals) | Official promptfoo: write tests for your prompts and agents | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) |
 
 </details>
 
@@ -250,7 +259,7 @@ Specialist skills per stack.
 | [**vendure-cli / vendure-troubleshooting**](https://github.com/vendurehq/vendure/tree/master/skills/vendure-cli) | Vendure headless store: scaffold, migrate, build and debug it from the agent (4 skills) | [vendurehq/vendure](https://github.com/vendurehq/vendure) |
 | [**universal-modder (13 skills)**](https://github.com/rehan-remade/universal-modder/tree/main/skills) | Research, decompile and mod existing games | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) |
 
-<details><summary><b>Show all 41 dev stacks skills</b></summary>
+<details><summary><b>Show all 50 dev stacks skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -292,6 +301,15 @@ Specialist skills per stack.
 | [**terraform-skill**](https://github.com/antonbabenko/terraform-skill/tree/master/skills/terraform-skill) | Terraform and OpenTofu: modules, tests, CI and state problems | [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) |
 | [**ios-simulator-skill**](https://github.com/conorluddy/ios-simulator-skill/tree/main/ios-simulator-skill/skills/ios-simulator-skill) | Builds, taps through and tests iOS apps in the Simulator (macOS and Xcode only) | [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) |
 | [**fastapi**](https://github.com/fastapi/fastapi/tree/master/fastapi/.agents/skills/fastapi) | Official FastAPI: write new apps and upgrade old ones the way its authors recommend | [fastapi/fastapi](https://github.com/fastapi/fastapi) |
+| [**agent-device (4 skills)**](https://github.com/callstack/agent-device/tree/main/skills) | Opens, taps and tests mobile apps on simulators and real devices | [callstack/agent-device](https://github.com/callstack/agent-device) |
+| [**argent (6 skills)**](https://github.com/software-mansion/argent/tree/main/packages/skills/skills) | React Native and native apps: debugging, profiling, end-to-end tests | [software-mansion/argent](https://github.com/software-mansion/argent) |
+| [**mobilewright (3 skills)**](https://github.com/mobile-next/mobilewright/tree/main/packages/mobilewright/skills) | Writes iOS and Android tests, moves old Appium and Maestro ones over | [mobile-next/mobilewright](https://github.com/mobile-next/mobilewright) |
+| [**sim-use**](https://github.com/lycorp-jp/sim-use/tree/main/skills/sim-use) | Drives the iOS Simulator and Android emulators | [lycorp-jp/sim-use](https://github.com/lycorp-jp/sim-use) |
+| [**developing-with-streamlit**](https://github.com/streamlit/streamlit/tree/develop/lib/streamlit/.agents/skills/developing-with-streamlit) | Official Streamlit: data apps and dashboards in Python | [streamlit/streamlit](https://github.com/streamlit/streamlit) |
+| [**fastmcp-server**](https://github.com/PrefectHQ/fastmcp/tree/main/docs/.mintlify/skills/fastmcp-server) | Official FastMCP: build and review your own MCP server | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) |
+| [**skyvern**](https://github.com/Skyvern-AI/skyvern/tree/main/skills/skyvern) | Real browser work for the agent: forms, logins, scraping | [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) |
+| [**browse**](https://github.com/browserbase/stagehand/tree/main/packages/cli/skills/browse) | Official Browserbase: browser automation and web fetch from the command line | [browserbase/stagehand](https://github.com/browserbase/stagehand) |
+| [**geosql**](https://github.com/dekart-xyz/geosql/tree/main/skills/geosql) | Map questions in SQL, with a cost check, shown on an interactive map | [dekart-xyz/geosql](https://github.com/dekart-xyz/geosql) |
 
 </details>
 
@@ -320,7 +338,7 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 | [**supply-chain-risk-auditor**](https://github.com/trailofbits/skills) | Checks dependencies for supply-chain risk | [trailofbits/skills](https://github.com/trailofbits/skills) |
 | [**differential-review**](https://github.com/trailofbits/skills) | Security review of a diff | [trailofbits/skills](https://github.com/trailofbits/skills) |
 
-<details><summary><b>Show all 13 security skills</b></summary>
+<details><summary><b>Show all 15 security skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -334,6 +352,8 @@ From Trail of Bits, one of the best-known security firms (97 skills).
 | [**Anthropic-Cybersecurity-Skills (818 skills)**](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills) | Forensics, malware analysis, threat hunting, cloud and red-team work, mapped to MITRE ATT&CK and NIST. Community pack, not made by Anthropic | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
 | [**skill-inspector**](https://github.com/NVIDIA/SkillSpector/tree/main/skills/skill-inspector) | NVIDIA scanner that checks a skill for malicious or over-permissioned behavior before you install it | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
 | [**ship-ready-skills (55 skills)**](https://github.com/getshipready/ship-ready-skills/tree/main/skills) | Pre-launch checks for vibe-coded apps: leaked keys, auth, rate limits, backups, Supabase access rules | [getshipready/ship-ready-skills](https://github.com/getshipready/ship-ready-skills) |
+| [**strix (9 skills)**](https://github.com/usestrix/strix/tree/main/skills) | AI security tests for your own apps and APIs, with proof and fixes. Only test what you own or have permission for | [usestrix/strix](https://github.com/usestrix/strix) |
+| [**repo-forensics (2 skills)**](https://github.com/alexgreensh/repo-forensics/tree/main/skills) | Scans a repo, skill or MCP server for hidden threats before you install it | [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics) |
 
 </details>
 
@@ -350,7 +370,7 @@ UI, brand and visuals.
 | [**hallmark**](https://github.com/Nutlope/hallmark/tree/main/skills/hallmark) | New pages that look designed, not generated | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | [**anatomy**](https://github.com/wheresryan22/anatomy) | Interactive isometric SVG figures that explain a technical idea as a physical object | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
 
-<details><summary><b>Show all 26 design skills</b></summary>
+<details><summary><b>Show all 28 design skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -377,6 +397,8 @@ UI, brand and visuals.
 | [**ai-builder-start (ours)**](skills/ai-builder-start) | AI images, 3D characters, browser games and wow demos that hit 8/10: reference, blind judge, dream loop (in Ukrainian) | this repo |
 | [**nano-banana**](https://github.com/kingbootoshi/nano-banana-2-skill) | Image generation with Gemini via the nano-banana CLI | [kingbootoshi/nano-banana-2-skill](https://github.com/kingbootoshi/nano-banana-2-skill) |
 | [**ccskill-nanobanana**](https://github.com/feedtailor/ccskill-nanobanana) | Generate and edit images with Nano Banana (Gemini Image API) | [feedtailor/ccskill-nanobanana](https://github.com/feedtailor/ccskill-nanobanana) |
+| [**flint-chart (5 skills)**](https://github.com/microsoft/flint-chart/tree/main/agent-skills) | From Microsoft: charts and dashboards that agents draw reliably | [microsoft/flint-chart](https://github.com/microsoft/flint-chart) |
+| [**gpt-image-2-style-library**](https://github.com/freestylefly/awesome-gpt-image-2/tree/main/agents/skills/gpt-image-2-style-library) | Picks a style and a prompt template for GPT Image 2 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) |
 
 </details>
 
@@ -393,7 +415,7 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 | [**seo-audit**](https://github.com/agricidaniel/claude-seo/tree/main/skills/seo-audit) | Full-site scored, prioritized audit | [agricidaniel/claude-seo](https://github.com/agricidaniel/claude-seo) |
 | [**seo-page**](https://github.com/agricidaniel/claude-seo/tree/main/skills/seo-page) | Single-URL analysis | [agricidaniel/claude-seo](https://github.com/agricidaniel/claude-seo) |
 
-<details><summary><b>Show all 40 seo skills</b></summary>
+<details><summary><b>Show all 41 seo skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -434,6 +456,7 @@ Classic SEO plus getting cited by ChatGPT, Perplexity, AI Overviews.
 | [**geo-llmstxt**](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-llmstxt) | Validates or generates llms.txt for your site | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) |
 | [**blog**](https://github.com/AgriciDaniel/claude-blog/tree/main/skills/blog) | Blog engine: research, write, score out of 100, 31 sub-skills | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) |
 | [**blog-factcheck**](https://github.com/AgriciDaniel/claude-blog/tree/main/skills/blog-factcheck) | Opens cited sources and checks the stats really are there | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) |
+| [**sensai-free-skills (8 skills)**](https://github.com/sensai-academy/sensai-free-skills/tree/main/skills) | Small text checks for AI search: facts, sources, clear sections, answer first | [sensai-academy/sensai-free-skills](https://github.com/sensai-academy/sensai-free-skills) |
 
 </details>
 
@@ -500,7 +523,7 @@ Writing that sells and reads like a person.
 | [**copywriting**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) | Homepage, landing, pricing, product copy | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | [**copy-editing**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing) | Edits and refreshes existing copy | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 
-<details><summary><b>Show all 21 copywriting skills</b></summary>
+<details><summary><b>Show all 26 copywriting skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -522,6 +545,11 @@ Writing that sells and reads like a person.
 | [**brand-copywriter**](https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter) | Marketing copy on proven frameworks | [ognjengt/founder-skills](https://github.com/ognjengt/founder-skills) |
 | [**headline-matrix**](https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/headline-matrix) | Headline variations across angles | [realkimbarrett/advertising-skills](https://github.com/realkimbarrett/advertising-skills) |
 | [**write-copy / write-longform**](https://github.com/hungv47/meta-skills/tree/main/skills/write-copy) | Finished product-marketing copy and long-form pieces | [hungv47/meta-skills](https://github.com/hungv47/meta-skills) |
+| [**humanize (2 skills)**](https://github.com/harshaneel/humanize/tree/main/plugins/humanize/skills) | Checks a text for AI tells, then rewrites it to sound human | [harshaneel/humanize](https://github.com/harshaneel/humanize) |
+| [**unslop**](https://github.com/theclaymethod/unslop) | Finds and removes AI writing patterns, can learn your voice | [theclaymethod/unslop](https://github.com/theclaymethod/unslop) |
+| [**sepia (6 skills)**](https://github.com/Nanako0129/sepia/tree/main/skills) | Removes AI tone: review only, light edit or full rewrite | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) |
+| [**shuorenhua**](https://github.com/MrGeDiao/shuorenhua/tree/main/skills/shuorenhua) | Removes AI tone from Chinese and English drafts, keeps your voice (instructions in Chinese) | [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) |
+| [**writing-dna-skill**](https://github.com/larashero3-dotcom/writing-dna-skill) | Learns a writing style from at least 20 articles. Non-commercial license | [larashero3-dotcom/writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) |
 
 </details>
 
@@ -586,7 +614,7 @@ Ads that convert, scripts for UGC videos.
 | [**ads**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads) | Google, Meta, LinkedIn, X ad campaigns | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | [**video**](https://github.com/coreyhaines31/marketingskills/tree/main/skills/video) | AI and programmatic video production | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 
-<details><summary><b>Show all 15 ugc & ads skills</b></summary>
+<details><summary><b>Show all 18 ugc & ads skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -602,6 +630,9 @@ Ads that convert, scripts for UGC videos.
 | [**create-paid-campaign**](https://github.com/hungv47/meta-skills/tree/main/skills/create-paid-campaign) | Focused paid-media tests on Meta, Google, LinkedIn, TikTok | [hungv47/meta-skills](https://github.com/hungv47/meta-skills) |
 | [**creator-ugc-marketing**](https://github.com/Eronred/aso-skills/tree/main/skills/creator-ugc-marketing) | Plans and briefs creator and UGC campaigns | [Eronred/aso-skills](https://github.com/Eronred/aso-skills) |
 | [**arcads-claude-code (9 skills)**](https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial/tree/main/shared/skills) | Clone and build image and video ads, publish them to Meta paused (needs an Arcads API key) | [mrpaidsocial/arcads-claude-code-mrpaidsocial](https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial) |
+| [**ai-avatar-video**](https://github.com/creatify-ai/ai-avatar-video) | From Creatify: talking-head videos with AI presenters. Uses their service | [creatify-ai/ai-avatar-video](https://github.com/creatify-ai/ai-avatar-video) |
+| [**ai-avatar**](https://github.com/feicaiclub/ai-avatar-skill/tree/main/skills/ai-avatar) | Photos plus a script become a dubbed presenter video (instructions in Chinese) | [feicaiclub/ai-avatar-skill](https://github.com/feicaiclub/ai-avatar-skill) |
+| [**drama-song-ad**](https://github.com/holy-templar/drama-song-ad) | A long ad sung as a drama, from script to finished video | [holy-templar/drama-song-ad](https://github.com/holy-templar/drama-song-ad) |
 
 </details>
 
@@ -618,7 +649,7 @@ Videos and animation written as code.
 | [**reverse-any-video**](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video) | Rebuilds any video file as an editable HyperFrames project, checked frame by frame | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | [**hyperframes-registry**](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry) | About 450 ready blocks: transitions, titles, kinetic type, charts, 3D, camera moves | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 
-<details><summary><b>Show all 52 video skills</b></summary>
+<details><summary><b>Show all 57 video skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -671,6 +702,11 @@ Videos and animation written as code.
 | [**Generative-Media-Skills (60 skills)**](https://github.com/SamurAIGPT/Generative-Media-Skills) | Image, video and audio generation recipes: ads, product shots, character stories, clipping (runs on the muapi service) | [SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) |
 | [**soundza**](https://github.com/soundza/soundza-mcp/tree/main/skills/soundza) | Finds and adds free sound effects, ambience and music to a game, video or app | [soundza/soundza-mcp](https://github.com/soundza/soundza-mcp) |
 | [**magi2-prompt-guide-skill**](https://github.com/SandAI-org/magi-skills/tree/main/skills/magi2-prompt-guide-skill) | Official Sand AI: turns an idea, script or reference into a timed MAGI-2 video prompt with camera and sound (text only, no API key) | [SandAI-org/magi-skills](https://github.com/SandAI-org/magi-skills) |
+| [**comfyui-mcp (42 skills)**](https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills) | Runs ComfyUI for you: images, video, LoRA training, model setup | [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) |
+| [**videocaptioner**](https://github.com/WEIFENG2333/VideoCaptioner/tree/master/skills) | Transcribes, translates and burns subtitles into a video | [WEIFENG2333/VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) |
+| [**seedance-2-5-video-director**](https://github.com/liyue-aigc/seedance-2-5-video-director) | Scripts and prompts for Seedance 2.5 | [liyue-aigc/seedance-2-5-video-director](https://github.com/liyue-aigc/seedance-2-5-video-director) |
+| [**h3-storyboard**](https://github.com/phileiny/h3-storyboard-skill/tree/main/skills/h3-storyboard) | Turns a script into a MiniMax H3 shot list with facial acting | [phileiny/h3-storyboard-skill](https://github.com/phileiny/h3-storyboard-skill) |
+| [**youtube-automation**](https://github.com/eat-pray-ai/yutu/tree/main/skills/youtube-automation) | Uploads videos, manages playlists, titles and channel settings on YouTube | [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) |
 
 </details>
 
@@ -771,7 +807,7 @@ PRDs, strategy, C-level thinking.
 | [**grill-with-docs**](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) | Stress-tests a plan and writes ADRs | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [**prd / product-manager / roadmap-communicator**](https://github.com/alirezarezvani/claude-skills) | Product management pack | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) |
 
-<details><summary><b>Show all 30 product skills</b></summary>
+<details><summary><b>Show all 31 product skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -802,6 +838,7 @@ PRDs, strategy, C-level thinking.
 | [**twenty-crm (5 skills)**](https://github.com/twentyhq/twenty/tree/agent-skills/skills) | Official Twenty, the open-source CRM: read your records in plain tables, build and publish CRM apps | [twentyhq/twenty](https://github.com/twentyhq/twenty) |
 | [**erpnext-print-formats**](https://github.com/frappe/erpnext/tree/develop/skills/erpnext-print-formats) | Official ERPNext: invoices, orders and receipts whose totals and taxes add up (use with print-formats) | [frappe/erpnext](https://github.com/frappe/erpnext) |
 | [**print-formats**](https://github.com/frappe/frappe/tree/develop/skills/print-formats) | Official Frappe: design a printed document or PDF layout and check it by rendering | [frappe/frappe](https://github.com/frappe/frappe) |
+| [**naming**](https://github.com/glacierphonk/naming) | Names for products, apps, brands and open-source projects | [glacierphonk/naming](https://github.com/glacierphonk/naming) |
 
 </details>
 
@@ -843,7 +880,7 @@ Second brain, notes, deep research.
 | [**defuddle**](https://github.com/kepano/obsidian-skills) | Any web page to clean Markdown | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) |
 | [**notebooklm**](https://github.com/pleaseprompto/notebooklm-skill) | Query your NotebookLM notebooks from Claude Code | [pleaseprompto/notebooklm-skill](https://github.com/pleaseprompto/notebooklm-skill) |
 
-<details><summary><b>Show all 25 research skills</b></summary>
+<details><summary><b>Show all 31 research skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -869,6 +906,12 @@ Second brain, notes, deep research.
 | [**ai-writing-skills (7 skills)**](https://github.com/HeartWise-AI/ai-writing-skills) | Medical research papers, protocols and grant applications | [HeartWise-AI/ai-writing-skills](https://github.com/HeartWise-AI/ai-writing-skills) |
 | [**claude-teacher (17 skills)**](https://github.com/yarikleto/claude-teacher-plugin/tree/main/skills) | A tutor that explains, quizzes, makes flashcards and remembers your progress | [yarikleto/claude-teacher-plugin](https://github.com/yarikleto/claude-teacher-plugin) |
 | [**EdgarTools**](https://github.com/dgunning/edgartools/tree/main/edgar/ai/skills/core) | Reads US company filings from the SEC: 10-K, 8-K, financials, insider trades, fund holdings | [dgunning/edgartools](https://github.com/dgunning/edgartools) |
+| [**minutes (25 skills)**](https://github.com/silverstein/minutes) | Records meetings on your own computer, then briefs, recaps and search | [silverstein/minutes](https://github.com/silverstein/minutes) |
+| [**arxiv-mcp-server**](https://github.com/blazickjp/arxiv-mcp-server/tree/main/skills/arxiv-mcp-server) | Finds, compares and reads arXiv papers, section by section | [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) |
+| [**video-transcribe**](https://github.com/wendy7756/AI-Video-Transcriber/tree/main/skills/video-transcribe) | Text and summary of a video or podcast from a link | [wendy7756/AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) |
+| [**podcast**](https://github.com/zarazhangrui/personalized-podcast) | Turns any text into a podcast with two AI hosts | [zarazhangrui/personalized-podcast](https://github.com/zarazhangrui/personalized-podcast) |
+| [**timesfm-forecasting**](https://github.com/google-research/timesfm/tree/master/timesfm-forecasting) | From Google Research: forecasts from past numbers, no training | [google-research/timesfm](https://github.com/google-research/timesfm) |
+| [**tabpfn**](https://github.com/PriorLabs/TabPFN) | Official TabPFN: predictions from ordinary tables | [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) |
 
 </details>
 
@@ -896,7 +939,7 @@ For people building agents.
 | [**context-optimization**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Context budgeting so the agent doesn't degrade | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 | [**context-compression**](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | Compaction for long sessions | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) |
 
-<details><summary><b>Show all 32 ai agents skills</b></summary>
+<details><summary><b>Show all 35 ai agents skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -929,10 +972,13 @@ For people building agents.
 | [**cao-supervisor-protocols / cao-workflow**](https://github.com/awslabs/cli-agent-orchestrator/tree/main/agent-plugin/cao/skills/cao-supervisor-protocols) | AWS CLI Agent Orchestrator: one boss agent runs Claude Code, Codex and Kiro workers | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) |
 | [**skillopt-sleep**](https://github.com/microsoft/SkillOpt/tree/main/plugins/claude-code/skills/skillopt-sleep) | Microsoft project: reviews past sessions and improves your skills from them | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) |
 | [**inference-optimisation**](https://github.com/sybil-solutions/inference-optimisation-skill/tree/main/skills/inference-optimisation) | Speeds up a local model step by step on your own hardware | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) |
+| [**trl-training**](https://github.com/huggingface/trl/tree/main/skills/trl-training) | Official Hugging Face: fine-tune language models with TRL | [huggingface/trl](https://github.com/huggingface/trl) |
+| [**unsloth-buddy**](https://github.com/TYH-labs/unsloth-buddy) | Walks you through fine-tuning a model with Unsloth | [TYH-labs/unsloth-buddy](https://github.com/TYH-labs/unsloth-buddy) |
+| [**agent-skills (24 skills)**](https://github.com/jwynia/agent-skills/tree/main/skills) | Thinking, teaching, speeches, lyrics and project context | [jwynia/agent-skills](https://github.com/jwynia/agent-skills) |
 
 </details>
 
-<details><summary><b>🔧 Plus 57 open-source tools for this niche</b></summary>
+<details><summary><b>🔧 Plus 59 open-source tools for this niche</b></summary>
 
 | Tool | What it does | ⭐ | License |
 |---|---|---|---|
@@ -993,6 +1039,8 @@ For people building agents.
 | [**memvid**](https://github.com/memvid/memvid) | Keeps an agent's memory in a single portable file. | 18k | Apache-2.0 |
 | [**MineContext**](https://github.com/volcengine/MineContext) | Watches your work context and offers help at the right time. | 6k | Apache-2.0 |
 | [**GPTCache**](https://github.com/zilliztech/GPTCache) | Caches model answers to similar questions so you pay less. | 8k | MIT |
+| [**monid**](https://github.com/monid-ai/monid) | One key for many data tools: web search, TikTok, Reddit, YouTube. A small free limit, then you pay per call. | 6k | MIT |
+| [**awesome-free-ai-apis**](https://github.com/RitOnchain/awesome-free-ai-apis) | A list of AI providers that give free API requests, with their limits. | 4k | see repo |
 
 </details>
 
@@ -1070,7 +1118,7 @@ A whole game team for your agent: director, designer, engine devs, artists, anim
 | [**awesome-gamedev-agent-skills (83 skills)**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills) | The game designer: Godot, Unity, Unreal, Roblox, Three.js and more, plus genres, game feel, AI and level design | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
 | [**unity-mcp-skill**](https://github.com/CoplayDev/unity-mcp/tree/beta/unity-mcp-skill) | Drives the Unity editor through Unity MCP (needs the MCP server) | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) |
 
-<details><summary><b>Show all 23 game studio skills</b></summary>
+<details><summary><b>Show all 28 game studio skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -1094,6 +1142,11 @@ A whole game team for your agent: director, designer, engine devs, artists, anim
 | [**postprocessing (app)**](https://github.com/pmndrs/postprocessing) | Cinematic look: bloom, depth of field and color effects for Three.js | [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) |
 | [**howler.js (app)**](https://github.com/goldfire/howler.js) | Game audio in the browser: music, sound sprites and 3D sound | [goldfire/howler.js](https://github.com/goldfire/howler.js) |
 | [**unreal-engine-skills (3 skills)**](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin/tree/main/skills) | Epic's own skills for working in the Unreal editor through MCP | [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) |
+| [**phaser (33 skills)**](https://github.com/phaserjs/phaser/tree/master/skills) | Official Phaser 4: scenes, physics, animation, sound, input for browser games | [phaserjs/phaser](https://github.com/phaserjs/phaser) |
+| [**anyscene**](https://github.com/apekshik/anyscene) | A photoreal Blender scene from one paragraph. Uses paid models on fal | [apekshik/anyscene](https://github.com/apekshik/anyscene) |
+| [**use-mifblender**](https://github.com/mifsopo1/MifBlender) | Runs Blender for you: modeling, materials, light, animation, export | [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) |
+| [**gaussian-splat-to-blender-nodes**](https://github.com/gokayfem/gaussian-splat-to-blender-nodes/tree/main/skills/gaussian-splat-to-blender-nodes) | Rebuilds a Gaussian splat as an editable Blender scene | [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes) |
+| [**three-live (3 skills)**](https://github.com/google/three-live) | From Google: interactive 3D scenes, product viewers and buildings in Three.js | [google/three-live](https://github.com/google/three-live) |
 
 </details>
 
@@ -1118,7 +1171,7 @@ Contracts, research, patents and court work. A skill is not a lawyer: check ever
 | [**awesome-legal-skills (654 skills)**](https://github.com/lawve-ai/awesome-legal-skills) | Collection of legal skills from many authors and countries, licenses differ per skill | [lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills) |
 | [**legal-ai-skills (441 skills)**](https://github.com/rohasnagpal/legal-ai-skills/tree/main/plugins/legal-ai-skills) | Legal research, disputes, arbitration and compliance, with country-specific checkers | [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) |
 
-<details><summary><b>Show all 8 legal skills</b></summary>
+<details><summary><b>Show all 9 legal skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -1127,6 +1180,7 @@ Contracts, research, patents and court work. A skill is not a lawyer: check ever
 | [**Claude-Patent-Creator (17 skills)**](https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills) | Prior-art search, claims, diagrams and patent drafts | [RobThePCGuy/Claude-Patent-Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator) |
 | [**bettercallclaude (19 skills)**](https://github.com/fedec65/bettercallclaude/tree/main/bettercallclaude/skills) | For Swiss lawyers: research, citations, drafting, legal translation | [fedec65/bettercallclaude](https://github.com/fedec65/bettercallclaude) |
 | [**claude-fuer-deutsches-recht (2047 skills)**](https://github.com/Klotzkette/claude-fuer-deutsches-recht) | German law, in German. The author calls it experimental | [Klotzkette/claude-fuer-deutsches-recht](https://github.com/Klotzkette/claude-fuer-deutsches-recht) |
+| [**commercial-legal-pl**](https://github.com/apiotrowski-afk/commercial-legal-pl) | Contracts under Polish law: B2B, IT, IP, NDA (in Polish) | [apiotrowski-afk/commercial-legal-pl](https://github.com/apiotrowski-afk/commercial-legal-pl) |
 
 </details>
 
@@ -1143,13 +1197,17 @@ Novels, screenplays and AI short dramas.
 | [**story-skills (25 skills)**](https://github.com/danjdewhurst/story-skills/tree/main/skills) | A whole book in markdown: premise, plot, characters, chapters, line edits, submission | [danjdewhurst/story-skills](https://github.com/danjdewhurst/story-skills) |
 | [**screenwriting-skills (27 skills)**](https://github.com/jtydhr88/screenwriting-skills/tree/main/plugins/screenwriting/skills) | Film and TV scripts: structure, dialogue, sitcoms, series bibles (written in Chinese, answers in your language) | [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) |
 
-<details><summary><b>Show all 6 stories skills</b></summary>
+<details><summary><b>Show all 10 stories skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
 | [**visual-storytelling-skills (8 skills)**](https://github.com/leynos/visual-storytelling-skills/tree/main/skills) | From prose to AI film: scene lists, shot specs, Kling and Seedance guides | [leynos/visual-storytelling-skills](https://github.com/leynos/visual-storytelling-skills) |
 | [**drama-skills (12 skills)**](https://github.com/zenstory-ai/drama-skills/tree/main/skills) | AI short dramas and motion comics from script to edit (in Chinese) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) |
 | [**shuohao-skills (7 skills)**](https://github.com/eternityspring/shuohao-skills/tree/main/skills) | Turns a novel into characters, outline, script and storyboard (in Chinese) | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) |
+| [**inkos**](https://github.com/Narcooo/inkos) | Novels, scripts and interactive games, with story memory (in Chinese) | [Narcooo/inkos](https://github.com/Narcooo/inkos) |
+| [**oh-story (14 skills)**](https://github.com/zenstory-ai/oh-story/tree/main/skills) | Web novels: market scan, outline, chapters, cover (in Chinese) | [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) |
+| [**storybook-generator**](https://github.com/weaiw/storybook-generator-skill) | Children's picture books with the same character on every page | [weaiw/storybook-generator-skill](https://github.com/weaiw/storybook-generator-skill) |
+| [**manga-maker**](https://github.com/TTDiang2/TT_AutoManga/tree/master/skills/manga-maker) | From one idea to finished comic pages | [TTDiang2/TT_AutoManga](https://github.com/TTDiang2/TT_AutoManga) |
 
 </details>
 
@@ -1166,6 +1224,16 @@ For people who build medical software or do research. Not for diagnosing yoursel
 | [**clinical-skills (26 skills)**](https://github.com/aizech/clinical-skills) | Radiology and hospital IT: report quality, DICOM, imaging AI checks, patient materials | [aizech/clinical-skills](https://github.com/aizech/clinical-skills) |
 | [**drug-discovery-skills (17 skills)**](https://github.com/huifer/drug-discovery-skills/tree/main/.claude/skills/drug-discovery) | Target validation, compound profiles, clinical trials and competitor pipelines | [huifer/drug-discovery-skills](https://github.com/huifer/drug-discovery-skills) |
 
+<details><summary><b>Show all 6 healthcare skills</b></summary>
+
+| Skill | What it does | Repo |
+|---|---|---|
+| [**openmed (74 skills)**](https://github.com/maziyarpanahi/openmed/tree/master/skills) | Medical text on your own hardware: remove patient data, extract terms, FHIR | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) |
+| [**LifeSciences (43 skills)**](https://github.com/GoogleCloudPlatform/LifeSciences/tree/main/applications/open-agentic-science-engine/skills) | From Google Cloud: drug discovery research, compounds, literature checks | [GoogleCloudPlatform/LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences) |
+| [**healthcare-agents (8 skills)**](https://github.com/ajhcs/healthcare-agents/tree/main/skills) | US hospital administration: denials, appeals, discharge, access | [ajhcs/healthcare-agents](https://github.com/ajhcs/healthcare-agents) |
+
+</details>
+
 <p align="right"><a href="#s0">↑ top</a></p>
 
 <a id="construction"></a>
@@ -1179,11 +1247,16 @@ Estimates, site paperwork and building models.
 | [**construction-agent-skills (46 skills)**](https://github.com/constructelligence-lab/construction-agent-skills/tree/main/skills) | Bids, daily reports, safety plans, drawing checks, exterior renders | [constructelligence-lab/construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) |
 | [**speckle (25 skills)**](https://github.com/FreekHeijting/Speckle-Claude-Skill-Package/tree/master/skills/source) | Speckle data platform: Revit, Rhino, Blender and Power BI connectors | [FreekHeijting/Speckle-Claude-Skill-Package](https://github.com/FreekHeijting/Speckle-Claude-Skill-Package) |
 
-<details><summary><b>Show all 4 construction skills</b></summary>
+<details><summary><b>Show all 9 construction skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
 | [**thatopen (18 skills)**](https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package/tree/main/skills/source) | Web viewers for building models (IFC) with ThatOpen Engine | [FreekHeijting/ThatOpen-Claude-Skill-Package](https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package) |
+| [**archlang (5 skills)**](https://github.com/ChanMeng666/archlang) | Floor plans from a written brief, with checks and PDF or DXF export | [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) |
+| [**gridline (30 skills)**](https://github.com/MakeItEzzz555/Gridline/tree/main/providers/claude/skills) | Architecture from brief to drawings, areas, BIM and site work | [MakeItEzzz555/Gridline](https://github.com/MakeItEzzz555/Gridline) |
+| [**freecad-ai (10 skills)**](https://github.com/ghbalf/freecad-ai/tree/master/skills) | 3D parts in FreeCAD: gears, enclosures, threads, sketch from a picture | [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai) |
+| [**autocad-mcp-premium**](https://github.com/U-C4N/Autocad-MCP/tree/main/plugin/skills/premium) | Precise AutoCAD drawings and edits through MCP | [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) |
+| [**rhino (2 skills)**](https://github.com/mcneel/RhinoAI/tree/rhino-9.x/cc-plugin/skills) | From the makers of Rhino: start one or several Rhino sessions for the agent | [mcneel/RhinoAI](https://github.com/mcneel/RhinoAI) |
 
 </details>
 
@@ -1772,7 +1845,7 @@ Free ways to learn AI, from first steps to production.
 
 ## 📚 Full index
 
-<details><summary><b>All 7824 skills, grouped by repo</b></summary>
+<details><summary><b>All 8236 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -1978,6 +2051,69 @@ Free ways to learn AI, from first steps to production.
 | [metabase/agent-skills](https://github.com/metabase/agent-skills) (16) | 65 | MIT | ai-governance-checklist, ai-readiness-checklist, metabase-cli, metabase-custom-viz, metabase-database-metadata, metabase-embedding-sso-implementation, metabase-full-app-to-modular-embedding-upgrade, metabase-learning, metabase-modular-embedding-to-modular-embedding-sdk-upgrade, metabase-modular-embedding-version-upgrade, metabase-rde, metabase-react-sdk-setup, metabase-representation-format, metabase-semantic-checker, metabase-static-embedding-to-guest-embedding-upgrade, metabase-whats-new |
 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) (29) | 34k | MIT | ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker |
 | [proflead/codex-skills-library](https://github.com/proflead/codex-skills-library) (61) | 175 | none stated | accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) (13) | 78k | MIT | openspec, openspec-apply-change, openspec-archive-change, openspec-bulk-archive-change, openspec-continue-change, openspec-explore, openspec-ff-change, openspec-new-change, openspec-onboard, openspec-propose, openspec-sync-specs, openspec-update-change, openspec-verify-change |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (1) | 167k | Apache-2.0 | graphify |
+| [revfactory/harness](https://github.com/revfactory/harness) (2) | 9k | Apache-2.0 | evolve, harness |
+| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (1) | 12k | MIT | visual-explainer |
+| [agent-sh/agnix](https://github.com/agent-sh/agnix) (1) | 537 | Apache-2.0 | agnix |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) (1) | 12k | MIT | cost |
+| [cathrynlavery/codex-skill](https://github.com/cathrynlavery/codex-skill) (1) | 238 | MIT | codex |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) (1) | 29k | MIT | promptfoo-evals |
+| [callstack/agent-device](https://github.com/callstack/agent-device) (4) | 6k | MIT | agent-device, android-emulator, dogfood, ios-simulator |
+| [software-mansion/argent](https://github.com/software-mansion/argent) (6) | 3k | Apache-2.0 | argent-create-e2e, argent-lens, argent-metro-debugger, argent-profiler, argent-targets, argent-ui-testing |
+| [mobile-next/mobilewright](https://github.com/mobile-next/mobilewright) (3) | 566 | Apache-2.0 | mobilewright-migrate-from-appium, mobilewright-migrate-from-maestro, mobilewright-write-tests |
+| [lycorp-jp/sim-use](https://github.com/lycorp-jp/sim-use) (1) | 2k | Apache-2.0 | sim-use |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) (1) | 47k | Apache-2.0 | developing-with-streamlit |
+| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (1) | 29k | Apache-2.0 | fastmcp-server |
+| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) (1) | 24k | AGPL-3.0 | skyvern |
+| [browserbase/stagehand](https://github.com/browserbase/stagehand) (1) | 26k | MIT | browse |
+| [dekart-xyz/geosql](https://github.com/dekart-xyz/geosql) (1) | 694 | MIT | geosql |
+| [usestrix/strix](https://github.com/usestrix/strix) (9) | 84k | Apache-2.0 | api-security-testing, application-security-testing, ci-security-scanning-with-strix, find-security-vulnerabilities-in-code, fix-security-vulnerabilities-with-strix, managed-pentesting-with-strix, owasp-top-10-testing, penetration-testing-with-strix, web-app-penetration-testing |
+| [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics) (2) | 221 | see repo | forensify, repo-forensics |
+| [microsoft/flint-chart](https://github.com/microsoft/flint-chart) (5) | 5k | MIT | flint-chart-author, flint-app-author, flint-board-author, flint-interaction-author, flint-theme-author |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) (1) | 37k | MIT | gpt-image-2-style-library |
+| [sensai-academy/sensai-free-skills](https://github.com/sensai-academy/sensai-free-skills) (8) |  | MIT | bluf-generator, chunk-optimizer, claim-source-checker, eav-extractor, eeat-evaluator, information-density-checker, lexical-expander, query-expansion |
+| [harshaneel/humanize](https://github.com/harshaneel/humanize) (2) | 691 | MIT | ai-check, humanize |
+| [theclaymethod/unslop](https://github.com/theclaymethod/unslop) (1) | 1k | none stated | unslop |
+| [Nanako0129/sepia](https://github.com/Nanako0129/sepia) (6) | 4k | MIT | sepia, sepia-hemingway, sepia-recreate, sepia-refactor, sepia-review, sepia-write |
+| [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) (1) | 3k | MIT | shuorenhua |
+| [larashero3-dotcom/writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) (1) | 4k | PolyForm Noncommercial | writing-dna-skill |
+| [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) (42) | 1k | MIT | ai-toolkit-trainer, anima-base, anima-lora-trainer, civitai, color-correction, comfyui-core, comfyui-frontend-extensions, comfyui-launch-flags, comfyui-node-registry, debug-render, director, ernie-image, flux-txt2img, ideogram-ultra, installer-packs, krea2-identity-edit, krea2-txt2img, local-llm-free, lora-manager, ltx-director, ltxv2-video, minimax-h3-video, model-compatibility, model-registry, panel-node-pack-sync, panel-operations, prompt-engineering, qwen-image-edit, qwen-txt2img, report-bug, rgthree, train-character-lora, triton-sageattention, troubleshooting, video-extend, video-upscale, wan-flf-video, wan-multitalk, wan-scail-replacement, wan-t2v-video, workflow-layout, z-image-txt2img |
+| [WEIFENG2333/VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) (1) | 17k | GPL-3.0 | videocaptioner |
+| [liyue-aigc/seedance-2-5-video-director](https://github.com/liyue-aigc/seedance-2-5-video-director) (1) | 996 | MIT | seedance-2-5-video-director |
+| [phileiny/h3-storyboard-skill](https://github.com/phileiny/h3-storyboard-skill) (1) | 210 | MIT | h3-storyboard |
+| [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) (1) | 786 | Apache-2.0 | youtube-automation |
+| [creatify-ai/ai-avatar-video](https://github.com/creatify-ai/ai-avatar-video) (1) | 43 | MIT | ai-avatar-video |
+| [feicaiclub/ai-avatar-skill](https://github.com/feicaiclub/ai-avatar-skill) (1) | 115 | MIT | ai-avatar |
+| [holy-templar/drama-song-ad](https://github.com/holy-templar/drama-song-ad) (1) | 42 | MIT | drama-song-ad |
+| [glacierphonk/naming](https://github.com/glacierphonk/naming) (1) | 162 | MIT | naming |
+| [silverstein/minutes](https://github.com/silverstein/minutes) (25) | 2k | MIT | minutes-brief, minutes-cleanup, minutes-copilot, minutes-debrief, minutes-graph, minutes-ideas, minutes-ingest, minutes-lint, minutes-list, minutes-live-sidekick, minutes-mcp-recall, minutes-mirror, minutes-note, minutes-prep, minutes-recap, minutes-record, minutes-release-notes, minutes-search, minutes-setup, minutes-tag, minutes-verify, minutes-video-review, minutes-weekly, minutes-x1-closeout, minutes-x1-send-meeting |
+| [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) (1) | 3k | Apache-2.0 | arxiv-mcp-server |
+| [wendy7756/AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) (1) | 3k | Apache-2.0 | video-transcribe |
+| [zarazhangrui/personalized-podcast](https://github.com/zarazhangrui/personalized-podcast) (1) | 447 | none stated | podcast |
+| [google-research/timesfm](https://github.com/google-research/timesfm) (1) | 37k | Apache-2.0 | timesfm-forecasting |
+| [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) (1) | 9k | Apache-2.0 | tabpfn |
+| [huggingface/trl](https://github.com/huggingface/trl) (1) | 20k | Apache-2.0 | trl-training |
+| [TYH-labs/unsloth-buddy](https://github.com/TYH-labs/unsloth-buddy) (1) | 289 | MIT | unsloth-buddy |
+| [jwynia/agent-skills](https://github.com/jwynia/agent-skills) (24) | 214 | none stated | joke-engineering, lyric-diagnostic, musical-dna, product-analysis, document-to-narration, technology-impact, presentation-design, speech-adaptation, competency-builder, gentle-teaching, brainstorming, naming, agent-bootstrap, context-network, context-retrospective, good-thinking, skill-builder, skill-integrator, task-breakdown, mastra-hono, config-scan, dependency-scan, secrets-scan, security-scan |
+| [phaserjs/phaser](https://github.com/phaserjs/phaser) (33) | 41k | MIT | actions-and-utilities, animations, audio-and-sound, cameras, curves-and-paths, custom-rendering, data-manager, events-system, filters-and-postfx, game-object-components, game-setup-and-config, geometry-and-math, graphics-and-shapes, groups-and-containers, input-keyboard-mouse-touch, lighting, loading-assets, masks-and-stencils, particles, phaser4-core, physics-arcade, physics-matter, render-textures, scale-and-responsive, scenes, sprites-and-images, text-and-bitmaptext, tilemaps, time-and-timers, tweens, v3-to-v4-migration, v4-new-features, world3d |
+| [apekshik/anyscene](https://github.com/apekshik/anyscene) (1) | 577 | MIT | anyscene |
+| [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) (1) | 440 | see repo | use-mifblender |
+| [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes) (1) | 96 | MIT | gaussian-splat-to-blender-nodes |
+| [google/three-live](https://github.com/google/three-live) (3) | 676 | Apache-2.0 | three-live-architecture, three-live-authoring, three-live-plugin-dev |
+| [apiotrowski-afk/commercial-legal-pl](https://github.com/apiotrowski-afk/commercial-legal-pl) (1) | 208 | Apache-2.0 | commercial-legal-pl |
+| [Narcooo/inkos](https://github.com/Narcooo/inkos) (1) | 12k | AGPL-3.0 | inkos |
+| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) (14) | 10k | MIT | browser-cdp, story, story-cover, story-deslop, story-import, story-long-analyze, story-long-scan, story-long-write, story-publish, story-review, story-setup, story-short-analyze, story-short-scan, story-short-write |
+| [weaiw/storybook-generator-skill](https://github.com/weaiw/storybook-generator-skill) (1) | 59 | MIT | storybook-generator |
+| [TTDiang2/TT_AutoManga](https://github.com/TTDiang2/TT_AutoManga) (1) | 104 | MIT | manga-maker |
+| [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) (74) | 6k | Apache-2.0 | annotating-variants, ask-openmed, assembling-fhir-bundles, auditing-deid-leakage, auditing-deidentification-runs, auditing-part11-trails, auditing-safe-harbor-checklist, auditing-subgroup-fairness, authoring-model-cards, batch-processing-clinical-text, benchmark-pii-recall, benchmarking-clinical-ner, bridging-presidio-and-spacy, building-gold-corpus, building-patient-timelines, building-with-openmed, checking-hipaa-compliance, choosing-openmed-models, coding-hcc-risk-adjustment, coding-icd10, computing-ecqms, configuring-privacy-policies, defining-cohort-phenotypes, deidentify-a-dataset, deidentifying-clinical-text, deidentifying-multilingual-text, deploying-openmed-mcp, detecting-pv-signals, enforcing-nophi-logging, etl-to-omop-cdm, evaluating-with-leakage-gates, exporting-bulk-fhir, exporting-to-fhir, extract-clinical-entities-to-fhir, extracting-clinical-entities, extracting-dicom-metadata, extracting-lab-tables, extracting-pii-entities, extracting-sdoh, fetching-fhir-resources, gating-deid-leakage, generating-synthea-data, generating-synthetic-surrogates, ingesting-clinical-documents, linking-umls-concepts, loading-openmed-models, mapping-loinc, mapping-to-snomed, mining-pubmed-literature, normalizing-rxnorm, parsing-ccda-documents, parsing-hl7v2-messages, parsing-lab-values, parsing-trial-eligibility, pick-a-pii-model, pseudonymizing-for-gdpr, querying-openfda-labels, querying-terminology-service, reconciling-problem-lists, reidentifying-text, reporting-adverse-events, resolving-clinical-context, reviewing-reidentification-risk, running-openmed-ondevice, running-zeroshot-ner, scaffolding-smart-on-fhir, searching-clinicaltrials, segmenting-clinical-sections, serving-openmed-rest-api, setup-openmed, shifting-clinical-dates, structuring-radiology-reports, summarizing-clinical-notes, validating-us-core |
+| [GoogleCloudPlatform/LifeSciences](https://github.com/GoogleCloudPlatform/LifeSciences) (43) | 65 | Apache-2.0 | admet-property-prediction, artifact-conventions, binding-mode-analysis, bioactivity-landscape, brain-atlas, citation-resolution, citation-verification, competitive-differentiation, compound-identity-resolution, compound-property-profile, debate-protocol, disease-transcriptomics, elo-tournament, evolution-operators, hypex-tool-setup, hypothesis-entry, hypothesis-run-corpus, hypothesis-schema, in-vivo-pk-analysis, literature-search, manufacturing-feasibility, meta-review-protocol, model-organism-phenotype, oase-hillclimb, pocket-druggability, preclinical-safety-assessment, program-state-management, protein-structure-confidence, proximity-protocol, regulatory-variant-effect, review-rubric, run-protocol, safety-screen, sar-series-analysis, single-cell-expression, site-generation, stage1-gate-evaluation, structure-screening, structure-similarity-search, target-genetic-evidence, tissue-expression-profile, tournament-corpus, scion |
+| [ajhcs/healthcare-agents](https://github.com/ajhcs/healthcare-agents) (8) | 58 | Apache-2.0 | healthcare-agents, healthcare-ambulatory-access-backlog, healthcare-denial-spike-workup, healthcare-discharge-barrier-workplan, healthcare-payer-contract-underpayment-review, healthcare-prior-authorization-appeal-workup, healthcare-survey-readiness-gap-review, healthcare-workflow-builder |
+| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) (5) | 493 | MIT | archlang, archlang-brief-to-plan, archlang-edit-plan, archlang-export, archlang-review-plan |
+| [MakeItEzzz555/Gridline](https://github.com/MakeItEzzz555/Gridline) (30) | 61 | MIT | architectural-drawing-generation, architecture-orchestrator, architecture-programming, architecture-red-team, area-quantity-audit, autocad-dwg-workflow, building-envelope-performance, cad-bim-automation, civil-site-design, concept-design-review, concept-schematic-design, construction-administration, construction-documentation, cost-planning-value-engineering, drawing-qa, handover-fm-postoccupancy, interior-fitout-design, life-safety-accessibility, materials-specifications, mep-coordination, openbim-ifc-coordination, precedent-research, presentation-review, revit-workflow, rhino-grasshopper-workflow, site-analysis-feasibility, site-regulation-research, structural-coordination, sustainability-daylight-energy, visualization-rendering |
+| [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai) (10) | 687 | LGPL-2.1 | create-validation, enclosure, fastener-hole, gear, lattice, optimize-skill, partdesign-modeling, sketch-from-image, skill-creator, thread-insert |
+| [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) (1) | 784 | MIT | autocad-mcp-premium |
+| [mcneel/RhinoAI](https://github.com/mcneel/RhinoAI) (2) | 472 | MIT | launch-rhino, launch-rhinos |
 
 </details>
 
@@ -1985,8 +2121,9 @@ Free ways to learn AI, from first steps to production.
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.
+- 64 more skill repos added on 2026-12-31 come from a second, full pass over every GitHub link in the open aiskilltree list by @unicodef1wn. We took only repo names. Descriptions are ours, and each install command was checked with the skills CLI.
 - 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.
-- Of the 486 open-source tools, all but MAGI-2 and MCP for Blender (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
+- Of the 488 open-source tools, all but MAGI-2, MCP for Blender, Monid and awesome-free-ai-apis (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn, @ergodonx on X.
 

@@ -159,6 +159,8 @@ ai-agents | volcengine/OpenViking | 44294 | AGPL-3.0 | One store for an agent's 
 ai-agents | memvid/memvid | 17579 | Apache-2.0 | Keeps an agent's memory in a single portable file.
 ai-agents | volcengine/MineContext | 5571 | Apache-2.0 | Watches your work context and offers help at the right time.
 ai-agents | zilliztech/GPTCache | 8246 | MIT | Caches model answers to similar questions so you pay less.
+ai-agents | monid-ai/monid | 5650 | MIT | One key for many data tools: web search, TikTok, Reddit, YouTube. A small free limit, then you pay per call.
+ai-agents | RitOnchain/awesome-free-ai-apis | 3513 | see repo | A list of AI providers that give free API requests, with their limits.
 training | HumanSignal/label-studio | 28953 | Apache-2.0 | Labels text, images, audio and video for training data.
 training | pytorch/pytorch | 106563 | see repo | The most used deep learning framework in research.
 training | tensorflow/tensorflow | 200449 | Apache-2.0 | Google's framework for training and deploying neural networks.
