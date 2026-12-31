@@ -253,3 +253,4 @@ rainbrot/claude-cook
 Yeachan-Heo/oh-my-codex
 composio-community/awesome-codex-skills
 proflead/codex-skills-library
+SandAI-org/magi-skills

@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-7797-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-739-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-7798-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-741-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-32-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -64,7 +64,7 @@ If you install nothing else, install these.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#s9"><h1>🎯</h1><b>UGC & Ads</b></a><br><sub>15 picks</sub></td>
-<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>67 picks</sub></td>
+<td align="center" width="25%"><a href="#s10"><h1>🎬</h1><b>Video</b></a><br><sub>69 picks</sub></td>
 <td align="center" width="25%"><a href="#s11"><h1>📄</h1><b>Docs</b></a><br><sub>36 picks</sub></td>
 <td align="center" width="25%"><a href="#s12"><h1>🚀</h1><b>Product</b></a><br><sub>26 picks</sub></td>
 </tr>
@@ -617,7 +617,7 @@ Videos and animation written as code.
 | [**reverse-any-video**](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video) | Rebuilds any video file as an editable HyperFrames project, checked frame by frame | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | [**hyperframes-registry**](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry) | About 450 ready blocks: transitions, titles, kinetic type, charts, 3D, camera moves | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 
-<details><summary><b>Show all 51 video skills</b></summary>
+<details><summary><b>Show all 52 video skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -669,10 +669,11 @@ Videos and animation written as code.
 | [**claude-animated-shorts**](https://github.com/mromidev/claude-animated-shorts) | One-minute vertical cartoon stories: 2D characters in a 3D world, three.js and Remotion | [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) |
 | [**Generative-Media-Skills (60 skills)**](https://github.com/SamurAIGPT/Generative-Media-Skills) | Image, video and audio generation recipes: ads, product shots, character stories, clipping (runs on the muapi service) | [SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) |
 | [**soundza**](https://github.com/soundza/soundza-mcp/tree/main/skills/soundza) | Finds and adds free sound effects, ambience and music to a game, video or app | [soundza/soundza-mcp](https://github.com/soundza/soundza-mcp) |
+| [**magi2-prompt-guide-skill**](https://github.com/SandAI-org/magi-skills/tree/main/skills/magi2-prompt-guide-skill) | Official Sand AI: turns an idea, script or reference into a timed MAGI-2 video prompt with camera and sound (text only, no API key) | [SandAI-org/magi-skills](https://github.com/SandAI-org/magi-skills) |
 
 </details>
 
-<details><summary><b>🔧 Plus 16 open-source tools for this niche</b></summary>
+<details><summary><b>🔧 Plus 17 open-source tools for this niche</b></summary>
 
 | Tool | What it does | ⭐ | License |
 |---|---|---|---|
@@ -692,6 +693,7 @@ Videos and animation written as code.
 | [**FastVideo**](https://github.com/hao-ai-lab/FastVideo) | Speeds up video generation and tuning. | 5k | Apache-2.0 |
 | [**TurboDiffusion**](https://github.com/thu-ml/TurboDiffusion) | Cuts the number of steps video models need. | 4k | Apache-2.0 |
 | [**lingbot-world**](https://github.com/Robbyant/lingbot-world) | Generates explorable video worlds. | 5k | Apache-2.0 |
+| [**MAGI-2**](https://github.com/SandAI-org/MAGI-2) | Open-weight model that makes video with sound from text, images or clips. Needs 8 large server GPUs. | 808 | non-commercial |
 
 </details>
 
@@ -1763,7 +1765,7 @@ Free ways to learn AI, from first steps to production.
 
 ## 📚 Full index
 
-<details><summary><b>All 7797 skills, grouped by repo</b></summary>
+<details><summary><b>All 7798 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -1960,6 +1962,7 @@ Free ways to learn AI, from first steps to production.
 | [lowwwbank/anything-to-course](https://github.com/lowwwbank/anything-to-course) (1) | 47 | MIT | anything-to-course |
 | [neilberget/fitness-skill](https://github.com/neilberget/fitness-skill) (1) | 7 | MIT | fitness-coach |
 | [rainbrot/claude-cook](https://github.com/rainbrot/claude-cook) (7) | 1 | MIT | chef, cook, fridge, meal-plan, nutrition-label, nutritionist, rescue |
+| [SandAI-org/magi-skills](https://github.com/SandAI-org/magi-skills) (1) | 31 | none stated | magi2-prompt-guide-skill |
 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) (29) | 34k | MIT | ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker |
 | [proflead/codex-skills-library](https://github.com/proflead/codex-skills-library) (61) | 175 | none stated | accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration |
 
@@ -1969,7 +1972,7 @@ Free ways to learn AI, from first steps to production.
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.
-- The 484 open-source tools were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
+- Of the 485 open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
 - Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn on X.
 

@@ -256,6 +256,7 @@ REPOS = {
     "lowwwbank/anything-to-course": (47, "MIT", "main"),
     "neilberget/fitness-skill": (7, "MIT", "main"),
     "rainbrot/claude-cook": (1, "MIT", "main"),
+    "SandAI-org/magi-skills": (31, "none stated", "main"),
     "Yeachan-Heo/oh-my-codex": (34019, "MIT", "main"),
     "composio-community/awesome-codex-skills": (17717, "none stated", "master"),
     "proflead/codex-skills-library": (175, "none stated", "master"),
@@ -628,6 +629,7 @@ SECTIONS = [
  ("claude-animated-shorts", "mromidev/claude-animated-shorts", "", "One-minute vertical cartoon stories: 2D characters in a 3D world, three.js and Remotion"),
  ("Generative-Media-Skills (60 skills)", "SamurAIGPT/Generative-Media-Skills", "", "Image, video and audio generation recipes: ads, product shots, character stories, clipping (runs on the muapi service)"),
  ("soundza", "soundza/soundza-mcp", "skills/soundza", "Finds and adds free sound effects, ambience and music to a game, video or app"),
+ ("magi2-prompt-guide-skill", "SandAI-org/magi-skills", "skills/magi2-prompt-guide-skill", "Official Sand AI: turns an idea, script or reference into a timed MAGI-2 video prompt with camera and sound (text only, no API key)"),
 ]),
 ("Docs, slides, spreadsheets", "Office files from plain language.", [
  ("pdf", A, "skills/pdf", "Read, merge, split, fill PDFs"),
@@ -1078,6 +1080,7 @@ INDEX = {
     "itsnyxdev/lumi-skill": "lumi",
     "lowwwbank/anything-to-course": "anything-to-course",
     "neilberget/fitness-skill": "fitness-coach",
+    "SandAI-org/magi-skills": "magi2-prompt-guide-skill",
     "rainbrot/claude-cook": "chef, cook, fridge, meal-plan, nutrition-label, nutritionist, rescue",
     "Yeachan-Heo/oh-my-codex": "ai-slop-cleaner, analyze, ask, autopilot, autoresearch, autoresearch-goal, best-practice-research, cancel, code-review, configure-notifications, deep-interview, design, doctor, git-master, hud, omx-setup, performance-goal, pipeline, plan, ralph, ralplan, skill, team, ultragoal, ultraqa, ultrawork, visual-ralph, wiki, worker",
     "proflead/codex-skills-library": "accessibility-basic-check, api-contract-checker, api-error-taxonomy, api-request-builder, architecture-review, buffer-api, bug-repro-plan, caching-strategy-helper, ci-failure-triage, cli-ux-improver, codebase-orientation, compliance-readiness, config-file-explainer, config-hardening, cost-optimization-review, cross-service-debugger, css-layout-helper, data-governance-check, data-structure-chooser, db-migration-reviewer, debugging-checklist, dependency-install-helper, dependency-risk-audit, dependency-upgrade-plan, domain-modeling, error-message-explainer, feature-flag-playbook, function-docstrings, git-basic-helper, graphql-query-optimizer, iac-reviewer, incident-postmortem, integration-test-planner, linter-fix-guide, log-summarizer, multi-region-strategy, observability-setup, org-standardization, performance-budgeting, performance-trace-guide, platform-migration-plan, pr-reviewer, queue-processing-patterns, readme-polish, refactor-roadmap, release-notes-drafter, reliability-slo-sla, roadmap-prioritization, scalability-assessment, security-quick-scan, simple-refactor, small-script-generator, sql-query-starter, system-design-draft, team-onboarding-guide, tech-debt-portfolio, threat-modeling, ticket-breakdown, unit-test-starter, vendor-evaluation, zero-downtime-migration",
@@ -1230,7 +1233,7 @@ def main():
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
     w("- 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.")
-    w(f"- The {len(TOOL_META)} open-source tools were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
+    w(f"- Of the {len(TOOL_META)} open-source tools, all but MAGI-2 (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")
     w("- Lists that pointed us to these repos: @Bober_smart, @Mr_Buzzoni, @zodchiii, @eng_khairallah1, @Mnilax, @e1genqq, @DDJCXX, @fayzonnn, @0xSanabi, @xelmio, @Y0urDumble, @diamai_, @replay_0x, @_Vasilievich_, @0x_kern, @0xGenAi, @coolerwave, @danikkk_wqs, @HoodieFade_, @birmeya, @unicodef1wn on X.\n")
     w('<p align="center"><sub>Made by <a href="https://x.com/f0rgent">@f0rgent</a> · Showing how AI agents actually do practical things + giving away the prompts</sub></p>'.replace('{CLAUDE}', CLAUDE))
