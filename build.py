@@ -47,7 +47,6 @@ REPOS = {
     "greensock/gsap-skills": (0, "MIT", "main"),
     "czlonkowski/n8n-skills": (0, "MIT", "main"),
     "addyosmani/agent-skills": (0, "MIT", "main"),
-    "safishamsi/graphify": (0, "Apache-2.0", "v8"),
     "browser-use/video-use": (0, "MIT", "main"),
     "digitalsamba/claude-code-video-toolkit": (0, "MIT", "main"),
     "typefully/agent-skills": (0, "MIT", "main"),
@@ -400,7 +399,6 @@ SECTIONS = [
  ("multi-reviewer-patterns", "wshobson/agents", "plugins/agent-teams/skills/multi-reviewer-patterns", "Parallel code review across several quality dimensions"),
  ("parallel-debugging", "wshobson/agents", "plugins/agent-teams/skills/parallel-debugging", "Debugs with competing hypotheses investigated in parallel"),
  ("changelog-generator", "ComposioHQ/awesome-claude-skills", "changelog-generator", "User-facing changelogs from git history"),
- ("graphify", "safishamsi/graphify", "", "Turns a codebase or any folder into a queryable knowledge graph"),
  ("statechart / create-formal-verification-skill", "cursor/plugins", "pstack/skills/statechart", "Lauren Tan's pstack: models state machines in TLA+ and finds logic bugs"),
  ("pstack (58 skills)", "cursor/plugins", "pstack", "Lauren Tan's skills for careful agent coding: arena, blast-radius, swarm, unslop"),
  ("claude-plugins-official (58 skills)", "anthropics/claude-plugins-official", "plugins", "Anthropic's own plugin directory: CLAUDE.md upkeep, setup advice, plugin and MCP server building, session reports"),
@@ -1075,7 +1073,6 @@ INDEX = {
  "greensock/gsap-skills": "gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils",
  "czlonkowski/n8n-skills": "n8n-agents, n8n-binary-and-data, n8n-code-javascript, n8n-code-python, n8n-code-tool, n8n-error-handling, n8n-expression-syntax, n8n-mcp-tools-expert, n8n-multi-instance, n8n-node-configuration, n8n-self-hosting, n8n-subworkflows, n8n-validation-expert, n8n-workflow-patterns, using-n8n-mcp-skills",
  "addyosmani/agent-skills": "api-and-interface-design, browser-testing-with-devtools, ci-cd-and-automation, code-review-and-quality, code-simplification, constraint-driven-development, context-engineering, debugging-and-error-recovery, deprecation-and-migration, documentation-and-adrs, doubt-driven-development, frontend-ui-engineering, git-workflow-and-versioning, idea-refine, incremental-implementation, interview-me, observability-and-instrumentation, performance-optimization, planning-and-task-breakdown, security-and-hardening, shipping-and-launch, source-driven-development, spec-driven-development, test-driven-development, using-agent-skills",
- "safishamsi/graphify": "graphify",
  "browser-use/video-use": "video-use, manim-video",
  "digitalsamba/claude-code-video-toolkit": "acestep, elevenlabs, ffmpeg, frontend-design, ideogram4, ltx2, moviepy, playwright-recording, qwen-edit, remotion-official, remotion, runpod, synthetic-ui-demo, video-toolkit",
  "typefully/agent-skills": "typefully",
@@ -1445,7 +1442,7 @@ def main():
     w("## 📝 Notes\n")
     w("- Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.")
     w("- 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.")
-    w("- 64 more skill repos added on 2026-12-31 come from a second, full pass over every GitHub link in the open aiskilltree list by @unicodef1wn. We took only repo names. Descriptions are ours, and each install command was checked with the skills CLI.")
+    w("- 63 more skill repos added on 2026-12-31 come from a second, full pass over every GitHub link in the open aiskilltree list by @unicodef1wn. We took only repo names. Descriptions are ours, and each install command was checked with the skills CLI.")
     w("- 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.")
     w(f"- Of the {len(TOOL_META)} open-source tools, all but MAGI-2, MCP for Blender, Monid and awesome-free-ai-apis (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.")
     w("- Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.")

@@ -41,7 +41,6 @@ Xquik-dev/tweetclaw
 greensock/gsap-skills
 czlonkowski/n8n-skills
 addyosmani/agent-skills
-safishamsi/graphify
 browser-use/video-use
 digitalsamba/claude-code-video-toolkit
 typefully/agent-skills

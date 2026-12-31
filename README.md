@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/cover-v6.png" alt="Every Claude skill you actually need" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-8236-1d7f86?style=flat-square" alt="skills">
-  <img src="https://img.shields.io/badge/repos-813-1d7f86?style=flat-square" alt="repos">
+  <img src="https://img.shields.io/badge/skills-8235-1d7f86?style=flat-square" alt="skills">
+  <img src="https://img.shields.io/badge/repos-812-1d7f86?style=flat-square" alt="repos">
   <img src="https://img.shields.io/badge/niches-32-1d7f86?style=flat-square" alt="niches">
   <img src="https://img.shields.io/badge/updated-dec%202026-e8b04a?style=flat-square" alt="updated">
   <img src="https://img.shields.io/badge/license-MIT-3c7d3c?style=flat-square" alt="license">
@@ -51,7 +51,7 @@ If you install nothing else, install these.
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>107 picks</sub></td>
+<td align="center" width="25%"><a href="#s1"><h1>💻</h1><b>Dev workflow</b></a><br><sub>106 picks</sub></td>
 <td align="center" width="25%"><a href="#s2"><h1>🧩</h1><b>Dev stacks</b></a><br><sub>55 picks</sub></td>
 <td align="center" width="25%"><a href="#s3"><h1>🛡️</h1><b>Security</b></a><br><sub>15 picks</sub></td>
 <td align="center" width="25%"><a href="#s4"><h1>🎨</h1><b>Design</b></a><br><sub>28 picks</sub></td>
@@ -128,7 +128,7 @@ How the agent plans, codes, reviews and ships.
 | [**writing-plans**](https://github.com/obra/superpowers/tree/main/skills/writing-plans) | Turns a spec into a step-by-step implementation plan | [obra/superpowers](https://github.com/obra/superpowers) |
 | [**executing-plans**](https://github.com/obra/superpowers/tree/main/skills/executing-plans) | Works through a plan inline, step by step | [obra/superpowers](https://github.com/obra/superpowers) |
 
-<details><summary><b>Show all 63 dev workflow skills</b></summary>
+<details><summary><b>Show all 62 dev workflow skills</b></summary>
 
 | Skill | What it does | Repo |
 |---|---|---|
@@ -172,7 +172,6 @@ How the agent plans, codes, reviews and ships.
 | [**multi-reviewer-patterns**](https://github.com/wshobson/agents/tree/main/plugins/agent-teams/skills/multi-reviewer-patterns) | Parallel code review across several quality dimensions | [wshobson/agents](https://github.com/wshobson/agents) |
 | [**parallel-debugging**](https://github.com/wshobson/agents/tree/main/plugins/agent-teams/skills/parallel-debugging) | Debugs with competing hypotheses investigated in parallel | [wshobson/agents](https://github.com/wshobson/agents) |
 | [**changelog-generator**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator) | User-facing changelogs from git history | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) |
-| [**graphify**](https://github.com/safishamsi/graphify) | Turns a codebase or any folder into a queryable knowledge graph | [safishamsi/graphify](https://github.com/safishamsi/graphify) |
 | [**statechart / create-formal-verification-skill**](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | Lauren Tan's pstack: models state machines in TLA+ and finds logic bugs | [cursor/plugins](https://github.com/cursor/plugins) |
 | [**pstack (58 skills)**](https://github.com/cursor/plugins/tree/main/pstack) | Lauren Tan's skills for careful agent coding: arena, blast-radius, swarm, unslop | [cursor/plugins](https://github.com/cursor/plugins) |
 | [**claude-plugins-official (58 skills)**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins) | Anthropic's own plugin directory: CLAUDE.md upkeep, setup advice, plugin and MCP server building, session reports | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
@@ -1845,7 +1844,7 @@ Free ways to learn AI, from first steps to production.
 
 ## 📚 Full index
 
-<details><summary><b>All 8236 skills, grouped by repo</b></summary>
+<details><summary><b>All 8235 skills, grouped by repo</b></summary>
 
 | Repo | ⭐ | License | Skills |
 |---|---|---|---|
@@ -1890,7 +1889,6 @@ Free ways to learn AI, from first steps to production.
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (8) |  | MIT | gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils |
 | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) (15) |  | MIT | n8n-agents, n8n-binary-and-data, n8n-code-javascript, n8n-code-python, n8n-code-tool, n8n-error-handling, n8n-expression-syntax, n8n-mcp-tools-expert, n8n-multi-instance, n8n-node-configuration, n8n-self-hosting, n8n-subworkflows, n8n-validation-expert, n8n-workflow-patterns, using-n8n-mcp-skills |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (25) |  | MIT | api-and-interface-design, browser-testing-with-devtools, ci-cd-and-automation, code-review-and-quality, code-simplification, constraint-driven-development, context-engineering, debugging-and-error-recovery, deprecation-and-migration, documentation-and-adrs, doubt-driven-development, frontend-ui-engineering, git-workflow-and-versioning, idea-refine, incremental-implementation, interview-me, observability-and-instrumentation, performance-optimization, planning-and-task-breakdown, security-and-hardening, shipping-and-launch, source-driven-development, spec-driven-development, test-driven-development, using-agent-skills |
-| [safishamsi/graphify](https://github.com/safishamsi/graphify) (1) |  | Apache-2.0 | graphify |
 | [browser-use/video-use](https://github.com/browser-use/video-use) (2) |  | MIT | video-use, manim-video |
 | [digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) (14) |  | MIT | acestep, elevenlabs, ffmpeg, frontend-design, ideogram4, ltx2, moviepy, playwright-recording, qwen-edit, remotion-official, remotion, runpod, synthetic-ui-demo, video-toolkit |
 | [typefully/agent-skills](https://github.com/typefully/agent-skills) (1) |  | MIT | typefully |
@@ -2121,7 +2119,7 @@ Free ways to learn AI, from first steps to production.
 
 - Names and descriptions were read from each skill's SKILL.md; stars from GitHub on 2026-11-04.
 - 6 official skill repos added on 2026-12-31 (FastAPI, Metabase, Twenty, ERPNext, Frappe, EdgarTools) come from projects linked in the zerouni.study library by @ergodonx. Descriptions are ours, stars and licenses are from that day.
-- 64 more skill repos added on 2026-12-31 come from a second, full pass over every GitHub link in the open aiskilltree list by @unicodef1wn. We took only repo names. Descriptions are ours, and each install command was checked with the skills CLI.
+- 63 more skill repos added on 2026-12-31 come from a second, full pass over every GitHub link in the open aiskilltree list by @unicodef1wn. We took only repo names. Descriptions are ours, and each install command was checked with the skills CLI.
 - 51 skill repos added on 2026-12-31 were found through aiskilltree.xyz by @unicodef1wn. Descriptions are ours, written from each repo's own SKILL.md files, with stars and licenses from that day.
 - Of the 488 open-source tools, all but MAGI-2, MCP for Blender, Monid and awesome-free-ai-apis (added 2026-12-31) were found through 1000freerepos.com by @birmeya. Descriptions are ours, every link was checked on GitHub on 2026-12-30, and stars and licenses are from that day.
 - Our own files (this README, build.py, install.sh, skills/x-reach, skills/frame-critic, skills/tail-check, skills/limit-handoff, skills/x-originality-check, skills/ai-builder-start) are MIT. Everything under vendor/ belongs to its authors and keeps its own license. Repos with no license stated are linked, not copied.
